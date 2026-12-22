@@ -1,0 +1,3607 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:30:34Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78xZZ_mm30o9-d1e110.xml"
+  },
+  "mm30o9-d1e110": {
+    "summary": "Lychetus's commentary on Scotus's three questions about the subject of theology. A subject virtually contains the truths of its science, a thesis defended at length against Gregory of Rimini. By this measure God as deity is the subject of theology in itself, and not God as being, as good or as glorifier, nor Christ. For contingent truths he is their first but not their containing subject. Our theology, in which God is not known as deity, has him as its subject under the most perfect concept open to us, infinite being, and rests on revelation. In God theology is about all that can be known; ours is limited to what is revealed, though it considers all things in their relation to God.",
+    "claims": [
+      "The subject of a science virtually contains all its necessary truths.",
+      "The subject of theology in itself is God under the aspect of deity.",
+      "Neither Christ nor God as glorifier is the subject of theology.",
+      "The subject of our theology is God under the aspect of infinite being.",
+      "Theology is about all things in their relation to God."
+    ],
+    "concepts": [
+      "subject of theology",
+      "virtual containment",
+      "deity as such",
+      "infinite being",
+      "theology in itself and in us",
+      "necessary truths",
+      "contingent truths",
+      "Christ as subject of theology",
+      "relation to creatures",
+      "knowledge of all things"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e110-d1e107",
+        "mm30o9-d1e110-d1e141",
+        "mm30o9-d1e110-d1e148",
+        "mm30o9-d1e110-d1e159",
+        "mm30o9-d1e110-d1e189",
+        "mm30o9-d1e110-d1e295",
+        "mm30o9-d1e110-d1e322",
+        "mm30o9-d1e110-d1e349",
+        "mm30o9-d1e110-d1e369",
+        "mm30o9-d1e110-d1e441",
+        "mm30o9-d1e110-d1e494",
+        "mm30o9-d1e110-d1e609",
+        "mm30o9-d1e110-d1e683",
+        "mm30o9-d1e110-d1e758",
+        "mm30o9-d1e110-d1e835",
+        "mm30o9-d1e110-d1e910",
+        "mm30o9-d1e110-d1e959",
+        "mm30o9-d1e110-d1e1120",
+        "mm30o9-d1e110-d1e1167",
+        "mm30o9-d1e110-d1e1183",
+        "mm30o9-d1e110-d1e1259",
+        "mm30o9-d1e110-d1e1390",
+        "mm30o9-d1e110-d1e1441",
+        "mm30o9-d1e110-d1e1452",
+        "mm30o9-d1e110-d1e1461",
+        "mm30o9-d1e110-d1e1468",
+        "mm30o9-d1e110-d1e1481",
+        "mm30o9-d1e110-d1e1486",
+        "mm30o9-d1e110-d1e1507",
+        "mm30o9-d1e110-d1e1571",
+        "mm30o9-d1e110-d1e1647",
+        "mm30o9-d1e110-d1e1728",
+        "mm30o9-d1e110-d1e1779",
+        "mm30o9-d1e110-d1e1875",
+        "mm30o9-d1e110-d1e1923",
+        "mm30o9-d1e110-d1e2001",
+        "mm30o9-d1e110-d1e2030",
+        "mm30o9-d1e110-d1e2052",
+        "mm30o9-d1e110-d1e2065",
+        "mm30o9-d1e110-d1e2104",
+        "mm30o9-d1e110-d1e2121",
+        "mm30o9-d1e110-d1e2139",
+        "mm30o9-d1e110-d1e2158",
+        "mm30o9-d1e110-d1e2240",
+        "mm30o9-d1e110-d1e2291",
+        "mm30o9-d1e110-d1e2428",
+        "mm30o9-d1e110-d1e2569",
+        "mm30o9-d1e110-d1e2595",
+        "mm30o9-d1e110-d1e2627",
+        "mm30o9-d1e110-d1e2718",
+        "mm30o9-d1e110-d1e2818",
+        "mm30o9-d1e110-d1e2829",
+        "mm30o9-d1e110-d1e2891",
+        "mm30o9-d1e110-d1e2967",
+        "mm30o9-d1e110-d1e3012",
+        "mm30o9-d1e110-d1e3067",
+        "mm30o9-d1e110-d1e3128",
+        "mm30o9-d1e110-d1e3187",
+        "mm30o9-d1e110-d1e3219",
+        "mm30o9-d1e110-d1e3245",
+        "mm30o9-d1e110-d1e3277",
+        "mm30o9-d1e110-d1e3334",
+        "mm30o9-d1e110-d1e3423",
+        "mm30o9-d1e110-d1e3519",
+        "mm30o9-d1e110-d1e3601",
+        "mm30o9-d1e110-d1e3630",
+        "mm30o9-d1e110-d1e3728",
+        "mm30o9-d1e110-d1e3884",
+        "mm30o9-d1e110-d1e3927",
+        "mm30o9-d1e110-d1e3995",
+        "mm30o9-d1e110-d1e4025",
+        "mm30o9-d1e110-d1e4071",
+        "mm30o9-d1e110-d1e4160",
+        "mm30o9-d1e110-d1e4245",
+        "mm30o9-d1e110-d1e4267",
+        "mm30o9-d1e110-d1e4293",
+        "mm30o9-d1e110-d1e4344",
+        "mm30o9-d1e110-d1e4366",
+        "mm30o9-d1e110-d1e4397",
+        "mm30o9-d1e110-d1e4513",
+        "mm30o9-d1e110-d1e4540",
+        "mm30o9-d1e110-d1e4575",
+        "mm30o9-d1e110-d1e4603",
+        "mm30o9-d1e110-d1e4625",
+        "mm30o9-d1e110-d1e4641",
+        "mm30o9-d1e110-d1e4734",
+        "mm30o9-d1e110-d1e4752",
+        "mm30o9-d1e110-d1e4856",
+        "mm30o9-d1e110-d1e4893",
+        "mm30o9-d1e110-d1e4918",
+        "mm30o9-d1e110-d1e4954",
+        "mm30o9-d1e110-d1e5018",
+        "mm30o9-d1e110-d1e5053",
+        "mm30o9-d1e110-d1e5093",
+        "mm30o9-d1e110-d1e5109",
+        "mm30o9-d1e110-d1e5180",
+        "mm30o9-d1e110-d1e5199",
+        "mm30o9-d1e110-d1e5275",
+        "mm30o9-d1e110-d1e5373",
+        "mm30o9-d1e110-d1e5425",
+        "mm30o9-d1e110-d1e5458",
+        "mm30o9-d1e110-d1e5534",
+        "mm30o9-d1e110-d1e5554",
+        "mm30o9-d1e110-d1e5614",
+        "mm30o9-d1e110-d1e5664",
+        "mm30o9-d1e110-d1e5681",
+        "mm30o9-d1e110-d1e5767",
+        "mm30o9-d1e110-d1e5828",
+        "mm30o9-d1e110-d1e5850",
+        "mm30o9-d1e110-d1e5872",
+        "mm30o9-d1e110-d1e5888",
+        "mm30o9-d1e110-d1e5917",
+        "mm30o9-d1e110-d1e5934",
+        "mm30o9-d1e110-d1e5968",
+        "mm30o9-d1e110-d1e6005",
+        "mm30o9-d1e110-d1e6036",
+        "mm30o9-d1e110-d1e6168",
+        "mm30o9-d1e110-d1e6214",
+        "mm30o9-d1e110-d1e6259",
+        "mm30o9-d1e110-d1e6329",
+        "mm30o9-d1e110-d1e6392",
+        "mm30o9-d1e110-d1e6453",
+        "mm30o9-d1e110-d1e6471",
+        "mm30o9-d1e110-d1e6530",
+        "mm30o9-d1e110-d1e6601",
+        "mm30o9-d1e110-d1e6671",
+        "mm30o9-d1e110-d1e6785",
+        "mm30o9-d1e110-d1e6821",
+        "mm30o9-d1e110-d1e6855",
+        "mm30o9-d1e110-d1e6903",
+        "mm30o9-d1e110-d1e6976",
+        "mm30o9-d1e110-d1e7064",
+        "mm30o9-d1e110-d1e7154",
+        "mm30o9-d1e110-d1e7177",
+        "mm30o9-d1e110-d1e7212",
+        "mm30o9-d1e110-d1e7267",
+        "mm30o9-d1e110-d1e7404",
+        "mm30o9-d1e110-d1e7462",
+        "mm30o9-d1e110-d1e7480",
+        "mm30o9-d1e110-d1e7530",
+        "mm30o9-d1e110-d1e7615",
+        "mm30o9-d1e110-d1e7660",
+        "mm30o9-d1e110-d1e7722",
+        "mm30o9-d1e110-d1e7779",
+        "mm30o9-d1e110-d1e7860",
+        "mm30o9-d1e110-d1e7908",
+        "mm30o9-d1e110-d1e7964",
+        "mm30o9-d1e110-d1e8012",
+        "mm30o9-d1e110-d1e8050",
+        "mm30o9-d1e110-d1e8083",
+        "mm30o9-d1e110-d1e8122",
+        "mm30o9-d1e110-d1e8163",
+        "mm30o9-d1e110-d1e8224",
+        "mm30o9-d1e110-d1e8281",
+        "mm30o9-d1e110-d1e8300",
+        "mm30o9-d1e110-d1e8342",
+        "mm30o9-d1e110-d1e8379",
+        "mm30o9-d1e110-d1e8403",
+        "mm30o9-d1e110-d1e8420",
+        "mm30o9-d1e110-d1e8438",
+        "mm30o9-d1e110-d1e8473",
+        "mm30o9-d1e110-d1e8495",
+        "mm30o9-d1e110-d1e8566",
+        "mm30o9-d1e110-d1e8645",
+        "mm30o9-d1e110-d1e8741",
+        "mm30o9-d1e110-d1e8778",
+        "mm30o9-d1e110-d1e8970",
+        "mm30o9-d1e110-d1e9003",
+        "mm30o9-d1e110-d1e9032",
+        "mm30o9-d1e110-d1e9069",
+        "mm30o9-d1e110-d1e9107",
+        "mm30o9-d1e110-d1e9146",
+        "mm30o9-d1e110-d1e9182",
+        "mm30o9-d1e110-d1e9219",
+        "mm30o9-d1e110-d1e9253",
+        "mm30o9-d1e110-d1e9305",
+        "mm30o9-d1e110-d1e9392",
+        "mm30o9-d1e110-d1e9453",
+        "mm30o9-d1e110-d1e9480",
+        "mm30o9-d1e110-d1e9514",
+        "mm30o9-d1e110-d1e9525",
+        "mm30o9-d1e110-d1e9575",
+        "mm30o9-d1e110-d1e9646",
+        "mm30o9-d1e110-d1e9659",
+        "mm30o9-d1e110-d1e9706",
+        "mm30o9-d1e110-d1e9737",
+        "mm30o9-d1e110-d1e9768",
+        "mm30o9-d1e110-d1e9818",
+        "mm30o9-d1e110-d1e9853",
+        "mm30o9-d1e110-d1e9886",
+        "mm30o9-d1e110-d1e9905",
+        "mm30o9-d1e110-d1e9934",
+        "mm30o9-d1e110-d1e9989",
+        "mm30o9-d1e110-d1e10034",
+        "mm30o9-d1e110-d1e10104",
+        "mm30o9-d1e110-d1e10161",
+        "mm30o9-d1e110-d1e10180"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e107": {
+    "summary": "States the three questions: whether theology is about God as its adequate subject; whether it is about him under some special aspect, such as glorifier or governor; and whether it is about everything by its attribution to that subject.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "formal aspect of the subject",
+      "attribution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e110-d1e141": {
+    "summary": "Announces two lines of argument against the first.",
+    "claims": [],
+    "concepts": [
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e107"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e148": {
+    "summary": "First argument: a simple form cannot be a subject, and God is the simplest form.",
+    "claims": [],
+    "concepts": [
+      "divine simplicity",
+      "subject of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e107"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e159": {
+    "summary": "Second: the subject of a science causes the science and also receives the attributes demonstrated of it, like matter; but by Aristotle nothing can be both matter and efficient cause.",
+    "claims": [],
+    "concepts": [
+      "subject of a science",
+      "matter",
+      "efficient causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e107"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e189": {
+    "summary": "Third: a subject has parts, principles and attributes, and God has none of these. Then sets out the argument from Eustathius: a practical science has for its subject that for which its end is acquired; the end of theology, vision and enjoyment of God, is acquired for man, who would then be its subject.",
+    "claims": [],
+    "concepts": [
+      "subject of a science",
+      "practical science",
+      "end of a science",
+      "man as subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e107"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e295": {
+    "summary": "Adds another form of it: a scientific habit aims at knowledge of its object, while a practical science aims to induce a form, moral goodness, in man.",
+    "claims": [],
+    "concepts": [
+      "practical science",
+      "moral goodness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e189"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e322": {
+    "summary": "On the second question, argues that God is the subject under a special aspect: Hugh takes him as restorer, and Cassiodorus likewise holds a special aspect.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "God as restorer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e107"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e349": {
+    "summary": "Second: God as such is already the subject of metaphysics, and so must be the subject of theology under some other aspect.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "subject of metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e322"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e369": {
+    "summary": "Third, from Averroes, who takes separate substances as the subject of metaphysics, and blames Avicenna for holding that metaphysics proves the first being, since no science proves its own subject.",
+    "claims": [],
+    "concepts": [
+      "subject of metaphysics",
+      "separate substances",
+      "proof of God's existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e349"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e441": {
+    "summary": "Last: God is the subject as end, since this is the noblest aspect, and so as good, because by Aristotle and Averroes the good has its nature from the end.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "final cause",
+      "good"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e322"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e494": {
+    "summary": "Explains Scotus's distinction of knowledge in itself. It is what the object is apt to cause of itself: intuitive when the object is present in its own existence, abstractive when present in an intelligible species. Knowledge had only by revelation, without the object present in either way, is knowledge 'in us'. The blessed who know things in the divine essence know them in themselves.",
+    "claims": [
+      "Knowledge in itself is that which an object is apt to cause of itself.",
+      "Knowledge had by revelation alone, without the object present, is only knowledge in us."
+    ],
+    "concepts": [
+      "theology in itself and in us",
+      "intuitive and abstractive knowledge",
+      "intelligible species",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e110-d1e609": {
+    "summary": "Applies it to theology. In itself it is intuitive, when caused by the object perfectly present or by God's will supplying for it, or abstractive, when caused by an intelligible species of God, which only God can produce.",
+    "claims": [
+      "Only God can produce an intelligible species that distinctly represents him."
+    ],
+    "concepts": [
+      "theology in itself and in us",
+      "intuitive and abstractive knowledge",
+      "divine will",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e494"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e683": {
+    "summary": "Distinguishes the intuitive knowledge of God in a created and in the divine intellect: the first is caused by the divine will, since the essence would cause it by necessity, and is finite; the second is caused by the essence and is comprehensive. Theology in us is what our intellect can have with the object present in neither way, by revelation only.",
+    "claims": [
+      "The divine essence does not cause created knowledge of itself immediately but through God's will.",
+      "Only the divine intellect comprehends God.",
+      "Our theology is had by revelation alone."
+    ],
+    "concepts": [
+      "theology in itself and in us",
+      "intuitive and abstractive knowledge",
+      "comprehension",
+      "divine will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e609"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e758": {
+    "summary": "On the second article: the primary subject is what primarily and virtually contains all the truths of the habit. First premise: truths known from their terms are contained in the subject formally, since it contains its definition; conclusions are contained virtually, immediately in the premises and remotely in the subject.",
+    "claims": [
+      "The primary subject of a science virtually contains all its truths."
+    ],
+    "concepts": [
+      "subject of a science",
+      "virtual containment",
+      "self-evident",
+      "demonstration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e110-d1e835": {
+    "summary": "Second premise: truth here means the relation of predicate to subject, not the knowledge or the proposition. The subject contains such truths because it essentially includes the precise cause of the attribute; the formal aspect is that by which it contains, the subject is what contains.",
+    "claims": [
+      "Truth in a science is the conformity of predicate to subject."
+    ],
+    "concepts": [
+      "truth",
+      "virtual containment",
+      "formal aspect of the subject",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e758"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e910": {
+    "summary": "Third: what is demonstrated is properly the necessary inherence of the attribute in the subject, of which the subject's definition is the precise cause.",
+    "claims": [
+      "What is demonstrated is the necessary inherence of the attribute in the subject."
+    ],
+    "concepts": [
+      "demonstration",
+      "definition",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e758"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e959": {
+    "summary": "Fourth: a habit of science may mean the necessary relation or the knowledge of the conclusion. God could cause that knowledge without the principles, but not cause it as evident through something else without them, since such evidence depends on the principles. God himself knows the conclusion evidently without any discourse.",
+    "claims": [
+      "God can cause knowledge of a conclusion without its principles, but not as evident through them.",
+      "The divine intellect knows without syllogistic discourse."
+    ],
+    "concepts": [
+      "habit of science",
+      "evidence",
+      "principles",
+      "divine knowledge",
+      "absolute power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e758"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1120": {
+    "summary": "Scotus's first objection to himself: a common subject does not contain the truths of what falls under it, and yet the subject of a science is common, as is the object of a power.",
+    "claims": [],
+    "concepts": [
+      "subject of a science",
+      "virtual containment",
+      "object of a power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e758"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1167": {
+    "summary": "Second: sciences are commonly assigned a common subject, which cannot contain the attributes of what falls under it.",
+    "claims": [],
+    "concepts": [
+      "subject of a science",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e758"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1183": {
+    "summary": "Reply to the first: an object is to a power as mover to movable, and in this relation whatever is of the same kind as the agent can act on the patient; so the primary terms of the relation are common to all.",
+    "claims": [],
+    "concepts": [
+      "object of a power",
+      "agent and patient"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1120"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1259": {
+    "summary": "But an object is to a habit as cause to effect, and it does not follow that if man in general can cause the attribute and its evidence, John can. Particulars can cause simple knowledge of what is common, but not the evidence of a proposition, which depends on terms that have a necessary connection.",
+    "claims": [
+      "The object is related to the scientific habit as cause to effect.",
+      "The evidence of a proposition depends on the necessary connection of its terms."
+    ],
+    "concepts": [
+      "subject of a science",
+      "habit of science",
+      "virtual containment",
+      "evidence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1183"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1390": {
+    "summary": "Reply to the second: a subject contains only the attributes convertible with it. There can be as many specific sciences as there are species under a common subject, and a science common in genus can be abstracted from them.",
+    "claims": [
+      "There are as many specific sciences as there are species with their own attributes."
+    ],
+    "concepts": [
+      "subject of a science",
+      "unity of a science",
+      "proper attribute",
+      "generic and specific unity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1167"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1441": {
+    "summary": "Introduces some conclusions of Scotus, because many argue against his position.",
+    "claims": [],
+    "concepts": [
+      "subject of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e758"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1452": {
+    "summary": "First conclusion: the subject of a science virtually contains the predicate, that is, the attribute to be demonstrated.",
+    "claims": [
+      "The subject of a science virtually contains its demonstrable attribute."
+    ],
+    "concepts": [
+      "virtual containment",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1441"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1461": {
+    "summary": "Introduces the second, as some take Scotus's mind to be.",
+    "claims": [],
+    "concepts": [
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1441"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1468": {
+    "summary": "Second conclusion: knowledge of the subject contains knowledge of the attribute, and so of the immediate proposition, and this contains knowledge of the conclusion.",
+    "claims": [
+      "Knowledge of the subject virtually contains knowledge of its attribute and of the conclusions."
+    ],
+    "concepts": [
+      "virtual containment",
+      "knowledge of the subject",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1461"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1481": {
+    "summary": "Introduces the third conclusion.",
+    "claims": [],
+    "concepts": [
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1441"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1486": {
+    "summary": "Third conclusion: God as deity is the subject of theology about necessary truths, both in itself and in the blessed, and as first known contains them virtually.",
+    "claims": [
+      "God as deity is the subject of theology in itself and in the blessed for necessary truths."
+    ],
+    "concepts": [
+      "subject of theology",
+      "deity as such",
+      "necessary truths"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1481"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1507": {
+    "summary": "Reports Gregory of Rimini's objection to the first conclusion: if the subject contains the attribute virtually, it is its efficient cause, and the attribute is then a distinct thing. Gregory supports his reading with a marginal note in Scotus's own hand.",
+    "claims": [],
+    "concepts": [
+      "virtual containment",
+      "proper attribute",
+      "efficient causality",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1452"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1571": {
+    "summary": "Explains Scotus: a proper attribute that is an aptitude, such as the ability to laugh, is not really distinct from the nature. Scotus says that the subject contains the predicate, which some Parisians take to mean knowledge of the predicate; and the marginal note, which speaks of species in memory, confirms this.",
+    "claims": [
+      "A proper attribute that is an aptitude is not really distinct from its subject."
+    ],
+    "concepts": [
+      "proper attribute",
+      "real identity",
+      "virtual containment",
+      "knowledge of the subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1507"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1647": {
+    "summary": "Even if Scotus means that the subject contains the attribute as efficient cause, this is so only where they are really distinct, as heat is from fire; and such attributes are not properly demonstrable. Scotus says that the divine properties would be caused by the essence only if they differed really from it.",
+    "claims": [
+      "Really distinct qualities of a subject are not properly demonstrable of it."
+    ],
+    "concepts": [
+      "proper attribute",
+      "efficient causality",
+      "divine attributes",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1571"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1728": {
+    "summary": "Or it can be granted that the attribute is caused in the way in which it has being from the subject: by its formal notion, in which it differs from it, and not in its real entity.",
+    "claims": [
+      "The attribute has the character of something caused only by its formal notion."
+    ],
+    "concepts": [
+      "formal distinction",
+      "proper attribute",
+      "efficient causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1647"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1779": {
+    "summary": "Answers the objection that a cause produces something else, in four ways: this holds of causes that act on external matter; 'other' may mean another formality; there is a metaphysical cause that acts without change and need not have a really distinct effect; and the attribute may be said to spring from the subject as the soul's powers from the soul.",
+    "claims": [
+      "A metaphysical cause need not have an effect really distinct from itself."
+    ],
+    "concepts": [
+      "efficient causality",
+      "formal distinction",
+      "metaphysical causality",
+      "powers of the soul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1728"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1875": {
+    "summary": "Concludes that Gregory has missed Scotus's meaning, and that even on his reading his arguments prove nothing. First argument: the divisibility of a line would be either an actual thing in it, so that God could make a line without it, or a potency, so that the line would divide itself.",
+    "claims": [],
+    "concepts": [
+      "divisibility",
+      "proper attribute",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1507"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e1923": {
+    "summary": "Reply: divisibility is only the negation of the union of the parts, or at most a relation that necessarily arises, as similarity does between two white things, and which God cannot remove. Nor does what causes an aptitude to an act cause the act: the intellectual nature is capable of beatitude but does not beatify itself.",
+    "claims": [
+      "God cannot remove a relation that arises necessarily from its foundation.",
+      "What causes in itself an aptitude to an act does not thereby cause the act."
+    ],
+    "concepts": [
+      "divisibility",
+      "relation",
+      "aptitude",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1875"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2001": {
+    "summary": "Gregory's second argument: is the division received in the line before, after or at the same time as it is divided? Notes that divisibility belongs first to continuous quantity.",
+    "claims": [],
+    "concepts": [
+      "divisibility",
+      "continuous quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1875"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2030": {
+    "summary": "Reply: the separation of parts is nothing in itself, and so is received in nothing; or being divided is a pair of relations founded in the two parts.",
+    "claims": [],
+    "concepts": [
+      "divisibility",
+      "relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2001"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2052": {
+    "summary": "Third: the capacity to be annihilated is an attribute of every creature; if it were a distinct thing, God could make a creature without it.",
+    "claims": [],
+    "concepts": [
+      "annihilation",
+      "proper attribute",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1875"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2065": {
+    "summary": "Reply: a relation to nothing is nothing; and even if the aptitude were distinct, God cannot make a thing without every relation that is really distinct from it.",
+    "claims": [
+      "A relation whose term is nothing is itself nothing."
+    ],
+    "concepts": [
+      "annihilation",
+      "relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2052"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2104": {
+    "summary": "Fourth: no creature primarily contains anything, since God always concurs in causing it.",
+    "claims": [],
+    "concepts": [
+      "virtual containment",
+      "divine concurrence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1875"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2121": {
+    "summary": "Reply: Scotus means containing in the way of a second cause, without excluding the first.",
+    "claims": [],
+    "concepts": [
+      "virtual containment",
+      "second causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2104"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2139": {
+    "summary": "Proposes a stronger argument than Gregory's: God can supply for any second cause, and so could make the attribute without the subject.",
+    "claims": [],
+    "concepts": [
+      "absolute power",
+      "second causes",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2104"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2158": {
+    "summary": "Reply: the subject is also the necessary recipient of the attribute, and this cannot be supplied. Then gives Gregory's last argument: roundness is demonstrated of the heavens, which are eternal and so have no efficient cause of it.",
+    "claims": [
+      "God can supply for the subject's efficient causality but not for its role as recipient of the attribute."
+    ],
+    "concepts": [
+      "absolute power",
+      "proper attribute",
+      "eternity of the heavens"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2139"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2240": {
+    "summary": "Reply: what is eternal can have an efficient cause, even in Aristotle's view, if this produces without motion or change.",
+    "claims": [
+      "Something eternal can have an efficient cause that acts without change."
+    ],
+    "concepts": [
+      "eternity",
+      "efficient causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2158"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2291": {
+    "summary": "Alphonsus of Toledo objects that the predicate is sometimes more perfect than the subject, as when it is demonstrated that a substantial form can inform matter. Reply: the attribute is matter's aptitude to be informed, and not the form; just as the capacity for beatitude, and not beatitude, is an attribute of a rational creature. Ockham's arguments are met in the same way.",
+    "claims": [
+      "The aptitude to receive a perfection, and not the perfection, is an attribute of the subject."
+    ],
+    "concepts": [
+      "proper attribute",
+      "matter and form",
+      "aptitude",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1452"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2428": {
+    "summary": "Gregory's main argument against the second conclusion, which Lychetus calls the Achilles. Attributes such as the capacity to be informed or beatified connote something distinct, knowledge of which the subject does not contain. In general no knowledge of one thing primarily contains knowledge of another, whether intuitive or abstractive.",
+    "claims": [],
+    "concepts": [
+      "knowledge of the subject",
+      "connotation",
+      "intuitive and abstractive knowledge",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1468"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2569": {
+    "summary": "Before replying, distinguishes three senses of the conclusion. First: habitual knowledge of the one contains habitual knowledge of the other, which is true and is Scotus's meaning.",
+    "claims": [
+      "Habitual knowledge of the subject contains habitual knowledge of its attribute."
+    ],
+    "concepts": [
+      "habitual knowledge",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2428"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2595": {
+    "summary": "Explains that a subject can cause a species representing itself and all that is above it, and one or more species of its attribute.",
+    "claims": [],
+    "concepts": [
+      "intelligible species",
+      "habitual knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2569"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2627": {
+    "summary": "Habitual knowledge is only the object perfectly present to the intellect, in itself or in a species, from which, with the intellect, knowledge of it and of what it contains can come.",
+    "claims": [
+      "Habitual knowledge is the presence of the object to the intellect, in itself or in a species."
+    ],
+    "concepts": [
+      "habitual knowledge",
+      "presence of the object",
+      "intuitive and abstractive knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2569"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2718": {
+    "summary": "In this state habitual knowledge may be proximate, by an intelligible species, or remote, by a phantasm. In both ways the object contains knowledge of what is in it, and so of the terms, propositions and conclusions of the demonstration.",
+    "claims": [],
+    "concepts": [
+      "habitual knowledge",
+      "phantasms",
+      "intelligible species",
+      "demonstration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2627"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2818": {
+    "summary": "Second sense: actual knowledge of the subject contains actual knowledge of the attribute.",
+    "claims": [],
+    "concepts": [
+      "actual knowledge",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2569"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2829": {
+    "summary": "Such containing cannot be that of a total cause: an object is not even the total cause of knowledge of itself, since the intellect concurs.",
+    "claims": [
+      "The object is not the total cause of knowledge of itself."
+    ],
+    "concepts": [
+      "partial causality",
+      "agent intellect",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2818"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2891": {
+    "summary": "The object contains it as a partial cause that nothing else, except perhaps God, can replace. A connotative attribute, which implies a relation, cannot be known unless both foundation and term are known first; hence by nature we cannot know a relation to God as deity.",
+    "claims": [
+      "The subject is an irreplaceable partial cause of knowledge of its attribute.",
+      "A relation cannot be known unless its foundation and term are known first."
+    ],
+    "concepts": [
+      "partial causality",
+      "relation",
+      "connotation",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2829"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e2967": {
+    "summary": "So Gregory's argument falls: knowing that matter can be informed does require the form, but matter still contributes something that nothing else can supply.",
+    "claims": [],
+    "concepts": [
+      "partial causality",
+      "matter and form"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2428",
+        "mm30o9-d1e110-d1e2891"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3012": {
+    "summary": "Objection: the attribute could then be demonstrated of the form as well. Reply: the subject of a demonstration must also be the proximate reason for receiving the attribute, which the form is not.",
+    "claims": [
+      "The subject of a demonstration must both contain and receive the attribute."
+    ],
+    "concepts": [
+      "demonstration",
+      "subject of a science",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2967"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3067": {
+    "summary": "In the second sense too, though Scotus does not expressly say so, actual knowledge of the subject can with the intellect cause knowledge of the attribute; and intuitive knowledge of the one can cause intuitive knowledge of the other, since they are the same thing.",
+    "claims": [],
+    "concepts": [
+      "actual knowledge",
+      "intuitive and abstractive knowledge",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2818"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3128": {
+    "summary": "The attribute cannot be intuitively known apart, since it has no existence of its own. Nor does the reverse hold: the subject contains the attribute by identity and not conversely, as the divine essence contains fatherhood.",
+    "claims": [
+      "The subject contains the attribute by identity, but the attribute does not contain the subject."
+    ],
+    "concepts": [
+      "real identity",
+      "intuitive and abstractive knowledge",
+      "divine essence",
+      "fatherhood"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e3067"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3187": {
+    "summary": "Even if the attribute is really distinct, the subject can partly cause intuitive knowledge of it, while the attribute, being a relation, cannot cause knowledge of itself.",
+    "claims": [
+      "A relation cannot cause intuitive knowledge of itself."
+    ],
+    "concepts": [
+      "relation",
+      "intuitive and abstractive knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e3067"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3219": {
+    "summary": "If it is said that the subject itself and not knowledge of it would cause this, that is not absurd; or it causes it only after causing knowledge of itself.",
+    "claims": [],
+    "concepts": [
+      "intuitive and abstractive knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e3067"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3245": {
+    "summary": "Or only by means of it. The same can be said of abstractive knowledge, which Gregory does not disprove.",
+    "claims": [],
+    "concepts": [
+      "intuitive and abstractive knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e3219"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3277": {
+    "summary": "Rejects Gregory's claim that an intuition cannot cause abstractive knowledge: it can cause knowledge of itself of both kinds, as an angel's essence does. An abstraction cannot cause an intuition of its object, but can cause one of itself.",
+    "claims": [
+      "An act of knowing can cause intuitive knowledge of itself."
+    ],
+    "concepts": [
+      "intuitive and abstractive knowledge",
+      "reflexive knowledge",
+      "angelic knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2428"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3334": {
+    "summary": "Gregory's second argument: that a luminous body heats and that rhubarb purges bile are attributes known immediately, and yet knowledge of the subject does not contain that of heat or bile. Reply: as before; and if the attribute is something absolute, it can be known without its effect or cause, or else nothing could be known without God.",
+    "claims": [
+      "Knowledge of an effect does not essentially depend on knowledge of its cause."
+    ],
+    "concepts": [
+      "knowledge of the subject",
+      "proper attribute",
+      "cause and effect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2428"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3423": {
+    "summary": "Even if knowledge of bile is required first, it does not follow that the subject contains it: they are two ordered effects of different causes, as an intelligible species presupposes a sensible one without containing it.",
+    "claims": [
+      "What is required first for an effect need not be contained in its cause."
+    ],
+    "concepts": [
+      "ordered effects",
+      "virtual containment",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e3334"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3519": {
+    "summary": "Denies that these propositions are strictly immediate. Known distinctly, rhubarb would show through its definition why it purges. They are immediate only for the senses, as known by experience.",
+    "claims": [
+      "A proposition can be immediate for experience without being immediate in itself."
+    ],
+    "concepts": [
+      "immediate propositions",
+      "experience",
+      "definition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e3334"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3601": {
+    "summary": "Third argument, from the sun's power to heat, which is answered in the same way.",
+    "claims": [],
+    "concepts": [
+      "knowledge of the subject",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e2428"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3630": {
+    "summary": "Ockham and Alphonsus argue likewise from the eclipse of the moon. Then Gregory's argument that the terms do not contain the immediate proposition: one can know rhubarb and bile distinctly and not know that rhubarb purges bile; for the universal one needs the principle that what belongs to one individual belongs to all of the same kind.",
+    "claims": [],
+    "concepts": [
+      "induction",
+      "experience",
+      "immediate propositions",
+      "universal propositions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1468"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3728": {
+    "summary": "Reply: distinguishes what is immediate by cause, which is self-evident, from what is immediate by subject, which can be demonstrated. The universal is first gathered from many experiences, and then demonstrated from its cause, as Aristotle teaches.",
+    "claims": [
+      "What is immediate by its cause is self-evident, and what is immediate only by its subject is demonstrable.",
+      "Science goes from experience of particulars to the universal, and then from cause to effect."
+    ],
+    "concepts": [
+      "immediate propositions",
+      "self-evident",
+      "experience",
+      "demonstration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e3630"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3884": {
+    "summary": "Notes that Gregory attacks a claim that Scotus does not make, that one principle of a demonstration contains another.",
+    "claims": [],
+    "concepts": [
+      "principles",
+      "demonstration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1468"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3927": {
+    "summary": "Gregory argues that the subject does not primarily contain the immediate propositions, and so not the conclusions either.",
+    "claims": [],
+    "concepts": [
+      "virtual containment",
+      "immediate propositions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1468"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e3995": {
+    "summary": "Reply: it does, by habitual or even actual knowledge, and what Gregory assumes has been shown to be false.",
+    "claims": [],
+    "concepts": [
+      "virtual containment",
+      "habitual knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e3927"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4025": {
+    "summary": "Gregory and Ockham argue that no created thing contains simple knowledge of another: otherwise to know the sun would be enough to know all that it can produce.",
+    "claims": [],
+    "concepts": [
+      "knowledge of cause and effect",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e1468"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4071": {
+    "summary": "Reply: this must be proved where the cause is so adequate that the effect cannot be without it, is convertible with it and inheres in it, as an attribute is to its subject. The sun's effects are not so; but distinct knowledge of the sun would contain that of its power to produce them.",
+    "claims": [
+      "Knowledge of an adequate and convertible cause contains knowledge of its effect."
+    ],
+    "concepts": [
+      "knowledge of cause and effect",
+      "proper attribute",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4025"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4160": {
+    "summary": "On the first question, Scotus's conclusion: God alone is the subject of theology in itself for necessary truths. First proof: nothing else contains such truths, as cause or as that to which they are attributed, for it would then contain God's own entity, or God would be attributed to something else.",
+    "claims": [
+      "God alone is the subject of theology in itself for necessary truths.",
+      "What virtually contains the knowledge of something also contains its entity."
+    ],
+    "concepts": [
+      "subject of theology",
+      "necessary truths",
+      "virtual containment",
+      "attribution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e758"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4245": {
+    "summary": "Nor does anything contain them as an effect from which they could be demonstrated, since no effect shows that God is three.",
+    "claims": [
+      "No effect demonstrates that God is a Trinity."
+    ],
+    "concepts": [
+      "demonstration from effects",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4160"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4267": {
+    "summary": "First difficulty: an angel with an intelligible species of the deity could know necessary truths about God, so that something other than God would contain them.",
+    "claims": [],
+    "concepts": [
+      "angelic knowledge",
+      "intelligible species",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4160"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4293": {
+    "summary": "Reply: the species is supernaturally caused; and though it acts naturally, in causing it the divine will takes the place of the theological object.",
+    "claims": [
+      "No created intellect can naturally know God distinctly."
+    ],
+    "concepts": [
+      "intelligible species",
+      "divine will",
+      "natural knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4267"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4344": {
+    "summary": "Second difficulty: from effects we demonstrate that there is a first cause, that it is necessary, supreme and independent, and these truths are necessary.",
+    "claims": [],
+    "concepts": [
+      "demonstration from effects",
+      "proof of God's existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4245"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4366": {
+    "summary": "Reply: we know that some being is first cause or necessary, but not what that being is in itself; and so we do not know the necessary truths about God as such.",
+    "claims": [
+      "From effects we know that some being is first and necessary, but not what it is in itself."
+    ],
+    "concepts": [
+      "demonstration from effects",
+      "natural knowledge of God",
+      "quiddity of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4344"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4397": {
+    "summary": "Second proof: theology in itself is about what is naturally known to God's intellect alone, since the divine object moves a created intellect only voluntarily; and God alone is naturally known to himself alone. Notes that the argument convinces only a theologian, who grants that there are such truths.",
+    "claims": [
+      "Theology in itself is about what God alone naturally knows.",
+      "God moves a created intellect to know him only voluntarily."
+    ],
+    "concepts": [
+      "subject of theology",
+      "voluntary object",
+      "divine knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4160"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4513": {
+    "summary": "Third proof: if God were not the subject of theology, he would be that of another and higher science.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "nobility of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4160"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4540": {
+    "summary": "Nor is it enough that theology treats of God without having him as subject: the subject is known more distinctly in a science than anything else.",
+    "claims": [
+      "The subject of a science is known in it more distinctly than anything else."
+    ],
+    "concepts": [
+      "subject of a science",
+      "distinct knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4513"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4575": {
+    "summary": "First persuasive argument, from wisdom: theology is wisdom as knowledge of eternal things, and science as knowledge of temporal things in their relation to them.",
+    "claims": [],
+    "concepts": [
+      "theology as wisdom",
+      "eternal and temporal things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4160"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4603": {
+    "summary": "Second, from the higher part of reason, whose perfection is knowledge of what is eternal.",
+    "claims": [],
+    "concepts": [
+      "higher reason",
+      "eternal and temporal things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4575"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4625": {
+    "summary": "Third, from faith, whose object is God as deity.",
+    "claims": [
+      "The object of faith is God as deity."
+    ],
+    "concepts": [
+      "object of faith",
+      "deity as such"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4575"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4641": {
+    "summary": "On the second question: distinguishes the subject of a science from its formal aspect. The formal aspect is what makes it a subject: the definition where there is one; and where there is none, as with God and being, what is signified by the abstract term, such as deity or entity.",
+    "claims": [
+      "The formal aspect of a subject is its definition, if it has one."
+    ],
+    "concepts": [
+      "formal aspect of the subject",
+      "subject of a science",
+      "deity as such",
+      "definition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e110-d1e4734": {
+    "summary": "Reports the view that God is the subject as being in general, infinite being or necessary being.",
+    "claims": [],
+    "concepts": [
+      "formal aspect of the subject",
+      "infinite being",
+      "necessary being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4641"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4752": {
+    "summary": "Scotus's first argument against it: the formal aspect is the reason for containing all the truths; but being and necessary being can be known by nature, and so all theology could be known by nature. Leaves infinite being out, since many doubt whether the philosophers demonstrated it.",
+    "claims": [
+      "If God were the subject as being or necessary being, all theology could be known by nature."
+    ],
+    "concepts": [
+      "formal aspect of the subject",
+      "virtual containment",
+      "natural knowledge of God",
+      "infinite being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4734"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4856": {
+    "summary": "Second: such common concepts, even those proper to the first being, are not naturally known to God alone, as the truths of theology in itself are.",
+    "claims": [],
+    "concepts": [
+      "common concepts",
+      "divine knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4734"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4893": {
+    "summary": "Against those who take God under the aspect of goodness or another attribute: the same arguments hold.",
+    "claims": [],
+    "concepts": [
+      "divine attributes",
+      "divine goodness",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4641"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4918": {
+    "summary": "First special argument: the most perfect knowledge of a subject is by its quidditative aspect, and not by an attribute.",
+    "claims": [
+      "The most perfect knowledge of a subject is by its quidditative aspect."
+    ],
+    "concepts": [
+      "divine attributes",
+      "quidditative knowledge",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4893"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e4954": {
+    "summary": "Explains the second argument. If the divine properties really differed from the essence they would be caused by it; since they differ in reason, they are caused in some way in reason. Scotus here grants a distinction of reason only for the sake of argument, since he holds a greater one.",
+    "claims": [],
+    "concepts": [
+      "divine attributes",
+      "formal distinction",
+      "distinction of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4893"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5018": {
+    "summary": "Forms it: nothing that has the character of being caused by the subject can be its formal aspect, which must be prior to or at least simultaneous with it.",
+    "claims": [
+      "What is in any way caused by the subject cannot be its formal aspect."
+    ],
+    "concepts": [
+      "divine attributes",
+      "formal aspect of the subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4954"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5053": {
+    "summary": "Third: the formal aspect must be what is most in act, and the essence is more in act than any attribute, since it is of itself incommunicable to creatures, while an attribute is so only by identity with it.",
+    "claims": [
+      "The divine essence is of itself incommunicable to creatures, and the attributes only by identity with it."
+    ],
+    "concepts": [
+      "divine essence",
+      "divine attributes",
+      "actuality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4893"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5093": {
+    "summary": "Refers elsewhere for the further objection.",
+    "claims": [],
+    "concepts": [
+      "divine attributes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5053"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5109": {
+    "summary": "Difficulty: divine goodness is formally infinite, and so of itself incommunicable. Reply: both the goodness and its infinity spring from the essence, and it could not be infinite unless it were really identical with it, or there would be several infinite things.",
+    "claims": [
+      "Divine goodness is infinite only because it is really identical with the essence."
+    ],
+    "concepts": [
+      "divine goodness",
+      "intrinsic infinity",
+      "real identity",
+      "formal distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5053"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5180": {
+    "summary": "Turns to the view that God is the subject as glorifier or governor, that is, under a relation to creatures.",
+    "claims": [],
+    "concepts": [
+      "relation to creatures",
+      "God as glorifier",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4641"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5199": {
+    "summary": "First argument: theology is a real science and so of a real object, but God's relation to creatures is only a being of reason. The noblest science cannot have the least noble aspect.",
+    "claims": [
+      "God's relation to creatures is only a being of reason.",
+      "A real science has a real object under a real aspect."
+    ],
+    "concepts": [
+      "relation to creatures",
+      "being of reason",
+      "real science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5180"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5275": {
+    "summary": "Second: a science that is one in itself is of an object that is one in itself; but the absolute and the relative make only an accidental unity, and a science of such a unity presupposes two others.",
+    "claims": [
+      "The absolute and the relative make only an accidental unity."
+    ],
+    "concepts": [
+      "unity of a science",
+      "accidental unity",
+      "relation to creatures",
+      "subordinate science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5180"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5373": {
+    "summary": "Third: no relation to creatures belongs to God necessarily, and so none can be the ground for demonstrating necessary truths about him.",
+    "claims": [
+      "What belongs to God contingently cannot ground necessary truths about him."
+    ],
+    "concepts": [
+      "relation to creatures",
+      "necessary truths",
+      "demonstration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5180"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5425": {
+    "summary": "Scotus's conclusion: the subject of theology in itself for necessary truths is God as deity, or as this essence, the most perfect subject under its most perfect aspect.",
+    "claims": [
+      "The subject of theology in itself is God under the aspect of deity."
+    ],
+    "concepts": [
+      "subject of theology",
+      "deity as such",
+      "formal aspect of the subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e4641"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5458": {
+    "summary": "Gregory of Rimini defends Giles of Rome: 'as glorifier' adds nothing to God, but limits him as object to the degree of truths about him that a created intellect can know.",
+    "claims": [],
+    "concepts": [
+      "God as glorifier",
+      "subject of theology",
+      "contracted subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5180"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5534": {
+    "summary": "Objection: many truths are demonstrated of God that do not concern him as glorifier, such as that the Father begets.",
+    "claims": [],
+    "concepts": [
+      "God as glorifier",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5458"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5554": {
+    "summary": "Against Gregory: he should prove that the blessed cannot know God under every aspect by which a truth about him is knowable; Lychetus thinks that they can, and that this is not to comprehend him. Grants that Scotus's arguments hold against Giles only if 'glorifier' implies an added relation.",
+    "claims": [
+      "The blessed can know every truth about God without comprehending him."
+    ],
+    "concepts": [
+      "knowledge of the blessed",
+      "comprehension",
+      "God as glorifier"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5458"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5614": {
+    "summary": "Gregory replies that a subject need not contain the truths of a science virtually, and that theology is not properly a science. Against this: even as wisdom theology has all the conditions of science in relation to a created intellect, being certain, evident, of a necessary object and caused by discourse.",
+    "claims": [
+      "Theology in itself has the conditions of science when it is in a created intellect."
+    ],
+    "concepts": [
+      "theology as science",
+      "theology as wisdom",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5458"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5664": {
+    "summary": "On the subject of our theology: recalls that the object of a habit virtually contains it.",
+    "claims": [],
+    "concepts": [
+      "virtual containment",
+      "theology in itself and in us"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e110-d1e5681": {
+    "summary": "Explains 'contains as first known': an object is known habitually when it is present in a species, from which with the intellect, as two partial causes, actual knowledge comes. Scotus calls this memory, and sometimes science.",
+    "claims": [],
+    "concepts": [
+      "habitual knowledge",
+      "memory",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5664"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5767": {
+    "summary": "So in one who has a habit evident from its object, not from revelation or belief, knowledge of the object contains the conclusion; the object is then first in two ways, as containing and as first known.",
+    "claims": [
+      "In a habit evident from its object, the object is first both as containing the habit and as first known."
+    ],
+    "concepts": [
+      "evidence",
+      "habitual knowledge",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5681"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5828": {
+    "summary": "Applies it to theology in us. God as deity contains all necessary theological truths, since he could cause them if he were present to an intellect.",
+    "claims": [],
+    "concepts": [
+      "theology in itself and in us",
+      "deity as such",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5767"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5850": {
+    "summary": "But he is not known to us as deity in this life, so that 'God is three and one' is not evident to us from its object but only revealed or believed.",
+    "claims": [
+      "In this life God is not known to us as deity.",
+      "That God is three and one is only believed and not evident to us."
+    ],
+    "concepts": [
+      "deity as such",
+      "evidence",
+      "Trinity",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5828"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5872": {
+    "summary": "Hence our theology has no object that contains it with this double priority.",
+    "claims": [
+      "Our theology has no object from which it is evident."
+    ],
+    "concepts": [
+      "theology in itself and in us",
+      "evidence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5850"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5888": {
+    "summary": "In the sense of what is first and most perfectly known, its object is infinite being, through which we prove theological truths, though it does not contain them.",
+    "claims": [
+      "The first object of our theology, as what we know most perfectly, is infinite being."
+    ],
+    "concepts": [
+      "theology in itself and in us",
+      "infinite being",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5872"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5917": {
+    "summary": "Introduces difficulties against this.",
+    "claims": [],
+    "concepts": [
+      "infinite being",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5888"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5934": {
+    "summary": "John the Englishman argues: either we know infinite being by nature, and then it belongs to the theology of the philosophers; or supernaturally, and then God could as well be known as deity.",
+    "claims": [],
+    "concepts": [
+      "infinite being",
+      "natural knowledge of God",
+      "theology of the philosophers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5888"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e5968": {
+    "summary": "Second: the first thing known is known either by its name, and then God is presupposed in the same way; or in its reality, but our intellect cannot grasp a definition of the infinite.",
+    "claims": [],
+    "concepts": [
+      "infinite being",
+      "nominal definition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5888"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6005": {
+    "summary": "Third: we ask whether God is infinite, and that about which we ask is known before what we ask of it.",
+    "claims": [],
+    "concepts": [
+      "infinite being",
+      "order of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5888"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6036": {
+    "summary": "Reply to the first: in a science not evident from its subject, the formal aspect is the best known and most perfect concept by which the truths can be proved to us, and this is infinite being. It can be known by nature; still our theology is supernatural, since it is about propositions and not about simple terms.",
+    "claims": [
+      "In our theology, infinite being is the best means of proof available to us.",
+      "Our theology is supernatural in its propositions and not in its simple terms."
+    ],
+    "concepts": [
+      "infinite being",
+      "theology in itself and in us",
+      "supernatural knowledge",
+      "formal aspect of the subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5934"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6168": {
+    "summary": "Objection from Scotus's own argument: then all theology could be known by nature. Reply: this would follow only if infinite being virtually contained theological truths, which it does not.",
+    "claims": [],
+    "concepts": [
+      "infinite being",
+      "virtual containment",
+      "natural knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6036",
+        "mm30o9-d1e110-d1e4752"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6214": {
+    "summary": "Why then could the philosophers not prove the Trinity from infinity? Neither can we absolutely; but once it is revealed, nothing better known can be used to persuade a believer. To a mere philosopher the argument would be worth nothing.",
+    "claims": [
+      "The Trinity cannot be demonstrated from divine infinity, but a believer can be persuaded of it in this way."
+    ],
+    "concepts": [
+      "Trinity",
+      "divine infinity",
+      "persuasive argument",
+      "believer and philosopher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6036"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6259": {
+    "summary": "If the concept is said to be supernatural, God would still not be the subject as deity, since by the common law we are not given distinct knowledge of him. Infinite being is the most perfect concept we can have, by nature or supernaturally, and through it we conclude that God is three, necessary and almighty.",
+    "claims": [
+      "Infinite being is the most perfect concept of God that we can have in this life."
+    ],
+    "concepts": [
+      "infinite being",
+      "divine infinity",
+      "deity as such",
+      "common law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5934"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6329": {
+    "summary": "Objection: infinite being too is known only confusedly. Grants this, but it is a more perfect concept than confused knowledge of God.",
+    "claims": [],
+    "concepts": [
+      "infinite being",
+      "confused and distinct knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6259"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6392": {
+    "summary": "Reply to the second: infinite being is first known by its name; and even if God could be so known, infinite being would be the more perfect concept and the more evident means of proof.",
+    "claims": [],
+    "concepts": [
+      "infinite being",
+      "nominal definition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e5968"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6453": {
+    "summary": "Restates the third argument.",
+    "claims": [],
+    "concepts": [
+      "infinite being",
+      "order of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6005"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6471": {
+    "summary": "Reply: God is the subject, and infinite being its formal aspect; so infinity is not sought as something demonstrable of God, but as what he most perfectly is. Or we ask rather whether the being that we call God, unknown to us in particular, is infinite.",
+    "claims": [
+      "In our theology God is the subject and infinite being its formal aspect."
+    ],
+    "concepts": [
+      "subject of theology",
+      "infinite being",
+      "formal aspect of the subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6453"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6530": {
+    "summary": "On contingent truths: they are not virtually contained in any subject, since such containing implies a necessary relation. But they are ordered, so that one is first in each matter: that God wills Francis to be saved, from which it follows that he wills him to be in grace.",
+    "claims": [
+      "Contingent truths are not virtually contained in any subject.",
+      "Among contingent truths there is an order, with some first."
+    ],
+    "concepts": [
+      "contingent truths",
+      "virtual containment",
+      "divine will",
+      "predestination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e110-d1e6601": {
+    "summary": "Explains the first subject of a first contingent truth: one who saw God intuitively would see the will to predestine as more immediate to him than the will to give grace, since the end is willed before the means. Such knowledge must be intuitive, since contingent truths concern what exists.",
+    "claims": [
+      "God wills the end for someone before the means to it.",
+      "Contingent truths can be known only intuitively."
+    ],
+    "concepts": [
+      "contingent truths",
+      "predestination",
+      "intuitive and abstractive knowledge",
+      "order of willing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6530"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6671": {
+    "summary": "So the divine essence is the first subject of theology about contingent truths. They are demonstrated from the end, but with necessity of consequence only, since God could beatify without grace or merit. It is their subject for God and the blessed, who see the deity.",
+    "claims": [
+      "The divine essence is the first subject of theology about contingent truths.",
+      "God could beatify someone without grace or merit."
+    ],
+    "concepts": [
+      "subject of theology",
+      "contingent truths",
+      "necessity of consequence",
+      "grace",
+      "merit",
+      "absolute power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6530"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6785": {
+    "summary": "The vision of God's essence stands to theology as the simple grasp of being to metaphysics. It is not itself theology, which is of propositions.",
+    "claims": [
+      "The beatific vision is not itself theological science."
+    ],
+    "concepts": [
+      "beatific vision",
+      "simple and complex knowledge",
+      "theology as science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6671"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6821": {
+    "summary": "The subject of our theology about contingent truths is likewise God as infinite being, since through this they are best made persuasive to us.",
+    "claims": [],
+    "concepts": [
+      "theology in itself and in us",
+      "infinite being",
+      "contingent truths"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6671",
+        "mm30o9-d1e110-d1e5888"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6855": {
+    "summary": "Objection: the Word is rather the subject of contingent truths, since the articles of our redemption are first true of him.",
+    "claims": [],
+    "concepts": [
+      "contingent truths",
+      "Word",
+      "redemption"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6671"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6903": {
+    "summary": "Reply: some contingent truths are first said of the Word, some of the Holy Spirit or the Father, some of the Trinity; and so God, common to the three persons, is the subject, and the persons are as it were its parts. This implies no imperfection, since the nature is communicable but not divisible.",
+    "claims": [
+      "God as common to the three persons is the subject of contingent theological truths."
+    ],
+    "concepts": [
+      "contingent truths",
+      "subject of theology",
+      "divine persons",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6855"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e6976": {
+    "summary": "Uses this against the view that Christ is the first subject. A truth belongs to a science only if it is about its subject, a part of it, or something essentially attributed to it; illustrates this from physics.",
+    "claims": [
+      "A truth belongs to a science only if it concerns its subject, a part of it or something attributed to it."
+    ],
+    "concepts": [
+      "Christ as subject of theology",
+      "subject of a science",
+      "attribution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6530"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7064": {
+    "summary": "But much is demonstrated of the Father and the Holy Spirit, who are neither parts of Christ nor attributed to him; otherwise the eternal would depend on the temporal. So Christ cannot be the subject, either as containing the truths or as a subject with generic unity.",
+    "claims": [
+      "Christ is not the subject of theology."
+    ],
+    "concepts": [
+      "Christ as subject of theology",
+      "attribution",
+      "divine persons"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6976"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7154": {
+    "summary": "Nor even in his divinity has Christ a priority by which the Father could be attributed to him, since there is no essential order within God.",
+    "claims": [
+      "There is no essential order among the divine persons."
+    ],
+    "concepts": [
+      "Christ as subject of theology",
+      "essential order",
+      "divine persons"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7064"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7177": {
+    "summary": "The arguments against relations to creatures also apply, since 'the Word is incarnate' implies only a relation of reason, and a contingent one.",
+    "claims": [],
+    "concepts": [
+      "Christ as subject of theology",
+      "relation to creatures",
+      "incarnation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6976"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7212": {
+    "summary": "On the comparison with medicine: if its subject is the human body, a healthy body of a certain kind cannot be the first subject, since the common body is prior, and since health is an attribute to be demonstrated, which cannot be the formal aspect.",
+    "claims": [
+      "An attribute to be demonstrated cannot be the formal aspect of the subject."
+    ],
+    "concepts": [
+      "subject of medicine",
+      "subject of a science",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e6976"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7267": {
+    "summary": "Applies this to theology: more is first knowable of the Word in himself than of the Word as incarnate, since what is within God is prior to every relation to creatures. So the first science is about God as common to the three persons. Every theological truth is then about him as such, about a person as quasi-part, or about something attributed to him or to a person, like the assumed nature.",
+    "claims": [
+      "The first science about God is prior to any science about Christ.",
+      "Every theological truth concerns God, a divine person or something attributed to them."
+    ],
+    "concepts": [
+      "Christ as subject of theology",
+      "subject of theology",
+      "divine persons",
+      "attribution to God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7212"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7404": {
+    "summary": "Reports Grosseteste's view in the Hexaemeron, that Christ is the subject of theology under a threefold unity. Gives the arguments for it: Christ in his two natures contains all the articles; parts of theology, such as the ten tribes in Hosea, do not fall under God; and some books of Scripture say nothing of God.",
+    "claims": [],
+    "concepts": [
+      "Christ as subject of theology",
+      "articles of faith",
+      "sacred history"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e107"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7462": {
+    "summary": "Reply: contingent truths are not virtually contained in any subject, but have one of which they are immediately said; and for those that belong to the humanity this is the Word.",
+    "claims": [
+      "Contingent truths about the humanity of Christ are said first of the Word."
+    ],
+    "concepts": [
+      "contingent truths",
+      "Word",
+      "humanity of Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7404"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7480": {
+    "summary": "Explains why 'incarnate' is said of the Word before the humanity is understood in him: though he assumed all at once, parts are in a way understood before the whole, and flesh before humanity.",
+    "claims": [],
+    "concepts": [
+      "incarnation",
+      "assumption of human nature",
+      "order of understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7462"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7530": {
+    "summary": "Another explanation, not claimed to be the literal sense: the union, caused by God and founded in the humanity, is understood to end in the Word before the humanity is predicated of him. The humanity is not in him as an accident, but is said of him denominatively, as one substance of another.",
+    "claims": [
+      "The human nature is not in the Word as an accident but is said of him denominatively."
+    ],
+    "concepts": [
+      "hypostatic union",
+      "incarnation",
+      "denominative predication"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7480"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7615": {
+    "summary": "Replies to the opening arguments of the first question. To the first: Boethius speaks of the subject of accidents, not of the subject of consideration, which can be wholly simple. The soul is a simple form and yet a subject of accidents, but it is not supremely simple.",
+    "claims": [
+      "What is supremely simple can be the subject of a science but not of accidents."
+    ],
+    "concepts": [
+      "divine simplicity",
+      "subject of a science",
+      "subject of accidents"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e148"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7660": {
+    "summary": "To the second: Aristotle speaks of the matter from which natural things come, and not of matter as recipient of accidents, which is often their efficient cause, nor of the matter that a science is about.",
+    "claims": [
+      "The subject of an accident can also be its efficient cause."
+    ],
+    "concepts": [
+      "matter",
+      "efficient causality",
+      "subject of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e159"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7722": {
+    "summary": "Scotus holds that the subject is at least a partial efficient cause of the science; this may be said of its entity or of knowledge of it. The second better fits logic, whose subject, the syllogism, is a being of reason and so cannot cause anything absolute.",
+    "claims": [
+      "A being of reason cannot be the efficient cause of a science."
+    ],
+    "concepts": [
+      "subject of a science",
+      "efficient causality",
+      "subject of logic",
+      "being of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7660"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7779": {
+    "summary": "Explains why the subject of a science is called its matter by a likeness to making, whose effect is received in external matter. The act of knowing stays in the knower, but since it ends in an object, this can be called the matter about which it is.",
+    "claims": [
+      "The object is called the matter of a science only by likeness to making."
+    ],
+    "concepts": [
+      "subject of a science",
+      "immanent and transitive action",
+      "matter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7660"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7860": {
+    "summary": "To the third: Aristotle speaks of the subject of a naturally acquired science, which has subjective parts, intrinsic principles and attributes. God has neither the first nor the second, though the persons may be called quasi-parts.",
+    "claims": [
+      "God is a subject without subjective parts or intrinsic principles."
+    ],
+    "concepts": [
+      "subject of a science",
+      "divine persons",
+      "natural science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e189"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7908": {
+    "summary": "On attributes in God: some, such as William of Ware, say that the divine attributes are quasi-attributes. But these belong to metaphysics, which can prove that what we call God is supremely wise and good. There may be others, knowable only through the deity distinctly known, that theology would demonstrate.",
+    "claims": [
+      "That God is supremely wise and good can be proved in metaphysics.",
+      "Some properties of God can be demonstrated only through the deity distinctly known."
+    ],
+    "concepts": [
+      "divine attributes",
+      "metaphysics and theology",
+      "deity as such",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7860"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e7964": {
+    "summary": "On the claim that an attribute is outside the essence of its subject: many wrongly infer that Scotus holds it really distinct in creatures. Reports the views of some who separate real from essential distinction, and of the Parisians who take the attribute for knowledge of it.",
+    "claims": [],
+    "concepts": [
+      "proper attribute",
+      "real distinction",
+      "essential distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e189",
+        "mm30o9-d1e110-d1e1571"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8012": {
+    "summary": "Notes a difficulty for the Parisian reading: Scotus says that an attribute in God is not really caused, but knowledge of it is caused in the blessed. It could be saved only of the divine intellect.",
+    "claims": [],
+    "concepts": [
+      "divine attributes",
+      "knowledge of the blessed",
+      "divine intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7964"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8050": {
+    "summary": "A subject need not have intrinsic principles through which its attributes are demonstrated, as man has a definition; it is enough that it is in its own way their effective principle, as being is of its attributes.",
+    "claims": [
+      "Attributes can be demonstrated of a subject that has no definition."
+    ],
+    "concepts": [
+      "demonstration",
+      "attributes of being",
+      "subject of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e7860"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8083": {
+    "summary": "Replies to the second set of arguments. Augustine's division into things and signs gives only the remote matter of the science; within this one must ask which things, and come to something first to which all else is attributed, which is God.",
+    "claims": [
+      "Everything treated in theology is attributed to God."
+    ],
+    "concepts": [
+      "things and signs",
+      "subject of theology",
+      "attribution to God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e189"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8122": {
+    "summary": "On the four senses of Scripture: what is not the literal sense in one passage is so in another, so that Scripture as a whole has all of them literally.",
+    "claims": [
+      "Every sense of Scripture is literal in some passage."
+    ],
+    "concepts": [
+      "senses of Scripture",
+      "literal sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8083"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8163": {
+    "summary": "To the third, from practical science: the soul is the subject of moral science because its nature shows what man's natural end is, and from this all the means. But it does not show that the end of theology belongs to man, or that end would be known by nature.",
+    "claims": [
+      "The soul is the subject of moral science because it virtually contains its end and means.",
+      "Man's supernatural end cannot be inferred from the nature of the soul."
+    ],
+    "concepts": [
+      "subject of moral science",
+      "natural happiness",
+      "last end",
+      "man as subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e189"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8224": {
+    "summary": "Turns the argument round: man is the subject of moral science as its last end, being loved with the love of friendship for whose sake happiness is desired. The last end of theology is God, who can be loved only for himself; and so he is its subject.",
+    "claims": [
+      "God is the last end of theology and can be loved only for his own sake."
+    ],
+    "concepts": [
+      "love of friendship and of desire",
+      "last end",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8163"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8281": {
+    "summary": "Denies that the end of a science is to induce a form; it is to attain its object by its act.",
+    "claims": [
+      "The end of a science is to attain its object by its own act."
+    ],
+    "concepts": [
+      "end of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e295"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8300": {
+    "summary": "Difficulty: if the soul virtually contains natural happiness, and this is the contemplation of the first separate substance, it would contain the entity of that substance.",
+    "claims": [],
+    "concepts": [
+      "natural happiness",
+      "separate substances",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8163"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8342": {
+    "summary": "Reply: it contains knowledge of it only by concepts common to it and to us, by which we know that there is a first cause or an infinite being, and not its properties.",
+    "claims": [
+      "By nature we know the first substance only through common concepts."
+    ],
+    "concepts": [
+      "natural knowledge of God",
+      "common concepts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8300"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8379": {
+    "summary": "Second: to contain happiness may mean that the soul's nature shows it to be its end, or that the soul can reach it by its own power; both are true of natural happiness.",
+    "claims": [
+      "The soul can reach its natural happiness by its own power."
+    ],
+    "concepts": [
+      "natural happiness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8300"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8403": {
+    "summary": "Turns to the opening arguments of the second question.",
+    "claims": [],
+    "concepts": [
+      "formal aspect of the subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e107"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8420": {
+    "summary": "To the first: these authorities speak of the proximate matter of theology, not of its formal aspect. Christ as restorer and head of the Church is such matter for contingent truths about our restoration.",
+    "claims": [
+      "Christ as restorer is the proximate matter of theology and not its formal subject."
+    ],
+    "concepts": [
+      "God as restorer",
+      "Christ as subject of theology",
+      "contingent truths"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e322"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8438": {
+    "summary": "To the second: denies that God is the adequate subject of metaphysics, which is being as being. God is the noblest thing it considers, but only in common concepts.",
+    "claims": [
+      "The subject of metaphysics is being as being, and God is the noblest thing considered in it."
+    ],
+    "concepts": [
+      "subject of metaphysics",
+      "being as being",
+      "common concepts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e349"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8473": {
+    "summary": "There must be a most general science that demonstrates the attributes common to every being, and this is metaphysics.",
+    "claims": [
+      "There is one most general science of being and its attributes."
+    ],
+    "concepts": [
+      "metaphysics",
+      "attributes of being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8438"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8495": {
+    "summary": "To the third: sides with Avicenna. If physics had to prove the existence of the subject of metaphysics, it would be nobler than metaphysics and prior to it absolutely, not only for us.",
+    "claims": [
+      "Physics does not prove the existence of the subject of metaphysics.",
+      "Physics is prior to metaphysics only in our order of learning."
+    ],
+    "concepts": [
+      "subject of metaphysics",
+      "physics and metaphysics",
+      "nobility of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e369"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8566": {
+    "summary": "Second: the metaphysician too can demonstrate the first being from effects, for many properties that he considers in them could not exist without a cause, and to be producible abstracts from motion and change.",
+    "claims": [
+      "Metaphysics can demonstrate the first being from effects without reference to motion."
+    ],
+    "concepts": [
+      "proof of God's existence",
+      "demonstration from effects",
+      "producibility",
+      "metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8495"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8645": {
+    "summary": "Objection: all our knowledge comes from the senses, so the proof would need a physical middle. Reply: once the terms have been abstracted, necessary propositions can be formed that abstract from matter, as that the whole is greater than its part. The middle abstracts from matter in consideration, not in being.",
+    "claims": [
+      "Necessary propositions can be formed from abstracted terms without dependence on the senses."
+    ],
+    "concepts": [
+      "abstraction",
+      "sensible knowledge",
+      "proof of God's existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8566"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8741": {
+    "summary": "To the last: 'end' and 'good' may be taken for the relation or attribute, or for their foundation, the deity itself, from which goodness as an attribute springs. In the second sense God as deity is the end, and is noblest.",
+    "claims": [
+      "The deity itself is the root of goodness as an attribute."
+    ],
+    "concepts": [
+      "final cause",
+      "divine goodness",
+      "deity as such"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e441"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8778": {
+    "summary": "On the third question, whether theology is about all that is knowable: Henry of Ghent denies it, since the quiddities in the divine essence move the divine intellect by their own power to their truths. Scotus objects that this would debase the divine intellect, which would receive perfection from something other than the essence; and that its object would then be something common, abstracted from all these.",
+    "claims": [
+      "The divine intellect is moved by nothing but the divine essence.",
+      "The adequate object of the divine intellect is the divine essence and nothing common."
+    ],
+    "concepts": [
+      "knowledge of all things",
+      "divine intellect",
+      "object moving the intellect",
+      "divine essence",
+      "divine ideas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e107"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e8970": {
+    "summary": "Third: the divine essence would not be the adequate object, since it could be so only by virtually containing knowledge of everything intelligible.",
+    "claims": [
+      "The divine essence is the first object of God's intellect because it virtually contains knowledge of all things."
+    ],
+    "concepts": [
+      "divine essence",
+      "divine intellect",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8778"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9003": {
+    "summary": "Scotus's own view: God's theology is about everything knowable, since its first object makes everything else actually known in his intellect.",
+    "claims": [
+      "God's theology is about everything knowable."
+    ],
+    "concepts": [
+      "knowledge of all things",
+      "divine knowledge",
+      "divine essence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e8778"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9032": {
+    "summary": "First difficulty: Scotus elsewhere says that secondary objects are produced in known being by an act of the divine intellect, and so not by the essence.",
+    "claims": [],
+    "concepts": [
+      "known being",
+      "divine knowledge",
+      "divine intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9003"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9069": {
+    "summary": "First reply: they are produced by the intellect as immediate and by the essence as remote cause, since the essence is the reason for knowing itself, and by this act for producing the rest.",
+    "claims": [
+      "The divine essence is the remote and the divine intellect the immediate cause of the known being of things."
+    ],
+    "concepts": [
+      "known being",
+      "divine essence",
+      "divine intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9032"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9107": {
+    "summary": "Second: the essence still makes them actually known; and the act by which they are produced is an act of the intellect, but not an act of understanding.",
+    "claims": [],
+    "concepts": [
+      "known being",
+      "act of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9032"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9146": {
+    "summary": "Remarks that this does not mean that the essence causes another knowledge: the one simple act by which God knows himself is made to end also in secondary objects.",
+    "claims": [
+      "God knows himself and all else in one simple act."
+    ],
+    "concepts": [
+      "divine knowledge",
+      "divine simplicity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9003"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9182": {
+    "summary": "Second difficulty, on contingents: if God knows them by virtue of his essence, this contains them virtually, against what Scotus has said.",
+    "claims": [],
+    "concepts": [
+      "contingent truths",
+      "divine knowledge",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9003",
+        "mm30o9-d1e110-d1e6530"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9219": {
+    "summary": "It would also follow that God, whose essence moves his intellect necessarily, would know of necessity which side is true, and so either could err or there would be no contingency.",
+    "claims": [],
+    "concepts": [
+      "contingent truths",
+      "divine knowledge",
+      "contingency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9182"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9253": {
+    "summary": "Reply: the essence as such causes only knowledge of the terms; the divine will determines which side is true; and once this is presupposed, the essence makes the contingent truth actually known.",
+    "claims": [
+      "God knows contingent truths through his essence once his will has determined them."
+    ],
+    "concepts": [
+      "contingent truths",
+      "divine will",
+      "divine knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9182"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9305": {
+    "summary": "Explains the order: in a first moment of nature the divine essence is known, with everything intrinsic to God; in a second the quiddities, through the essence itself and not through knowledge of it; in a third their properties, again through the essence.",
+    "claims": [
+      "God knows creatures through his essence itself and not through his knowledge of it."
+    ],
+    "concepts": [
+      "order of nature",
+      "divine knowledge",
+      "divine essence",
+      "divine ideas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9003"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9392": {
+    "summary": "The essence could not cause knowledge of the properties before that of the quiddities, since as a natural cause it causes the more perfect first. An infinite intellect cannot be perfected by finite quiddities, nor by anything not identical with it.",
+    "claims": [
+      "An infinite intellect can be perfected only by an infinite object identical with it."
+    ],
+    "concepts": [
+      "divine infinity",
+      "divine intellect",
+      "natural causation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9305"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9453": {
+    "summary": "Explains in what sense God's intellect is 'perfected': not by receiving anything, but because its ultimate perfection is in its union by act with the best object.",
+    "claims": [],
+    "concepts": [
+      "divine perfection",
+      "divine intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9392"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9480": {
+    "summary": "The intellects of the blessed can know created quiddities also by the motion of these themselves, which is knowledge in their own kind.",
+    "claims": [
+      "The blessed can know creatures in their own kind as well as in God."
+    ],
+    "concepts": [
+      "knowledge of the blessed",
+      "object moving the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9003"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9514": {
+    "summary": "They can also have theological knowledge of the same truths as shown in the divine essence.",
+    "claims": [],
+    "concepts": [
+      "knowledge of the blessed",
+      "divine essence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9480"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9525": {
+    "summary": "Difficulty: the essence cannot move a created intellect, and what the will causes would not come from the theological object. Reply: it is enough that it come from what is identical with that object or perfectly takes its place, as the divine will does.",
+    "claims": [
+      "Knowledge is theological if it is caused by God's essence or by his will in its place."
+    ],
+    "concepts": [
+      "knowledge of the blessed",
+      "divine will",
+      "theological knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9514"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9575": {
+    "summary": "Is theology about everything even though other sciences know some of it? In itself it is, since everything can be known by virtue of its object; and the same thing can be known in different lights. The theology of the blessed can be about everything, since what is knowable is not infinite.",
+    "claims": [
+      "Theology in itself is about everything knowable.",
+      "The same thing can be known in different lights."
+    ],
+    "concepts": [
+      "knowledge of all things",
+      "theology in itself and in us",
+      "knowledge of the blessed",
+      "light of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9003"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9646": {
+    "summary": "Difficulty: Scotus elsewhere holds that intelligible things are actually infinite in the divine intellect.",
+    "claims": [],
+    "concepts": [
+      "infinity of the intelligible"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9575"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9659": {
+    "summary": "And that Christ's soul can see infinitely many things. Some reply that he here means objects infinite in entity, of which a created intellect cannot know several, and not objects infinite in number or within a genus.",
+    "claims": [],
+    "concepts": [
+      "infinity of the intelligible",
+      "soul of Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9646"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9706": {
+    "summary": "A better reply: they are actually infinite for the divine intellect, to which all are present at once; for a created intellect they are actually finite, and infinite only potentially.",
+    "claims": [
+      "For a created intellect the things it can know are infinite only potentially."
+    ],
+    "concepts": [
+      "infinity of the intelligible",
+      "created intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9646"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9737": {
+    "summary": "Our theology is not in fact about everything knowable; its limit is set by God's will, and for general revelation it is what is contained in Scripture, though more can be given by privilege.",
+    "claims": [
+      "The extent of our theology is fixed by God's will and is what Scripture contains."
+    ],
+    "concepts": [
+      "theology in itself and in us",
+      "limits of theology",
+      "revelation",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9575"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9768": {
+    "summary": "Nor by the common law can it be. First, because it is only about revealed propositions whose terms are naturally known to us, and only confusedly, as taken from sensible things.",
+    "claims": [
+      "Our theology is only about revealed propositions whose terms we know naturally."
+    ],
+    "concepts": [
+      "theology in itself and in us",
+      "revelation",
+      "limits of theology",
+      "common law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9737"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9818": {
+    "summary": "Second, because our theology is faith, and much of what we know is evident; and by some, whose view is also Scotus's own, faith and evident knowledge of the same thing cannot coexist.",
+    "claims": [
+      "Faith and evident knowledge cannot be had together of the same object."
+    ],
+    "concepts": [
+      "faith and science",
+      "evidence",
+      "theology in itself and in us"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9737"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9853": {
+    "summary": "Difficulty: our knowledge would not be theological, since its object does not contain it and we have no distinct knowledge of the theological object.",
+    "claims": [],
+    "concepts": [
+      "theology in itself and in us",
+      "theological knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9768"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9886": {
+    "summary": "Reply: it is enough that it comes from something that imperfectly takes the place of that object.",
+    "claims": [
+      "Our theology comes from what imperfectly takes the place of the theological object."
+    ],
+    "concepts": [
+      "theology in itself and in us",
+      "theological knowledge",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9853"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9905": {
+    "summary": "Both the theology of the blessed and ours can be about everything in some relation, namely that of things to God as deity, which cannot be known unless he is known.",
+    "claims": [
+      "Theology is about all things in their relation to God."
+    ],
+    "concepts": [
+      "attribution to God",
+      "knowledge of all things",
+      "relation of creatures to God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9575"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9934": {
+    "summary": "Concludes that theology is about everything, and is all knowledge that includes no imperfection; so in God it is all knowledge, but not in a created intellect, which can also be moved by things themselves. The relation of creatures to God ends in his essence as such and not in an attribute.",
+    "claims": [
+      "In God all knowledge is theological.",
+      "The dependence of creatures ends in the divine essence as such."
+    ],
+    "concepts": [
+      "knowledge of all things",
+      "divine knowledge",
+      "relation of creatures to God",
+      "divine essence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9905"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e9989": {
+    "summary": "So one cannot know the soul as an image of the Trinity unless the Trinity is known first, distinctly or at least confusedly, and this only by revelation.",
+    "claims": [
+      "The soul can be known as an image of the Trinity only if the Trinity has been revealed."
+    ],
+    "concepts": [
+      "image of God",
+      "Trinity",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9934"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e10034": {
+    "summary": "First doubt: does our theology know these relations distinctly, and then God would be known distinctly, against what has been said; or only confusedly?",
+    "claims": [],
+    "concepts": [
+      "theology in itself and in us",
+      "relation of creatures to God",
+      "confused and distinct knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9905"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e10104": {
+    "summary": "Reply: in fact it is about all of them as confusedly conceived, since we know that all creatures depend on God; distinctly only by special privilege. Even perfect knowledge of a creature would not show its relation to God, since this depends on the term as well.",
+    "claims": [
+      "We know confusedly by revelation that all creatures are related to God.",
+      "Perfect knowledge of a creature does not give knowledge of its relation to God."
+    ],
+    "concepts": [
+      "relation of creatures to God",
+      "confused and distinct knowledge",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e10034"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e10161": {
+    "summary": "Second doubt: knowledge of a relation depends also on its foundation, and so is not purely theological.",
+    "claims": [],
+    "concepts": [
+      "theological knowledge",
+      "relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e9905"
+      ]
+    }
+  },
+  "mm30o9-d1e110-d1e10180": {
+    "summary": "Reply: it is called theological in so far as it depends on God as deity, and not in so far as it depends on the foundation.",
+    "claims": [],
+    "concepts": [
+      "theological knowledge",
+      "relation of creatures to God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e110-d1e10161"
+      ]
+    }
+  }
+}

@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book III dd.23 and 24, Book III and the whole work. No other distinction has interpreted items; Books I and II have none.",
+    "scope": "Ancestor entries for the Prologue of Book I, Book I, Book III dd.23 and 24, Book III and the whole work. No other distinction has interpreted items; Book II has none.",
     "source_structure": "/scta-projectfiles/mm30o9.xml",
     "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
   },
@@ -64,31 +64,38 @@
     }
   },
   "mm30o9": {
-    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on two questions, Book III dd. 23 and 24. Books I and II are not covered at all. In both Lychetus expounds Scotus's text phrase by phrase, defends it, and adds references to Scotus's other works. On d. 23 he explains why infused faith cannot be demonstrated and supplies an answer, from the Quodlibet, to a doubt about its certitude that Scotus left open. On d. 24 he defends Scotus's replies to Aquinas's view that our theology is subalternated to the knowledge of the blessed.",
+    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on the Prologue of Book I and Book III dd. 23 and 24. The other distinctions, and Book II altogether, are not covered. Lychetus expounds Scotus phrase by phrase, raises difficulties of his own, and defends him against Thomists, Henry of Ghent, Gregory of Rimini and Ockham. These parts together give a Scotist account of theology and faith: man needs revelation to know his end; theology has God as deity for its subject, is practical, and is not subordinate to the knowledge of the blessed; faith is held on authority, and infused faith is the firmer because it rests immediately on God. The section of the Prologue on Scripture is a later supplement by another author.",
     "claims": [
+      "Man needs supernatural knowledge in this life in order to act for his last end (Book 1 Prologue).",
+      "Theology is not a science subordinate to that of God and the blessed (Book 1 Prologue).",
+      "God as deity is the subject of theology in itself, and infinite being the first object of ours (Book 1 Prologue).",
+      "Theology is simply a practical science, because it directs love of God (Book 1 Prologue).",
       "Infused faith is held on authority and cannot be demonstrated, and acquired faith suffices for firm assent (Book 3 d. 23).",
       "Infused faith gives a firmer and infallible assent because it rests immediately on God (Book 3 d. 23).",
-      "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24).",
-      "Merely believed principles do not generate science properly speaking (Book 3 d. 24)."
+      "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24)."
     ],
     "concepts": [
+      "necessity of revelation",
+      "authority of Scripture",
+      "subject of theology",
+      "virtual containment",
+      "subordinate science",
+      "theology as practical science",
       "infused and acquired faith",
       "certitude of faith",
-      "faith and science",
-      "subalternation of sciences",
-      "theology as science",
-      "evidence of principles"
+      "faith and science"
     ],
     "_metadata": {
       "level": "work",
       "generation_method": "descendant_summaries",
       "input_ids": [
+        "mm30o9-d1e61",
         "mm30o9-d1e2365"
       ],
       "partial": true,
-      "coverage": "1 of 3 direct children have interpretations",
+      "coverage": "2 of 3 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T13:15:04Z",
+      "generated_at": "2026-12-22T18:35:00Z",
       "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
     }
   },
@@ -115,6 +122,194 @@
       ],
       "model": "claude-opus-5-6",
       "generated_at": "2026-12-22T13:15:04Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e71": {
+    "summary": "Part 1 of the Prologue is a single question, on whether man needs supernatural teaching in this life. Lychetus defends Scotus's answer: man must know his last end and the means to it, and nature can teach him neither, though he has a natural inclination and passive potency to the vision of God. The supernatural character of revealed knowledge comes from its agent.",
+    "claims": [
+      "Man needs supernatural knowledge in this life in order to act for his last end.",
+      "Natural reason cannot know that man is ordered to the vision of God.",
+      "A form is supernatural by relation to its agent and not to what receives it."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "last end",
+      "natural inclination",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e76"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e88": {
+    "summary": "Part 2 of the Prologue is a single question, on whether Scripture sufficiently gives the knowledge that man needs. The commentary on it is a later supplement and not by Lychetus. It argues that the mysteries of faith are evidently credible and have moral, not physical, evidence of truth, so that room is left for faith and the will's pious affection; and that Scripture is sufficient when read with tradition.",
+    "claims": [
+      "The mysteries of faith are evidently credible.",
+      "The mysteries of faith are evidently true with moral but not physical evidence.",
+      "Scripture, read with tradition, contains what is necessary for salvation."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "evident credibility",
+      "moral evidence",
+      "pious affection",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e93"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e105": {
+    "summary": "Part 3 of the Prologue treats three questions on the subject of theology, all in one item; the two other items in this part are marked for deletion in the structure file. A subject virtually contains the truths of its science. God as deity is therefore the subject of theology in itself, and neither Christ nor God as glorifier; our theology has God under the concept of infinite being and rests on revelation.",
+    "claims": [
+      "The subject of a science virtually contains its necessary truths.",
+      "The subject of theology in itself is God under the aspect of deity.",
+      "The subject of our theology is God under the aspect of infinite being."
+    ],
+    "concepts": [
+      "subject of theology",
+      "virtual containment",
+      "deity as such",
+      "infinite being",
+      "theology in itself and in us"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e110"
+      ],
+      "partial": true,
+      "coverage": "1 of 3 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e144": {
+    "summary": "Part 4 of the Prologue asks whether theology is a science and whether it is subordinate to another. In itself it has the certainty and evidence of science without its discursive imperfection. Lychetus defends Scotus's denial that our theology is subordinate to that of the blessed against Aquinas and a recent expositor.",
+    "claims": [
+      "Theology in itself is science as certain and evident knowledge.",
+      "Our theology is not a science subordinate to that of God and the blessed."
+    ],
+    "concepts": [
+      "theology as a science",
+      "subordinate science",
+      "theology of the blessed"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e149"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e162": {
+    "summary": "Part 5 of the Prologue treats in one item the two questions whether theology is practical and what makes a science practical; the other item in this part is marked for deletion in the structure file. A science is practical from its object, by its aptitude to direct an act of the will. Theology directs love of God, the last end, and so is simply practical, though not properly so in God.",
+    "claims": [
+      "Theology is simply a practical science.",
+      "A science is practical from its object and not from its end as end.",
+      "The elicited act of the will is the first praxis."
+    ],
+    "concepts": [
+      "theology as practical science",
+      "praxis",
+      "object and end",
+      "love of God"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e167"
+      ],
+      "partial": true,
+      "coverage": "1 of 2 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e66": {
+    "summary": "The commentary on Scotus's Prologue follows its five parts: the necessity of revelation, the sufficiency of Scripture, and the subject, scientific character and practical character of theology. One line of argument joins them. The end of man is God as he is in himself, whom nature cannot know as such; so our theology rests on revelation, lacks the evidence that its object would give, and is not a science borrowed from the blessed; and since its object is the last end to be loved above all, it is practical. Throughout, Scotus is defended against Aquinas and his expositors, Henry of Ghent, Godfrey of Fontaines, Gregory of Rimini and Ockham. The second part is a later supplement by another author, on the credibility and evidence of the mysteries of faith.",
+    "claims": [
+      "Man needs supernatural knowledge in this life in order to act for his last end.",
+      "Theology is not a science subordinate to that of God and the blessed.",
+      "God as deity is the subject of theology in itself, and infinite being the first object of ours.",
+      "Theology is simply a practical science, because it directs love of God.",
+      "The mysteries of faith are evidently credible, but evidently true only with moral evidence."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "authority of Scripture",
+      "subject of theology",
+      "virtual containment",
+      "subordinate science",
+      "theology as practical science",
+      "evident credibility"
+    ],
+    "_metadata": {
+      "level": "prologue",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e71",
+        "mm30o9-d1e88",
+        "mm30o9-d1e105",
+        "mm30o9-d1e144",
+        "mm30o9-d1e162"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+      "partial": true,
+      "coverage": "5 of 5 direct children have interpretations"
+    }
+  },
+  "mm30o9-d1e61": {
+    "summary": "Partial summary of Book I, resting on the Prologue alone; it says nothing of the distinctions. In the Prologue Lychetus defends Scotus's account of theology: it is necessary because man cannot by nature know his last end; its subject is God as deity; it is neither a strict science in us nor subordinate to that of the blessed; and it is practical, because it directs love of God. The part on Scripture is by a later author.",
+    "claims": [
+      "Man needs supernatural knowledge in this life in order to act for his last end (Book 1 Prologue).",
+      "Theology is not a science subordinate to that of God and the blessed (Book 1 Prologue).",
+      "God as deity is the subject of theology in itself, and infinite being the first object of ours (Book 1 Prologue).",
+      "Theology is simply a practical science, because it directs love of God (Book 1 Prologue)."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "authority of Scripture",
+      "subject of theology",
+      "virtual containment",
+      "subordinate science",
+      "theology as practical science"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e66"
+      ],
+      "partial": true,
+      "coverage": "1 of 46 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
       "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
     }
   }

@@ -1,0 +1,3872 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:25:41Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78xZZ_mm30o9-d1e76.xml"
+  },
+  "mm30o9-d1e76": {
+    "summary": "Lychetus's commentary on the first question of Scotus's Prologue, whether man needs supernatural teaching in this life. Against the philosophers, Scotus argues that man must know his last end, the means to it and what is proper to God, and can know none of these by nature. Lychetus defends the arguments at length: neither human nature nor any act that we experience shows that we are ordered to the vision of God, because relations are known only through their terms. Man has nevertheless a natural inclination and passive potency to it. Knowledge is supernatural by its agent, or because God's will takes the place of the object. He adds criticisms of Aquinas, Henry of Ghent and Cajetan.",
+    "claims": [
+      "Man needs supernatural knowledge in this life in order to act for his last end.",
+      "Natural reason cannot know that man is ordered to the vision of God.",
+      "Man is naturally inclined to the vision of God, but cannot reach it or know this inclination by nature.",
+      "A form is supernatural by relation to its agent and not to what receives it.",
+      "Only God can cause the first assent to a revealed truth."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "last end",
+      "philosophers and theologians",
+      "natural inclination",
+      "supernatural knowledge",
+      "being as object of the intellect",
+      "present state",
+      "assent of faith",
+      "obediential potency"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e76-d1e104",
+        "mm30o9-d1e76-d1e138",
+        "mm30o9-d1e76-d1e188",
+        "mm30o9-d1e76-d1e225",
+        "mm30o9-d1e76-d1e285",
+        "mm30o9-d1e76-d1e336",
+        "mm30o9-d1e76-d1e384",
+        "mm30o9-d1e76-d1e430",
+        "mm30o9-d1e76-d1e517",
+        "mm30o9-d1e76-d1e613",
+        "mm30o9-d1e76-d1e669",
+        "mm30o9-d1e76-d1e691",
+        "mm30o9-d1e76-d1e707",
+        "mm30o9-d1e76-d1e855",
+        "mm30o9-d1e76-d1e900",
+        "mm30o9-d1e76-d1e973",
+        "mm30o9-d1e76-d1e994",
+        "mm30o9-d1e76-d1e1049",
+        "mm30o9-d1e76-d1e1097",
+        "mm30o9-d1e76-d1e1110",
+        "mm30o9-d1e76-d1e1165",
+        "mm30o9-d1e76-d1e1215",
+        "mm30o9-d1e76-d1e1237",
+        "mm30o9-d1e76-d1e1259",
+        "mm30o9-d1e76-d1e1272",
+        "mm30o9-d1e76-d1e1293",
+        "mm30o9-d1e76-d1e1337",
+        "mm30o9-d1e76-d1e1370",
+        "mm30o9-d1e76-d1e1410",
+        "mm30o9-d1e76-d1e1443",
+        "mm30o9-d1e76-d1e1487",
+        "mm30o9-d1e76-d1e1555",
+        "mm30o9-d1e76-d1e1584",
+        "mm30o9-d1e76-d1e1613",
+        "mm30o9-d1e76-d1e1635",
+        "mm30o9-d1e76-d1e1704",
+        "mm30o9-d1e76-d1e1761",
+        "mm30o9-d1e76-d1e1818",
+        "mm30o9-d1e76-d1e1868",
+        "mm30o9-d1e76-d1e1886",
+        "mm30o9-d1e76-d1e1911",
+        "mm30o9-d1e76-d1e1942",
+        "mm30o9-d1e76-d1e2014",
+        "mm30o9-d1e76-d1e2036",
+        "mm30o9-d1e76-d1e2054",
+        "mm30o9-d1e76-d1e2070",
+        "mm30o9-d1e76-d1e2100",
+        "mm30o9-d1e76-d1e2127",
+        "mm30o9-d1e76-d1e2171",
+        "mm30o9-d1e76-d1e2197",
+        "mm30o9-d1e76-d1e2273",
+        "mm30o9-d1e76-d1e2289",
+        "mm30o9-d1e76-d1e2308",
+        "mm30o9-d1e76-d1e2330",
+        "mm30o9-d1e76-d1e2391",
+        "mm30o9-d1e76-d1e2491",
+        "mm30o9-d1e76-d1e2504",
+        "mm30o9-d1e76-d1e2561",
+        "mm30o9-d1e76-d1e2630",
+        "mm30o9-d1e76-d1e2646",
+        "mm30o9-d1e76-d1e2700",
+        "mm30o9-d1e76-d1e2744",
+        "mm30o9-d1e76-d1e2792",
+        "mm30o9-d1e76-d1e2831",
+        "mm30o9-d1e76-d1e2867",
+        "mm30o9-d1e76-d1e2892",
+        "mm30o9-d1e76-d1e2940",
+        "mm30o9-d1e76-d1e2999",
+        "mm30o9-d1e76-d1e3056",
+        "mm30o9-d1e76-d1e3139",
+        "mm30o9-d1e76-d1e3175",
+        "mm30o9-d1e76-d1e3191",
+        "mm30o9-d1e76-d1e3215",
+        "mm30o9-d1e76-d1e3317",
+        "mm30o9-d1e76-d1e3369",
+        "mm30o9-d1e76-d1e3424",
+        "mm30o9-d1e76-d1e3493",
+        "mm30o9-d1e76-d1e3532",
+        "mm30o9-d1e76-d1e3580",
+        "mm30o9-d1e76-d1e3602",
+        "mm30o9-d1e76-d1e3628",
+        "mm30o9-d1e76-d1e3674",
+        "mm30o9-d1e76-d1e3737",
+        "mm30o9-d1e76-d1e3781",
+        "mm30o9-d1e76-d1e3816",
+        "mm30o9-d1e76-d1e3879",
+        "mm30o9-d1e76-d1e3898",
+        "mm30o9-d1e76-d1e3974",
+        "mm30o9-d1e76-d1e4023",
+        "mm30o9-d1e76-d1e4075",
+        "mm30o9-d1e76-d1e4108",
+        "mm30o9-d1e76-d1e4215",
+        "mm30o9-d1e76-d1e4274",
+        "mm30o9-d1e76-d1e4311",
+        "mm30o9-d1e76-d1e4350",
+        "mm30o9-d1e76-d1e4386",
+        "mm30o9-d1e76-d1e4425",
+        "mm30o9-d1e76-d1e4470",
+        "mm30o9-d1e76-d1e4509",
+        "mm30o9-d1e76-d1e4529",
+        "mm30o9-d1e76-d1e4550",
+        "mm30o9-d1e76-d1e4591",
+        "mm30o9-d1e76-d1e4717",
+        "mm30o9-d1e76-d1e4752",
+        "mm30o9-d1e76-d1e4835",
+        "mm30o9-d1e76-d1e4894",
+        "mm30o9-d1e76-d1e4945",
+        "mm30o9-d1e76-d1e4984",
+        "mm30o9-d1e76-d1e5013",
+        "mm30o9-d1e76-d1e5076",
+        "mm30o9-d1e76-d1e5154",
+        "mm30o9-d1e76-d1e5244",
+        "mm30o9-d1e76-d1e5289",
+        "mm30o9-d1e76-d1e5335",
+        "mm30o9-d1e76-d1e5379",
+        "mm30o9-d1e76-d1e5417",
+        "mm30o9-d1e76-d1e5502",
+        "mm30o9-d1e76-d1e5531",
+        "mm30o9-d1e76-d1e5574",
+        "mm30o9-d1e76-d1e5600",
+        "mm30o9-d1e76-d1e5627",
+        "mm30o9-d1e76-d1e5683",
+        "mm30o9-d1e76-d1e5708",
+        "mm30o9-d1e76-d1e5715",
+        "mm30o9-d1e76-d1e5740",
+        "mm30o9-d1e76-d1e5780",
+        "mm30o9-d1e76-d1e5810",
+        "mm30o9-d1e76-d1e5832",
+        "mm30o9-d1e76-d1e5885",
+        "mm30o9-d1e76-d1e5944",
+        "mm30o9-d1e76-d1e5991",
+        "mm30o9-d1e76-d1e6059",
+        "mm30o9-d1e76-d1e6101",
+        "mm30o9-d1e76-d1e6121",
+        "mm30o9-d1e76-d1e6197",
+        "mm30o9-d1e76-d1e6317",
+        "mm30o9-d1e76-d1e6331",
+        "mm30o9-d1e76-d1e6394",
+        "mm30o9-d1e76-d1e6468",
+        "mm30o9-d1e76-d1e6479",
+        "mm30o9-d1e76-d1e6518",
+        "mm30o9-d1e76-d1e6555",
+        "mm30o9-d1e76-d1e6619",
+        "mm30o9-d1e76-d1e6663",
+        "mm30o9-d1e76-d1e6686",
+        "mm30o9-d1e76-d1e6697",
+        "mm30o9-d1e76-d1e6723",
+        "mm30o9-d1e76-d1e6736",
+        "mm30o9-d1e76-d1e6766",
+        "mm30o9-d1e76-d1e6779",
+        "mm30o9-d1e76-d1e6795",
+        "mm30o9-d1e76-d1e6826",
+        "mm30o9-d1e76-d1e6871",
+        "mm30o9-d1e76-d1e6975",
+        "mm30o9-d1e76-d1e7022",
+        "mm30o9-d1e76-d1e7120",
+        "mm30o9-d1e76-d1e7132",
+        "mm30o9-d1e76-d1e7193",
+        "mm30o9-d1e76-d1e7312",
+        "mm30o9-d1e76-d1e7346",
+        "mm30o9-d1e76-d1e7358",
+        "mm30o9-d1e76-d1e7391",
+        "mm30o9-d1e76-d1e7430",
+        "mm30o9-d1e76-d1e7450",
+        "mm30o9-d1e76-d1e7481",
+        "mm30o9-d1e76-d1e7553",
+        "mm30o9-d1e76-d1e7580",
+        "mm30o9-d1e76-d1e7598",
+        "mm30o9-d1e76-d1e7614",
+        "mm30o9-d1e76-d1e7682",
+        "mm30o9-d1e76-d1e7741",
+        "mm30o9-d1e76-d1e7776",
+        "mm30o9-d1e76-d1e7803",
+        "mm30o9-d1e76-d1e7837",
+        "mm30o9-d1e76-d1e7846",
+        "mm30o9-d1e76-d1e7868",
+        "mm30o9-d1e76-d1e7917",
+        "mm30o9-d1e76-d1e7935",
+        "mm30o9-d1e76-d1e8001",
+        "mm30o9-d1e76-d1e8058",
+        "mm30o9-d1e76-d1e8089",
+        "mm30o9-d1e76-d1e8135",
+        "mm30o9-d1e76-d1e8153",
+        "mm30o9-d1e76-d1e8190",
+        "mm30o9-d1e76-d1e8200",
+        "mm30o9-d1e76-d1e8220",
+        "mm30o9-d1e76-d1e8244",
+        "mm30o9-d1e76-d1e8288",
+        "mm30o9-d1e76-d1e8316",
+        "mm30o9-d1e76-d1e8431",
+        "mm30o9-d1e76-d1e8457",
+        "mm30o9-d1e76-d1e8479",
+        "mm30o9-d1e76-d1e8497",
+        "mm30o9-d1e76-d1e8534",
+        "mm30o9-d1e76-d1e8545",
+        "mm30o9-d1e76-d1e8634",
+        "mm30o9-d1e76-d1e8700",
+        "mm30o9-d1e76-d1e8752",
+        "mm30o9-d1e76-d1e8835",
+        "mm30o9-d1e76-d1e8879",
+        "mm30o9-d1e76-d1e8912",
+        "mm30o9-d1e76-d1e8938",
+        "mm30o9-d1e76-d1e8948",
+        "mm30o9-d1e76-d1e9018",
+        "mm30o9-d1e76-d1e9088",
+        "mm30o9-d1e76-d1e9139",
+        "mm30o9-d1e76-d1e9178",
+        "mm30o9-d1e76-d1e9213",
+        "mm30o9-d1e76-d1e9273",
+        "mm30o9-d1e76-d1e9298",
+        "mm30o9-d1e76-d1e9349",
+        "mm30o9-d1e76-d1e9378",
+        "mm30o9-d1e76-d1e9439",
+        "mm30o9-d1e76-d1e9459",
+        "mm30o9-d1e76-d1e9525",
+        "mm30o9-d1e76-d1e9558"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e104": {
+    "summary": "Explains the title of the question: supposing that man is ordered to eternal beatitude as Catholics understand it, and wills it, does he need in this life some special knowledge that he cannot reach by nature? The necessity in question is conditional and not absolute.",
+    "claims": [
+      "The necessity of revealed knowledge is conditional on man's ordination to beatitude."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "beatitude",
+      "present state",
+      "conditional necessity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e76-d1e138": {
+    "summary": "First opening argument: a power that naturally has something common as its adequate object can reach whatever falls under it; and being is the natural adequate object of our intellect, as Avicenna says.",
+    "claims": [],
+    "concepts": [
+      "object of the intellect",
+      "being as object of the intellect",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e104"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e188": {
+    "summary": "Second, from the lesser: if the senses can naturally reach every perfection to which they are ordered, so can the intellect, since nature does not fail in what is necessary.",
+    "claims": [],
+    "concepts": [
+      "intellect and sense",
+      "natural perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e104"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e225": {
+    "summary": "Third: if supernatural teaching is needed because the power is out of proportion to its object, what proportions it must itself be natural or supernatural, and either way there is an infinite regress; so the intellect is of itself proportioned to everything knowable.",
+    "claims": [],
+    "concepts": [
+      "proportion of power and object",
+      "infinite regress",
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e104"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e285": {
+    "summary": "Presents the controversy between philosophers and theologians. If the last perfection of man lay in abstract speculation about the separate substances, as in Aristotle, there would be no difficulty; the question is about the clear vision and enjoyment of God of which the saints speak.",
+    "claims": [],
+    "concepts": [
+      "philosophers and theologians",
+      "last end",
+      "beatific vision",
+      "speculative happiness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e104"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e336": {
+    "summary": "First argument of the philosophers: when a natural agent and what it acts on are close and unhindered, the effect follows; and the agent and possible intellects are such in respect of every knowledge. 'Natural' here is opposed to free, not to supernatural.",
+    "claims": [],
+    "concepts": [
+      "agent intellect",
+      "possible intellect",
+      "natural causation",
+      "philosophers and theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e285"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e384": {
+    "summary": "Explains the wording: an action depends on the active as its efficient cause and on the passive as what receives it, or, if the effect subsists of itself, as what receives its form.",
+    "claims": [],
+    "concepts": [
+      "efficient causality",
+      "receptive potency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e336"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e430": {
+    "summary": "Second argument: the intellect can naturally be perfected by every speculative and practical science, and these divisions are sufficient; so no other knowledge is needed. Explains the division of practical knowledge into what directs action and what directs making.",
+    "claims": [],
+    "concepts": [
+      "division of the sciences",
+      "practical knowledge",
+      "speculative science",
+      "philosophers and theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e285"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e517": {
+    "summary": "Third argument: whoever naturally knows self-evident principles can naturally know all the conclusions virtually included in them, even that God is three and one; for knowledge of a conclusion is caused by that of the principles and their combination in a syllogism.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "demonstration",
+      "natural knowledge",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e285"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e613": {
+    "summary": "Proof of the first part of the minor: the terms of the first principles are the most common and so naturally known first; and when the terms are known, so is the proposition.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "self-evident",
+      "common concepts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e517"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e669": {
+    "summary": "Proof of the second part: since the terms of the first principles are the most common, all conclusions are virtually included in them.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e517"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e691": {
+    "summary": "Introduces Scotus's three arguments against the philosophers, that man, acting for the happiness we expect, needs some purely supernatural knowledge.",
+    "claims": [
+      "Man needs some supernatural knowledge in this life in order to act for his last end."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "last end",
+      "philosophers and theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e285"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e707": {
+    "summary": "First argument: whoever acts for an end through knowledge must know it, and man cannot by nature know distinctly the last end for which he acts. Aristotle either placed it in speculation about separate substances, and erred, or was in doubt, as his remark about whether happiness is a gift of the gods shows.",
+    "claims": [
+      "Whoever acts for an end through knowledge must know that end.",
+      "Man cannot by natural powers know distinctly his last end."
+    ],
+    "concepts": [
+      "last end",
+      "necessity of revelation",
+      "final causality",
+      "error of the philosophers",
+      "happiness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e691"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e855": {
+    "summary": "Proof of the minor from effects. A nature's aptitude for an end can be known in two ways, by distinct knowledge of the nature or by its operations.",
+    "claims": [],
+    "concepts": [
+      "last end",
+      "demonstration from effects",
+      "natural aptitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e707"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e900": {
+    "summary": "Applies this: in this state we know no substance distinctly, and experience no act in ourselves from which it could be concluded that we are ordered to the clear vision of God. Even if we did, perpetual vision would require the immortality of the soul, which is held by faith alone.",
+    "claims": [
+      "No act that we experience shows naturally that we are ordered to the vision of God.",
+      "The immortality of the soul is held by faith alone."
+    ],
+    "concepts": [
+      "last end",
+      "beatific vision",
+      "immortality of the soul",
+      "present state",
+      "knowledge of substances"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e855"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e973": {
+    "summary": "First doubt: the believer acts for the last end and yet by the common law has no distinct knowledge of it.",
+    "claims": [],
+    "concepts": [
+      "last end",
+      "distinct knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e707"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e994": {
+    "summary": "Reply: one must know distinctly whether something is the last end, not know that thing distinctly in itself. By revelation we know that enjoyment of God is the end, and this is enough.",
+    "claims": [
+      "It is enough to know with certainty what the last end is, without knowing it distinctly in itself."
+    ],
+    "concepts": [
+      "last end",
+      "distinct knowledge",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e973"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1049": {
+    "summary": "Second doubt: a philosopher could know that perfect happiness lies in distinct knowledge and love of the most perfect being, and so would neither err nor doubt.",
+    "claims": [],
+    "concepts": [
+      "happiness",
+      "philosophers and theologians",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e707"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1097": {
+    "summary": "Reply: he could not know by nature that such knowledge and love are possible to man.",
+    "claims": [
+      "Natural reason cannot know that the vision of God is possible to man."
+    ],
+    "concepts": [
+      "beatific vision",
+      "last end",
+      "limits of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1049"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1110": {
+    "summary": "Third doubt, on the claim that the end is not known from our acts. First: the will experiences that it is not at rest in anything finite, and so the intellect can know that it is ordered to an infinite being.",
+    "claims": [],
+    "concepts": [
+      "restlessness of the will",
+      "infinite being",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e900"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1165": {
+    "summary": "Second: the intellect experiences that it still desires to know something more perfect, and by Aristotle all men naturally desire to know; so it can know that it is at rest only in the most perfect being.",
+    "claims": [],
+    "concepts": [
+      "natural desire to know",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e900"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1215": {
+    "summary": "Third: we naturally desire the highest beatitude, even in particular, and can know this from our acts.",
+    "claims": [],
+    "concepts": [
+      "natural desire",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e900"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1237": {
+    "summary": "Reply to the first: the argument would hold if reason could know that the clear vision of an infinite object is possible to man.",
+    "claims": [
+      "It cannot be known by nature that the vision of an infinite object is possible to man."
+    ],
+    "concepts": [
+      "beatific vision",
+      "infinite being",
+      "limits of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1110"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1259": {
+    "summary": "That the will wants something does not show that it is possible, since there is willing of the impossible.",
+    "claims": [
+      "Willing something does not prove that it is possible."
+    ],
+    "concepts": [
+      "willing the impossible"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1110",
+        "mm30o9-d1e76-d1e1237"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1272": {
+    "summary": "Natural desire is not for the impossible; but that this desire is natural would first have to be proved by showing its possibility.",
+    "claims": [
+      "That a desire is natural cannot be shown without showing that its object is possible."
+    ],
+    "concepts": [
+      "natural desire",
+      "possibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1110",
+        "mm30o9-d1e76-d1e1237"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1293": {
+    "summary": "Reply to the second: the intellect can know that it desires the most perfect being, but not that it has a natural desire for the clear vision of it; nor would it know the desire under the aspect in which it tends to that end, since a relation is known only from its term.",
+    "claims": [],
+    "concepts": [
+      "natural desire to know",
+      "beatific vision",
+      "knowledge of relations"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1165"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1337": {
+    "summary": "The intellect has an inclination to all being, but not proved to be as knowable intuitively; just as it does not follow that it desires to know the infinite by an infinite knowledge, which is impossible.",
+    "claims": [],
+    "concepts": [
+      "natural inclination",
+      "intuitive knowledge",
+      "infinite being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1165",
+        "mm30o9-d1e76-d1e1293"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1370": {
+    "summary": "Reply to the third: Scotus means a real good that finally brings rest, not the particular beatitude of which the saints speak; we desire it as our own advantage, whereas an object beatifies only as clearly seen and loved with friendship.",
+    "claims": [
+      "The beatific object is loved principally with the love of friendship."
+    ],
+    "concepts": [
+      "natural desire",
+      "beatitude",
+      "affection for the advantageous",
+      "love of friendship"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1215"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1410": {
+    "summary": "Another doubt: Scotus says that to seek the end effectively one must know that it can belong to man for ever, in body and soul; but the end is desirable by its formal aspect, without its duration.",
+    "claims": [],
+    "concepts": [
+      "last end",
+      "perpetuity of beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e900"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1443": {
+    "summary": "Reply: this would be true of the end clearly seen, even if it lasted an instant; but known obscurely, it moves us less effectively unless we know that it lasts, as we do not work hard for a short-lived health.",
+    "claims": [
+      "In this life the last end moves us more effectively if known to be perpetual."
+    ],
+    "concepts": [
+      "last end",
+      "perpetuity of beatitude",
+      "motivation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1410"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1487": {
+    "summary": "Second principal argument: one who acts for an end must know the means to it; but the merits ordered to beatitude depend on their acceptance by the divine will alone, which natural reason cannot know, nor which works, how many, or whether they suffice.",
+    "claims": [
+      "Man cannot know by nature the means necessary to his last end.",
+      "Merit depends on the free acceptance of the divine will."
+    ],
+    "concepts": [
+      "means to the end",
+      "divine acceptance",
+      "merit",
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e691"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1555": {
+    "summary": "Doubt: God has declared that eternal life is reached by keeping the commandments, and one can know naturally whether one keeps them; so one could know for certain that one is worthy of it, which the saints deny.",
+    "claims": [],
+    "concepts": [
+      "certainty of grace",
+      "commandments",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1487"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1584": {
+    "summary": "Reply: one would have to know that one kept them in charity and by its prompting, since charity concurs in every meritorious act; and this cannot be known.",
+    "claims": [
+      "No one can know by nature that he acts from charity."
+    ],
+    "concepts": [
+      "charity",
+      "certainty of grace",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1555"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1613": {
+    "summary": "Turns to Scotus's objections to his own two arguments. The first tries to prove that man can by nature know his last end distinctly, since every created nature depends essentially on its cause.",
+    "claims": [],
+    "concepts": [
+      "last end",
+      "dependence of creatures",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e707"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1635": {
+    "summary": "Doubt about the premise that any proper cause can be known from its effect: neither the effect, nor knowledge of it, nor the premises contain the cause virtually, since the cause is more perfect.",
+    "claims": [],
+    "concepts": [
+      "demonstration from effects",
+      "cause and effect",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1613"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1704": {
+    "summary": "Second doubt: the cause is known neither through the effect as dependent, since a relation is known only from its term, nor through the effect in itself; and yet if it is not known, Aristotle's demonstration from effects perishes.",
+    "claims": [],
+    "concepts": [
+      "demonstration from effects",
+      "knowledge of relations"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1613"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1761": {
+    "summary": "Reply: the effect causes knowledge of the cause only in common concepts. We come to the cause by asking what could produce the effect and dividing until we find it; the cause is thus known first, and only then demonstrated of the subject through the effect.",
+    "claims": [
+      "An effect causes knowledge of its cause only in common concepts.",
+      "In demonstration from effects the cause is first found by inquiry and then demonstrated."
+    ],
+    "concepts": [
+      "demonstration from effects",
+      "cause and effect",
+      "common concepts",
+      "division"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1635"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1818": {
+    "summary": "Reply to the second: the cause is sought from the effect taken in itself; the dependence is known only when both are known, and then the cause can be demonstrated from it.",
+    "claims": [
+      "Knowledge of a dependence presupposes knowledge of both its terms."
+    ],
+    "concepts": [
+      "knowledge of relations",
+      "demonstration from effects",
+      "dependence of creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1704"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1868": {
+    "summary": "First supposition for the objection: a caused thing's dependence on a cause without which it cannot exist is really the same as the thing.",
+    "claims": [
+      "A creature's dependence on the first cause is really identical with the creature."
+    ],
+    "concepts": [
+      "dependence of creatures",
+      "real identity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1613"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1886": {
+    "summary": "Second supposition: whoever knows a dependence distinctly knows its term.",
+    "claims": [],
+    "concepts": [
+      "knowledge of relations"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1613"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1911": {
+    "summary": "Third: a creature's dependence ends in something absolute in God, God as God or that by which he creates.",
+    "claims": [
+      "The dependence of creatures terminates in something absolute in God."
+    ],
+    "concepts": [
+      "dependence of creatures",
+      "deity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1613"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e1942": {
+    "summary": "Builds the objection from these: whoever knows human nature naturally knows its dependence, and so its term, God as God; and the same can be argued from God as last end.",
+    "claims": [],
+    "concepts": [
+      "dependence of creatures",
+      "natural knowledge",
+      "last end",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1868",
+        "mm30o9-d1e76-d1e1886",
+        "mm30o9-d1e76-d1e1911"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2014": {
+    "summary": "Confirmation: the end of a lower nature is known from the nature, and so is man's.",
+    "claims": [],
+    "concepts": [
+      "last end",
+      "natural aptitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1942"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2036": {
+    "summary": "Refers back to the two ways of knowing an aptitude for an end.",
+    "claims": [],
+    "concepts": [
+      "natural aptitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e855"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2054": {
+    "summary": "Possible answer: the argument concludes about man's natural end, as in Aristotle, and not about the end that is reached supernaturally.",
+    "claims": [],
+    "concepts": [
+      "natural and supernatural end",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1942"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2070": {
+    "summary": "Against that answer Scotus brings Augustine. First supposition: a nature and its aptitude are really one, so that whoever knows human nature knows its aptitude and the term of this.",
+    "claims": [],
+    "concepts": [
+      "natural aptitude",
+      "real identity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2054"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2100": {
+    "summary": "Second supposition, from Augustine: to be able to have faith and charity belongs to human nature.",
+    "claims": [
+      "The capacity for faith and charity belongs to human nature."
+    ],
+    "concepts": [
+      "capacity for faith and charity",
+      "human nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2070"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2127": {
+    "summary": "Third: faith and charity have God as God for their object. So whoever knows human nature knows its aptitude for them, and so them and their object.",
+    "claims": [
+      "Faith and charity have God as God for their object."
+    ],
+    "concepts": [
+      "object of faith",
+      "charity",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2070",
+        "mm30o9-d1e76-d1e2100"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2171": {
+    "summary": "Another form of it: faith and charity dispose man to his last end, and whoever naturally knows the disposition knows the end.",
+    "claims": [],
+    "concepts": [
+      "faith",
+      "charity",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2127"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2197": {
+    "summary": "Criticises the new expositor of Aquinas (Cajetan), who says that man is only in obediential potency to faith and charity. Every obediential potency presupposes an aptitude, that is, a non-repugnance, which belongs to the nature; and man has moreover a natural inclination and natural potency to them, as to a perfection that suits him.",
+    "claims": [
+      "Man is in natural and not only obediential potency to faith and charity.",
+      "Every obediential potency presupposes a natural aptitude."
+    ],
+    "concepts": [
+      "obediential potency",
+      "natural potency",
+      "capacity for faith and charity",
+      "natural inclination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2100"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2273": {
+    "summary": "Second objection: man naturally desires this end. Supposes first that natural desire is really the same as the nature.",
+    "claims": [],
+    "concepts": [
+      "natural desire",
+      "real identity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1613"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2289": {
+    "summary": "Supposes second that man's natural desire is for the highest perfection, even in particular, and that the will rests only in an infinite being.",
+    "claims": [
+      "The will can come to rest only in an infinite being."
+    ],
+    "concepts": [
+      "natural desire",
+      "infinite being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2273"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2308": {
+    "summary": "Concludes: man can naturally know himself, and so as desiring his last end, and so that end.",
+    "claims": [],
+    "concepts": [
+      "natural desire",
+      "self-knowledge",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2273",
+        "mm30o9-d1e76-d1e2289"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2330": {
+    "summary": "Third objection: a power comes to rest only in the best thing contained under its adequate object, and whoever knows a power knows its object and so whatever is under it; so the intellect, knowing itself, knows the object to which it is inclined.",
+    "claims": [],
+    "concepts": [
+      "object of the intellect",
+      "natural inclination",
+      "self-knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1613"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2391": {
+    "summary": "Objection to the second principal argument: if man and his end are naturally known, so are the means between them, especially since the necessity of the means is taken from the end, as with health.",
+    "claims": [],
+    "concepts": [
+      "means to the end",
+      "last end",
+      "necessary connection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1487"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2491": {
+    "summary": "Scotus's first answer to the first objection: it concludes only about the end as final cause.",
+    "claims": [],
+    "concepts": [
+      "final causality",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1942"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2504": {
+    "summary": "Explains two senses in which God is man's end. As final cause he is the end of everything, a stone included, since his will makes all things for love of himself; as beatifying, he is an end reached by an operation of the power.",
+    "claims": [
+      "God is the final cause of all things but beatifies only as reached by an act.",
+      "The end that beatifies is the end attained by the operation of a power."
+    ],
+    "concepts": [
+      "final causality",
+      "beatitude",
+      "God as end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2491"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2561": {
+    "summary": "Doubts whether this answer is effective: if man could know God as final cause, he would know him as God and so could know him also as beatifying; and the same follows from efficient causality.",
+    "claims": [],
+    "concepts": [
+      "final causality",
+      "deity",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2504"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2630": {
+    "summary": "Second answer: denies that man can naturally know himself under the aspect in which he is ordered to the end reached by operation.",
+    "claims": [
+      "Man cannot naturally know himself under the aspect in which he is ordered to beatitude."
+    ],
+    "concepts": [
+      "self-knowledge",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1942"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2646": {
+    "summary": "Objection: by Scotus the separated soul and the angel know themselves perfectly, and yet cannot by nature know God as God.",
+    "claims": [],
+    "concepts": [
+      "separated soul",
+      "angelic knowledge",
+      "self-knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2630"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2700": {
+    "summary": "Reply: even perfect self-knowledge does not include distinct knowledge of one's dependence, since a relation can be known only if its term is known. Though really the same as the nature, the relation is formally distinct from it.",
+    "claims": [
+      "A creature's dependence on God is formally distinct from its nature.",
+      "Distinct self-knowledge does not include distinct knowledge of dependence on God."
+    ],
+    "concepts": [
+      "knowledge of relations",
+      "formal distinction",
+      "dependence of creatures",
+      "angelic knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2646"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2744": {
+    "summary": "To the objection that the angel knows himself intuitively, and so his existence, which is the same as that of the relation: intuitive knowledge of a relation depends also on its term, and the existence is the same really but not formally.",
+    "claims": [],
+    "concepts": [
+      "intuitive knowledge",
+      "knowledge of relations",
+      "formal distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2700"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2792": {
+    "summary": "Returns to the text: neither the soul nor our nature can in this state be known naturally in its proper essence, but only in general aspects, as being or substance; and it is not as such that it is ordered to this end.",
+    "claims": [
+      "In this state the soul is naturally known only under general aspects."
+    ],
+    "concepts": [
+      "self-knowledge",
+      "present state",
+      "common concepts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2308"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2831": {
+    "summary": "Explains that the mind is the same as itself in being, but in this state is not proportioned to itself as an object, since only what is sensible can move the intellect now.",
+    "claims": [
+      "In this state only what is sensible moves the intellect."
+    ],
+    "concepts": [
+      "self-knowledge",
+      "present state",
+      "sensible knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2792"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2867": {
+    "summary": "It is proportioned to itself as object only under general aspects drawn from the sensible, which moves the intellect to know itself and everything above it in generality.",
+    "claims": [],
+    "concepts": [
+      "common concepts",
+      "sensible knowledge",
+      "self-knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2831"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2892": {
+    "summary": "Weighs Scotus's concession that a substance's proper end can be known from the substance: this must mean the substance known as ordered to that end, or an angel could by nature know God as God.",
+    "claims": [],
+    "concepts": [
+      "natural aptitude",
+      "last end",
+      "angelic knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2014"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2940": {
+    "summary": "Concludes that both ways fail: our end is known neither from distinct knowledge of human nature nor from any operation that we experience.",
+    "claims": [
+      "Man's last end can be known neither from his nature nor from his acts."
+    ],
+    "concepts": [
+      "last end",
+      "limits of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e855",
+        "mm30o9-d1e76-d1e900"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e2999": {
+    "summary": "Reply to Augustine: the potency for charity belongs to man by a special aspect that he does not share with sensible things, and so it is not naturally knowable; and even if human nature were known, it need not be known in its relation to charity.",
+    "claims": [
+      "Man's capacity for charity is not naturally knowable in this state."
+    ],
+    "concepts": [
+      "capacity for faith and charity",
+      "charity",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2100",
+        "mm30o9-d1e76-d1e2127"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3056": {
+    "summary": "Explains how the reply fits both uses of Augustine's text. God as God is man's natural end in the sense that man is naturally inclined to him, but he cannot be reached naturally, that is, known distinctly, whether by intuition or by abstraction.",
+    "claims": [
+      "God as God is man's natural end by inclination, but not by natural attainment."
+    ],
+    "concepts": [
+      "natural and supernatural end",
+      "natural inclination",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2054",
+        "mm30o9-d1e76-d1e2999"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3139": {
+    "summary": "Doubts whether the argument from natural desire has been answered as regards the separated soul, which knows itself distinctly and so its inclination.",
+    "claims": [],
+    "concepts": [
+      "natural desire",
+      "separated soul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2273"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3175": {
+    "summary": "Reply: it does not know this inclination distinctly as directed to its end, since for this the end must be known first.",
+    "claims": [],
+    "concepts": [
+      "knowledge of relations",
+      "natural inclination",
+      "separated soul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3139"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3191": {
+    "summary": "Reply to the third objection: such an end is not contained under what is the object of the intellect in this state. Scotus seems to suggest that if it were being as being, the end could be known naturally.",
+    "claims": [],
+    "concepts": [
+      "object of the intellect",
+      "present state",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2330"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3215": {
+    "summary": "First difficulty: how can the soul be perfectly present to its intellect and yet not be proportioned to it as object? Nothing but the presence of the object seems needed, either for abstract or for intuitive knowledge.",
+    "claims": [],
+    "concepts": [
+      "self-knowledge",
+      "presence of the object",
+      "intuitive knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2831"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3317": {
+    "summary": "Reply: it is not actually present as an intelligible object, only because God has ordained that in this state our intellect should naturally understand nothing but sensible things and what they include. It is not repugnant to it, as the separated soul and the glorified body show.",
+    "claims": [
+      "That the intellect in this life knows only through the sensible is due to God's ordinance and not to its nature."
+    ],
+    "concepts": [
+      "self-knowledge",
+      "present state",
+      "sensible knowledge",
+      "divine ordinance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3215"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3369": {
+    "summary": "Second difficulty: if we conclude the object of a power from the acts we experience, we can conclude that the most perfect being suits us, since the intellect is not at rest until it knows it.",
+    "claims": [],
+    "concepts": [
+      "natural desire to know",
+      "last end",
+      "infinite being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e1165"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3424": {
+    "summary": "Reply: from knowing the imperfect we desire to know the most perfect, but not under its most perfect aspect unless that is shown to be possible for man; and even if we have such an inclination, it does not follow that we can know by our act that we have it.",
+    "claims": [
+      "Even if man is naturally inclined to the vision of God, he cannot naturally know that he is."
+    ],
+    "concepts": [
+      "natural desire to know",
+      "beatific vision",
+      "limits of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3369"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3493": {
+    "summary": "Third difficulty: Scotus seems to contradict himself, granting that if being were the adequate object, the end could be known naturally, and elsewhere that being is the adequate object by nature, and yet that a separated intellect cannot know God as God.",
+    "claims": [],
+    "concepts": [
+      "being as object of the intellect",
+      "separated soul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3191"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3532": {
+    "summary": "Reply: being can be the adequate object without every being's being naturally knowable, since knowledge also requires the object's presence and activity. The separated intellect does not naturally know being as the adequate object.",
+    "claims": [
+      "That being is the intellect's adequate object does not make every being naturally knowable."
+    ],
+    "concepts": [
+      "being as object of the intellect",
+      "presence of the object",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3493"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3580": {
+    "summary": "Objection: whoever knows a power knows its object, and the separated intellect knows itself distinctly.",
+    "claims": [],
+    "concepts": [
+      "self-knowledge",
+      "object of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3532"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3602": {
+    "summary": "Reply: this holds only if the power is known in its relation to its adequate object.",
+    "claims": [],
+    "concepts": [
+      "knowledge of relations",
+      "object of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3580"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3628": {
+    "summary": "Explains first and second act: the intellect is a sufficient principle of knowing itself and would do so at once if unhindered, but in this state it can be moved only by what is sensible.",
+    "claims": [],
+    "concepts": [
+      "first and second act",
+      "self-knowledge",
+      "present state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2831"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3674": {
+    "summary": "On man in the state of innocence: Scotus speaks here of fallen man. Even if Adam knew his nature distinctly, he need not have known it as ordered to the last end; though perhaps an angel or Adam could know that the clear vision of God is the last end, without knowing God in himself.",
+    "claims": [],
+    "concepts": [
+      "state of innocence",
+      "angelic knowledge",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3628"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3737": {
+    "summary": "Reply on powers and acts: we know a power's object from the acts that we experience, but of a supernatural object we experience no act, and so neither way of knowing it is open.",
+    "claims": [
+      "We experience no act that reaches a supernatural object."
+    ],
+    "concepts": [
+      "supernatural object",
+      "demonstration from effects",
+      "experience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2940"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3781": {
+    "summary": "Notes that when Scotus says that knowledge of the end exceeds the power of fallen nature, he does not imply that unfallen nature had it; that question is simply not raised here.",
+    "claims": [],
+    "concepts": [
+      "fallen nature",
+      "state of innocence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3737"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3816": {
+    "summary": "Reply to the objection to the second argument: it supposes that the end is naturally known, which is denied. Distinguishes means that are such by the nature of the thing, without which the end cannot be had, from means at someone's pleasure: merits are of the second kind, since God could give beatitude without them.",
+    "claims": [
+      "Merits are means to beatitude only by the will of God.",
+      "God could give beatitude without any merit."
+    ],
+    "concepts": [
+      "means to the end",
+      "merit",
+      "divine will",
+      "absolute power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e2391"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3879": {
+    "summary": "Third principal argument against the philosophers: we cannot by nature acquire the knowledge of the last end that those who act for it most need.",
+    "claims": [],
+    "concepts": [
+      "necessity of revelation",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e691"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3898": {
+    "summary": "Explains its scope. Scotus does not mean that we cannot know the first substance in itself, which he denies even of angels, but that we cannot conclude that it is our end under the properties that belong to it alone, as that it beatifies in three persons and contingently.",
+    "claims": [
+      "Natural reason cannot know that God beatifies as three in one and contingently."
+    ],
+    "concepts": [
+      "properties of God",
+      "last end",
+      "Trinity",
+      "divine freedom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3879"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e3974": {
+    "summary": "First supposition: the last end beatifies under its noblest aspect, and the noblest knowledge is of the noblest object under that aspect, and so of God in what is proper to him.",
+    "claims": [],
+    "concepts": [
+      "proper concept of God",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3898"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4023": {
+    "summary": "Second: to will the end rightly, man must will it under the aspect in which it beatifies, and so must know it so. This cannot be had by nature; it would be found in metaphysics, which treats of everything only in general.",
+    "claims": [
+      "Metaphysics does not know the properties proper to God."
+    ],
+    "concepts": [
+      "metaphysics",
+      "proper concept of God",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3898"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4075": {
+    "summary": "Doubt: the subject of metaphysics is being as being; so the perfect metaphysician knows being as being, and so whatever is contained under it.",
+    "claims": [],
+    "concepts": [
+      "subject of metaphysics",
+      "being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4023"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4108": {
+    "summary": "Reply: the metaphysician knows being as the subject of his science, as one real concept common to all being, and demonstrates its general properties. In 'being as being is the subject of metaphysics', 'as' specifies; in 'being as being is the object of the intellect', it reduplicates and covers every being.",
+    "claims": [
+      "Being is a single real concept common to all beings.",
+      "Metaphysics considers being in its common aspect without descending to particular beings."
+    ],
+    "concepts": [
+      "subject of metaphysics",
+      "being as object of the intellect",
+      "univocity of being",
+      "reduplication"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4075"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4215": {
+    "summary": "Second proof: a property can be demonstrated by its proper cause only if what the subject is is known; but we do not know the first substance in itself, both because we know no substance so, and because it is an object that shows itself only by its will.",
+    "claims": [
+      "God is a voluntary object, known in himself only if he wills."
+    ],
+    "concepts": [
+      "demonstration of the reason why",
+      "voluntary object",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3898"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4274": {
+    "summary": "Nor can such properties be demonstrated from effects, which rather mislead. God's effects do not come from him as three, since the formal principle of producing them is one in the three persons.",
+    "claims": [
+      "Creatures do not show the Trinity, since God produces them as one."
+    ],
+    "concepts": [
+      "demonstration from effects",
+      "Trinity",
+      "works of the Trinity outside itself"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4215"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4311": {
+    "summary": "First doubt: Scotus says here that effects mislead us about whether the first cause acts contingently, but elsewhere he proves from an effect that it does.",
+    "claims": [],
+    "concepts": [
+      "divine freedom",
+      "demonstration from effects",
+      "contingency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4274"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4350": {
+    "summary": "First reply: that proof supposes an essential order between first and second causes, which, by the Theoremata, may not be naturally known.",
+    "claims": [
+      "The essential order of causes may not be demonstrable by natural reason."
+    ],
+    "concepts": [
+      "essential order of causes",
+      "contingency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4311"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4386": {
+    "summary": "Second: it supposes that the created will is not the total cause of its act. Third: Scotus says that effects mislead only according to the philosophers' opinion.",
+    "claims": [],
+    "concepts": [
+      "created will",
+      "essential order of causes",
+      "divine freedom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4311"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4425": {
+    "summary": "If it is said that the philosophers admit the essential order: then it must be granted that the contingency of the first cause's action can be demonstrated against them from effects; here Scotus speaks only according to their opinion.",
+    "claims": [
+      "Against philosophers who admit an essential order of causes, God's contingent action can be proved from effects."
+    ],
+    "concepts": [
+      "divine freedom",
+      "demonstration from effects",
+      "philosophers and theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4311",
+        "mm30o9-d1e76-d1e4386"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4470": {
+    "summary": "Such a property could then be known naturally of a first being known confusedly, but not distinctly. The necessity of the first agent is proved, following Averroes and Aristotle, only from a necessary effect.",
+    "claims": [],
+    "concepts": [
+      "confused and distinct knowledge",
+      "necessity of the first cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4425"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4509": {
+    "summary": "Better: for the philosophers there can be nothing new in an effect without something new in the cause, so that a first cause that acted contingently could have a new effect, which they deny.",
+    "claims": [],
+    "concepts": [
+      "necessity of the first cause",
+      "novelty in effects",
+      "philosophers and theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4470"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4529": {
+    "summary": "Objection: if this property can be known by natural reason, the argument that the separate substance's properties cannot be known fails.",
+    "claims": [],
+    "concepts": [
+      "properties of God",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4425"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4550": {
+    "summary": "Reply: a simple property cannot be known distinctly of the first substance; and Scotus means the most perfect property, by which it is the beatific object, or beatifies in three persons, though the persons are not the formal aspect of the object.",
+    "claims": [
+      "The persons are not the formal aspect of the beatific object, though God beatifies only as three."
+    ],
+    "concepts": [
+      "beatific object",
+      "Trinity",
+      "properties of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4529"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4591": {
+    "summary": "Sets out Henry of Ghent's argument against this: if we naturally know the terms of a necessary proposition, we can know the proposition, immediate or mediate. But believer and unbeliever contradict each other about 'God is three and one', and so both know its terms; so it can be known naturally.",
+    "claims": [],
+    "concepts": [
+      "Trinity",
+      "natural knowledge",
+      "mediate and immediate propositions",
+      "believer and unbeliever"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e3898"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4717": {
+    "summary": "First note for the reply: Scotus does not grant that the terms are known distinctly. We know confusedly that some being is three and one; this the believer affirms and the unbeliever denies.",
+    "claims": [
+      "Believer and unbeliever share only a confused concept of the terms 'God' and 'three and one'."
+    ],
+    "concepts": [
+      "confused and distinct knowledge",
+      "believer and unbeliever",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4591"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4752": {
+    "summary": "Explains by an example how from one immediate singular proposition, as that Francis is this sensible thing, many mediate particular ones can be formed by abstracting what is common to its terms, and take their evidence from it.",
+    "claims": [],
+    "concepts": [
+      "mediate and immediate propositions",
+      "abstraction",
+      "evidence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4591"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4835": {
+    "summary": "Applies it: 'the deity is three and one' is immediate, and its terms are not naturally known to us; so neither are the mediate ones drawn from it, such as 'some being is three and one'.",
+    "claims": [
+      "The proposition 'some being is three and one' depends for its evidence on an immediate truth unknown to us."
+    ],
+    "concepts": [
+      "Trinity",
+      "mediate and immediate propositions",
+      "limits of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4752"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4894": {
+    "summary": "Reply to the argument: denies its major premise. A middle term may be essentially ordered between the extremes and convertible with them, as a prior property or a definition; and then it is known when they are.",
+    "claims": [],
+    "concepts": [
+      "middle term",
+      "demonstration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4591"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4945": {
+    "summary": "Gives the reason: such a middle is included in one of the extremes or is the same as it.",
+    "claims": [],
+    "concepts": [
+      "middle term",
+      "definition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4894"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e4984": {
+    "summary": "So when man and the ability to laugh are known, the middle is known at once, whether it is a prior property or a definition.",
+    "claims": [],
+    "concepts": [
+      "middle term"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4945"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5013": {
+    "summary": "But a middle that is particular and falls under universal extremes is not known when they are. 'God is three and one' means for us that some being, which we call God, is so; from being, unity and trinity we do not know the middle, this divine essence.",
+    "claims": [
+      "Knowledge of common terms does not give knowledge of the particular middle that joins them.",
+      "By the common law the deity is not distinctly revealed to anyone in this life."
+    ],
+    "concepts": [
+      "middle term",
+      "Trinity",
+      "divine essence",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4894"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5076": {
+    "summary": "Explains Scotus's remark that the third argument is the strongest, and that the reply to Henry supposes that we conceive God only in a common concept. Even if it is denied and a particular concept drawn from creatures is allowed, it would be less perfect than one caused by the divine will.",
+    "claims": [],
+    "concepts": [
+      "common concepts",
+      "concept of God",
+      "divine will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5013"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5154": {
+    "summary": "Difficulty about that remark, which he explains by two statements: for Scotus, with being common to God and creatures, the truth of 'some being is three and one' depends on an immediate truth about the deity; for Henry, with being analogous, the concept caused by a creature is imperfect and gets its evidence from one caused by the divine essence.",
+    "claims": [],
+    "concepts": [
+      "univocity of being",
+      "analogy of being",
+      "evidence",
+      "concept of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5076"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5244": {
+    "summary": "First objection to that remark: Scotus says elsewhere that a principle known in one light does not prove itself as known in another. So the less perfect concept caused by a creature need not get its evidence from the one caused by the essence.",
+    "claims": [],
+    "concepts": [
+      "evidence",
+      "self-evident",
+      "concept of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5154"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5289": {
+    "summary": "Second objection: if the concept can be had from creatures, supernatural knowledge of it is not simply necessary; this is how Scotus himself argues against Aquinas.",
+    "claims": [],
+    "concepts": [
+      "necessity of revelation",
+      "concept of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5154"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5335": {
+    "summary": "Reply to the first: the case is not like that of the line, where one proposition is seen in two lights. Here there are two propositions, and the mediate one has its evidence from the immediate one about the deity.",
+    "claims": [
+      "'Some being is three and one' has its evidence only from the immediate truth about the deity."
+    ],
+    "concepts": [
+      "evidence",
+      "mediate and immediate propositions",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5244"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5379": {
+    "summary": "Reply to the second: the terms can be conceived by the power of creatures, but the proposition is not evident by it, nor demonstrable by any natural middle. Aquinas, by contrast, held that the same conclusion can be evident by a natural and a supernatural middle.",
+    "claims": [
+      "The terms of the article of the Trinity can be conceived from creatures, but its truth is not made evident by them."
+    ],
+    "concepts": [
+      "evidence",
+      "Trinity",
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5289"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5417": {
+    "summary": "Second difficulty, on the claim that we naturally know the terms of revealed truths. If 'God' signifies the deity, then the deity can be known naturally; if some being conceived confusedly, 'three in persons' is not true of it.",
+    "claims": [],
+    "concepts": [
+      "signification",
+      "concept of God",
+      "divine names"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4717"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5502": {
+    "summary": "First reply: the name signifies God confusedly to me, and the predicate is true of God so taken, though not immediately, but because it is first true of God in himself.",
+    "claims": [],
+    "concepts": [
+      "signification",
+      "confused and distinct knowledge",
+      "divine names"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5417"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5531": {
+    "summary": "Second reply: the name signifies the deity in itself, but it does not follow that it is known, since one can signify more than one understands.",
+    "claims": [
+      "We can signify by a name more than we understand."
+    ],
+    "concepts": [
+      "signification",
+      "divine names",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5417"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5574": {
+    "summary": "Third difficulty, on the claim that whoever knows the extremes can know the middle essentially ordered between them: we know man and the ability to laugh, but not the essential definition, since the last difference is unknown to us.",
+    "claims": [],
+    "concepts": [
+      "middle term",
+      "essential definition",
+      "present state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e4894"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5600": {
+    "summary": "Second: nothing could cause distinct knowledge of such a middle, since only sensible things move the intellect now, and no substantial difference is known in itself.",
+    "claims": [],
+    "concepts": [
+      "middle term",
+      "knowledge of substances",
+      "sensible knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5574"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5627": {
+    "summary": "Reply: Scotus means such a middle as can be had in this state, namely a convertible definition reached by division; and that if the extremes were distinctly known, the essential middle could be known at once. This does not hold of a particular middle.",
+    "claims": [
+      "In this life we do not know the ultimate differences of things."
+    ],
+    "concepts": [
+      "middle term",
+      "essential definition",
+      "division"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5574",
+        "mm30o9-d1e76-d1e5600"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5683": {
+    "summary": "Fourth argument (from Aquinas): a creature ordered to an end for which it is not disposed by nature must be disposed to it, and this is done by supernatural knowledge.",
+    "claims": [],
+    "concepts": [
+      "necessity of revelation",
+      "last end",
+      "disposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e691"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5708": {
+    "summary": "Notes that the text on a perfect agent is clear.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5683"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5715": {
+    "summary": "Fifth argument, from Henry of Ghent: in this state the soul cannot go beyond the action of the agent intellect, which is limited to knowledge had through sense; but whoever wills the last end must know things that do not fall under sense.",
+    "claims": [],
+    "concepts": [
+      "agent intellect",
+      "sensible knowledge",
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e691"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5740": {
+    "summary": "Reports the difficulty that Scotus draws from this: by Henry the pure truth cannot be had through the senses without special illumination, and so the uncreated light could not use the agent intellect as an instrument to know it.",
+    "claims": [],
+    "concepts": [
+      "divine illumination",
+      "agent intellect",
+      "pure truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5715"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5780": {
+    "summary": "Explains why Scotus thinks these two arguments not very effective. Aquinas's supposes what has not been proved, that man is ordered to supernatural knowledge, and that natural knowledge cannot dispose him for it.",
+    "claims": [
+      "Aquinas's argument for the necessity of revelation assumes that man is ordered to supernatural knowledge."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "last end",
+      "begging the question"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5683"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5810": {
+    "summary": "Henry's likewise supposes that knowledge of what is beyond sense is necessary, and that the light of the agent intellect is limited to what is sensible.",
+    "claims": [],
+    "concepts": [
+      "agent intellect",
+      "necessity of revelation",
+      "begging the question"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5715"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5832": {
+    "summary": "Turns to Scotus's own answer, beginning with the distinction of potency: natural, if it inclines to the form; violent, if the form is against its inclination; neutral, if it inclines to neither, as a surface to white or black.",
+    "claims": [],
+    "concepts": [
+      "neutral, natural and violent potency",
+      "natural inclination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e76-d1e5885": {
+    "summary": "Explains that there is no supernaturality in the comparison of what receives to what it receives, since the intellect is naturally inclined to all knowledge as its perfection. A perfection is supernatural by comparison to its agent, when no natural agent, that is, none other than God, can cause it.",
+    "claims": [
+      "A form is supernatural by relation to its agent and not to what receives it.",
+      "The intellect is naturally inclined to every knowledge."
+    ],
+    "concepts": [
+      "supernatural knowledge",
+      "natural and supernatural",
+      "natural inclination",
+      "receptive potency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5832"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5944": {
+    "summary": "In this state the possible intellect is moved only by the agent intellect and the phantasm, so that only the knowledge that these can impress is natural. Notes that they concur only in causing the intelligible species.",
+    "claims": [
+      "In this state natural knowledge is only what the agent intellect and phantasms can cause."
+    ],
+    "concepts": [
+      "agent intellect",
+      "phantasms",
+      "intelligible species",
+      "present state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5885"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e5991": {
+    "summary": "Infers that in this state, neither by nature nor by revelation under the common law, do we have simple and distinct knowledge of any substance, of separate substances, of prime matter or of a singular as singular; we know only what is sensible or included in it.",
+    "claims": [
+      "In this life we have no simple distinct knowledge of any substance or of a singular as singular."
+    ],
+    "concepts": [
+      "knowledge of substances",
+      "knowledge of singulars",
+      "present state",
+      "sensible knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5944"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6059": {
+    "summary": "God could reveal simple distinct knowledge of the deity by privilege, as in a rapture, but not by the common law. Faith is about complex truths whose terms can be known from phantasms: in 'God is three and one' we learn only that some being, which we call God, is so.",
+    "claims": [
+      "Faith concerns revealed propositions whose terms are drawn from sensible things."
+    ],
+    "concepts": [
+      "object of faith",
+      "revelation",
+      "rapture",
+      "concept of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5991"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6101": {
+    "summary": "Refers elsewhere for how one can naturally assent to articles once revealed; they are called supernaturally given because they come only by revelation of the divine will.",
+    "claims": [
+      "Once revealed, the articles can be assented to naturally."
+    ],
+    "concepts": [
+      "acquired faith",
+      "revelation",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6059"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6121": {
+    "summary": "Explains a second sense in which such knowledge is supernatural: it takes the place of a supernatural object. The divine essence, if known, would by itself cause knowledge that God is three and one; the divine will supplies for it, not as something known in which this is seen, but by causing the knowledge immediately.",
+    "claims": [
+      "Revealed knowledge is supernatural also because the divine will takes the place of the supernatural object."
+    ],
+    "concepts": [
+      "supernatural knowledge",
+      "supernatural object",
+      "divine will",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5885"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6197": {
+    "summary": "Distinguishes perfect and imperfect supplying. It is perfect if God causes the distinct knowledge, abstract or intuitive, that the essence would cause if present in a species or in itself; imperfect if he causes only confused knowledge of the truth.",
+    "claims": [
+      "The divine will perfectly supplies for the object when it causes distinct knowledge of God, and imperfectly when it causes confused knowledge."
+    ],
+    "concepts": [
+      "supernatural object",
+      "abstractive knowledge",
+      "intuitive knowledge",
+      "divine will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6121"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6317": {
+    "summary": "Notes that revelation to us supplies imperfectly in this sense.",
+    "claims": [],
+    "concepts": [
+      "revelation",
+      "supernatural object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6197"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6331": {
+    "summary": "Explains that in causing these truths the divine will cannot take the place of any created object, for then a creature, if present, could cause distinct knowledge of the Trinity, and would virtually contain the deity.",
+    "claims": [
+      "No created object can cause distinct knowledge of the Trinity."
+    ],
+    "concepts": [
+      "supernatural object",
+      "virtual containment",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6121"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6394": {
+    "summary": "Explains the difference between the two senses of supernatural knowledge. God could cause immediately in someone the knowledge that man is able to laugh, and this would be supernatural only by its agent. The second sense implies the first, but not the reverse.",
+    "claims": [
+      "Knowledge can be supernatural in its agent without being so in its object."
+    ],
+    "concepts": [
+      "supernatural knowledge",
+      "natural and supernatural",
+      "supernatural object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6121",
+        "mm30o9-d1e76-d1e5885"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6468": {
+    "summary": "Raises a doubt about the claim that the possible intellect is naturally perfected by and inclined to every knowledge.",
+    "claims": [],
+    "concepts": [
+      "natural inclination",
+      "possible intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5885"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6479": {
+    "summary": "Objection: it would then be no more inclined to one knowledge than to another, against Aristotle; and since natural inclination is always as strong as possible, it would be as much at rest in an imperfect knowledge as in a perfect one.",
+    "claims": [],
+    "concepts": [
+      "natural inclination",
+      "natural desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6468"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6518": {
+    "summary": "First reply: it is inclined with all its force to each, but if both were present it would first desire the more perfect.",
+    "claims": [],
+    "concepts": [
+      "natural inclination",
+      "degrees of perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6479"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6555": {
+    "summary": "Second: equal desire does not mean equal rest, since rest depends on the object. Sight tends as intensely to a dim as to a bright object, but rests perfectly only in the best. Aristotle's inference concerns the object's desirability.",
+    "claims": [
+      "Rest depends on the perfection of the object and not on the intensity of the inclination."
+    ],
+    "concepts": [
+      "natural inclination",
+      "rest of the appetite",
+      "natural desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6479"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6619": {
+    "summary": "Second doubt, on the claim that the supernatural is defined by its agent: an angel can teach man, even the articles, and could know the Trinity from an intelligible species of the deity; so this truth could be known through a natural agent.",
+    "claims": [],
+    "concepts": [
+      "angelic teaching",
+      "natural and supernatural",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e5885"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6663": {
+    "summary": "Possible answer: an angel cannot cause knowledge of something purely intelligible in our intellect in this state.",
+    "claims": [],
+    "concepts": [
+      "angelic teaching",
+      "present state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6619"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6686": {
+    "summary": "Rejects it: he could still teach by signs.",
+    "claims": [],
+    "concepts": [
+      "angelic teaching",
+      "signs"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6663"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6697": {
+    "summary": "Further objection: Scotus says that the intellect is proportioned supernaturally both by a mover and by a form, so that the assent itself seems to be supernatural, and not only by comparison to its agent.",
+    "claims": [],
+    "concepts": [
+      "assent of faith",
+      "natural and supernatural"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6619"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6723": {
+    "summary": "First reply: an angel cannot naturally know this truth.",
+    "claims": [
+      "Angels cannot naturally know the Trinity."
+    ],
+    "concepts": [
+      "angelic knowledge",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6619"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6736": {
+    "summary": "Second: even if he could, he could only propose signs in order, and not cause certainty of what is purely intelligible in the wayfarer.",
+    "claims": [
+      "An angel can propose signs of revealed truths but cannot cause certainty of them."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "certitude",
+      "signs"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6619"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6766": {
+    "summary": "Even for 'some being is three and one' he could not cause evidence, since this depends on an immediate truth that is purely intelligible.",
+    "claims": [],
+    "concepts": [
+      "evidence",
+      "angelic teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6736"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6779": {
+    "summary": "Third: even if he could cause certainty, it would not follow that he could cause assent; but the second reply is better.",
+    "claims": [],
+    "concepts": [
+      "assent of faith",
+      "certitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6736"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6795": {
+    "summary": "Reply to the further objection: the assent is supernatural as a form because it is a supernatural form inclining the intellect, but its supernaturality is still by comparison to the agent.",
+    "claims": [
+      "The assent of faith is a supernatural form because of its supernatural cause."
+    ],
+    "concepts": [
+      "assent of faith",
+      "natural and supernatural"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6697"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6826": {
+    "summary": "Scotus's objection to his first three arguments together: either they proceed from faith, and prove nothing against the philosophers, or they do not, and then they prove the opposite of what they claim. Recalls what each concluded: that knowledge of the end, the means and God's properties is necessary and cannot be had by nature.",
+    "claims": [],
+    "concepts": [
+      "necessity of revelation",
+      "philosophers and theologians",
+      "faith and reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e707",
+        "mm30o9-d1e76-d1e1487",
+        "mm30o9-d1e76-d1e3879"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6871": {
+    "summary": "Develops the dilemma: to demonstrate that something must be known, one must know it; so if natural reason shows that knowledge of the end, means and properties is necessary, it already has it.",
+    "claims": [],
+    "concepts": [
+      "necessity of revelation",
+      "demonstration",
+      "self-refutation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6826"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e6975": {
+    "summary": "Reply: natural reason shows that whoever acts for the enjoyment of God as his last end must know determinately whether it is his last end or not. That it is so is known only by theology.",
+    "claims": [
+      "Natural reason can show that man must know determinately what his last end is, but not what it is."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "last end",
+      "faith and reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6826"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7022": {
+    "summary": "Explains this for each argument: natural reason shows that one who acts for an end must know whether this is the end, and whether this, for example charity, is a necessary means to it, without knowing either in itself. Any philosopher would grant this; the answer itself is not naturally known.",
+    "claims": [
+      "The arguments for the necessity of revelation proceed from natural reason without making what is revealed naturally known."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "means to the end",
+      "philosophers and theologians",
+      "faith and reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e6975"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7120": {
+    "summary": "Turns to the philosophers' arguments.",
+    "claims": [],
+    "concepts": [
+      "philosophers and theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e336"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7132": {
+    "summary": "Reply to the first: the major premise is true of a total active cause, but the agent intellect is not such in respect of every object, since the object must concur as another partial cause; and the divine essence is a purely voluntary object.",
+    "claims": [
+      "The object and the intellect are partial causes of knowledge.",
+      "The divine essence is an object that is known only if God wills."
+    ],
+    "concepts": [
+      "agent intellect",
+      "partial causality",
+      "voluntary object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e336"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7193": {
+    "summary": "On the confirmation: 'nature' may mean an intrinsic principle of motion or what is opposed to a free agent, and in neither sense does every natural passive potency have a natural active cause corresponding to it. The soul is naturally inclined to the vision of God and to the infused habits, which no created natural agent can cause. It has a corresponding cause only in the whole order of beings, God.",
+    "claims": [
+      "Not every natural passive potency has a corresponding created natural agent.",
+      "The soul is naturally inclined to the vision of God and to the infused habits."
+    ],
+    "concepts": [
+      "passive and active potency",
+      "nature",
+      "natural inclination",
+      "beatific vision",
+      "infused habits"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e336",
+        "mm30o9-d1e76-d1e7132"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7312": {
+    "summary": "First small difficulty: Scotus here takes Aristotle's definition of nature of an active principle, but elsewhere of a passive one.",
+    "claims": [],
+    "concepts": [
+      "nature",
+      "motion and rest"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7193"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7346": {
+    "summary": "Reply: that it is said of the passive principle does not exclude the active.",
+    "claims": [],
+    "concepts": [
+      "nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7312"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7358": {
+    "summary": "Nor does he here mean to explain Aristotle, but to speak of any intrinsic natural active principle, as heavy things have.",
+    "claims": [],
+    "concepts": [
+      "nature",
+      "motion and rest"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7312"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7391": {
+    "summary": "Second difficulty: he seems to grant that to a natural passive potency there corresponds a supernatural agent as natural, though this agent acts outside itself only freely.",
+    "claims": [],
+    "concepts": [
+      "passive and active potency",
+      "divine freedom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7193"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7430": {
+    "summary": "First reply: he means only that some agent within the whole order of beings corresponds to it, not one that acts by necessity.",
+    "claims": [],
+    "concepts": [
+      "passive and active potency",
+      "order of beings"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7391"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7450": {
+    "summary": "Second: God's will can be called a natural agent because it takes the place of the deity, which, if this were not repugnant to it, would naturally cause the vision of itself, though the will acts freely.",
+    "claims": [],
+    "concepts": [
+      "divine will",
+      "beatific vision",
+      "natural causation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7391"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7481": {
+    "summary": "On Scotus's remark that nature can dispose the soul for a supernatural act: this cannot mean a disposition by the nature of the thing, but only one by God's ordinance, as attrition, which can come from natural powers, disposes to grace.",
+    "claims": [
+      "Natural acts dispose to the supernatural only by God's ordinance.",
+      "Attrition can be had by natural powers and disposes to grace by divine ordinance."
+    ],
+    "concepts": [
+      "disposition",
+      "attrition",
+      "divine ordinance",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7193"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7553": {
+    "summary": "On the objection that this degrades nature: if our happiness lay in speculation, nature would not fail in what is necessary; but to be able to receive a higher one dignifies it.",
+    "claims": [
+      "Nature is dignified by its capacity for a happiness it cannot reach by itself."
+    ],
+    "concepts": [
+      "dignity of human nature",
+      "happiness",
+      "receptive potency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7193"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7580": {
+    "summary": "Notes that some accuse Scotus of contradicting himself, since he proves elsewhere that man cannot reach happiness by nature, and here says that it can be naturally received.",
+    "claims": [],
+    "concepts": [
+      "happiness",
+      "receptive potency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7553"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7598": {
+    "summary": "Reply: there he speaks of the active principle, here of the passive: the soul is in natural potency to receive it.",
+    "claims": [
+      "The soul has a natural potency to receive beatitude but no natural power to acquire it."
+    ],
+    "concepts": [
+      "beatitude",
+      "passive and active potency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7580"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7614": {
+    "summary": "Sets out the argument from Aristotle's On the Heavens: nature gives nothing in vain and fails less in what is nobler; so the soul can naturally attain every perfection to which it is ordered.",
+    "claims": [],
+    "concepts": [
+      "nature does nothing in vain",
+      "natural perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e336"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7682": {
+    "summary": "Reply: Aristotle speaks of the organs that correspond to a power of motion. Man is given a power that has no organ, but not everything else required for its act, since the object is needed too.",
+    "claims": [
+      "Nature gives man the power of knowing God without giving everything required for its act."
+    ],
+    "concepts": [
+      "nature does nothing in vain",
+      "presence of the object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7614"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7741": {
+    "summary": "Another reply: a passive potency may be called natural in relation to the act it receives, without having a natural active potency corresponding to it.",
+    "claims": [],
+    "concepts": [
+      "passive and active potency",
+      "receptive potency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7193"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7776": {
+    "summary": "Third reply: the intellect in itself can receive every knowledge, but in this state only that of sensible things and what they contain.",
+    "claims": [],
+    "concepts": [
+      "possible intellect",
+      "present state",
+      "sensible knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e336"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7803": {
+    "summary": "Explains 'in this state': a stable condition fixed by the laws of divine wisdom, by which our intellect understands only what is represented in phantasms, whether as punishment for original sin or for the natural harmony of the soul's powers.",
+    "claims": [
+      "That the intellect now depends on phantasms is by divine law, whether as a penalty for sin or by the harmony of the powers."
+    ],
+    "concepts": [
+      "present state",
+      "phantasms",
+      "original sin",
+      "divine ordinance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7776"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7837": {
+    "summary": "Asks whether God can give distinct knowledge of the deity to someone in this world.",
+    "claims": [],
+    "concepts": [
+      "knowledge of God",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7803"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7846": {
+    "summary": "Answers that he can, but the intellect would not then receive it as in this state, that is, by phantasms.",
+    "claims": [
+      "God can give a man in this world distinct knowledge of the deity."
+    ],
+    "concepts": [
+      "knowledge of God",
+      "present state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7837"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7868": {
+    "summary": "On the second argument, reports Aquinas's reply: one conclusion can be known by different middles, which make different sciences, as the astronomer and the natural philosopher both prove that the earth is round.",
+    "claims": [],
+    "concepts": [
+      "middle term",
+      "distinction of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e430"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7917": {
+    "summary": "Scotus's objection: if what theology treats can be known by a natural middle as well, supernatural knowledge of it is not simply necessary.",
+    "claims": [
+      "If theological truths could be known by a natural middle, supernatural knowledge of them would not be necessary."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "distinction of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7868"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e7935": {
+    "summary": "Explains the further reply of Aquinas and Godfrey: a habit considered as habit is distinguished by its object, but as form by its principles, so that there can be specifically distinct habits about one conclusion.",
+    "claims": [],
+    "concepts": [
+      "distinction of habits",
+      "formal object",
+      "principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7868"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8001": {
+    "summary": "Scotus's first objection: things cannot be distinct under a higher kind and not under a lower. Every habit is a form, so that habits distinct as forms are distinct as habits.",
+    "claims": [
+      "Habits that are distinct as forms are distinct as habits."
+    ],
+    "concepts": [
+      "distinction of habits",
+      "form"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7935"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8058": {
+    "summary": "Second: it supposes that principles distinguish otherwise than as efficient causes, as Aquinas holds that the object is an extrinsic form of the habit.",
+    "claims": [],
+    "concepts": [
+      "distinction of habits",
+      "formal causality",
+      "efficient causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7935"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8089": {
+    "summary": "Notes that 'principles' here means objects and not premises, or the argument would prove nothing against Aquinas. The object can distinguish a habit only as its efficient cause, since science is caused by the object.",
+    "claims": [
+      "Objects distinguish habits only as efficient causes."
+    ],
+    "concepts": [
+      "distinction of habits",
+      "object of science",
+      "efficient causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8058"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8135": {
+    "summary": "Scotus's own reply: the speculative sciences treat of everything knowable in general, but not of much in particular, such as the simple properties of the first substance.",
+    "claims": [
+      "The natural sciences do not reach the properties proper to God."
+    ],
+    "concepts": [
+      "speculative science",
+      "properties of God",
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e430"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8153": {
+    "summary": "Reports a defence of Aquinas: he does not mean that revelation teaches only what the other sciences teach, but that the same things can be considered through different middles.",
+    "claims": [],
+    "concepts": [
+      "distinction of the sciences",
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e7917"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8190": {
+    "summary": "Rejects it, since the simple necessity of something supernatural is still not shown.",
+    "claims": [],
+    "concepts": [
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8153"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8200": {
+    "summary": "Reports a defence on habit and form: Aquinas means that habits can be distinguished both in the way of forms and in the way proper to habits.",
+    "claims": [],
+    "concepts": [
+      "distinction of habits",
+      "form"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8001"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8220": {
+    "summary": "Rejects it: this is not what Aquinas means, since he asks about a real distinction, and Scotus's argument still stands.",
+    "claims": [],
+    "concepts": [
+      "distinction of habits"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8200"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8244": {
+    "summary": "On the third argument, reports Henry's reply: first principles can be applied only to conclusions about what is sensible, since their terms are drawn from it.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "sensible knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e517"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8288": {
+    "summary": "Notes Scotus's objection, that first principles are also true of what is not sensible, and refers elsewhere on the instant for which contradictories are said of God.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8244"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8316": {
+    "summary": "Judges Henry fairly. If he means that by nature we know now only what is sensible or included in it, he is right and Scotus agrees. If he means that first principles cannot at all be applied to the immaterial, he is wrong: if God revealed the deity distinctly to me, I could apply them at once.",
+    "claims": [
+      "First principles hold of immaterial things as well as sensible ones.",
+      "In this state first principles are applied only to conclusions whose terms are drawn from the sensible."
+    ],
+    "concepts": [
+      "first principles",
+      "present state",
+      "sensible knowledge",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8244",
+        "mm30o9-d1e76-d1e8288"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8431": {
+    "summary": "Reports the reply of Praepositinus: the first principle applies only to the ten categories, into which being is divided.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "categories",
+      "being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e517"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8457": {
+    "summary": "This should be interpreted like Henry's: we cannot by nature apply such contradictories to God in himself, but can ask of some being whether it is blessed or not.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "concept of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8431"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8479": {
+    "summary": "Reports William of Ware's reply: conclusions do not follow from major premises alone, and the minors that must be added are not naturally known.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "demonstration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e517"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8497": {
+    "summary": "Scotus's objection: these minors predicate the subject of the first principle of what falls under it, as 'every animal is a being', and so are known by nature.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "common concepts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8479"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8534": {
+    "summary": "Scotus's own reply: grants that first principles are known by nature, but denies that all conclusions are virtually contained in them.",
+    "claims": [
+      "Not all knowable conclusions are virtually contained in the first principles."
+    ],
+    "concepts": [
+      "first principles",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e517",
+        "mm30o9-d1e76-d1e669"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8545": {
+    "summary": "Explains: a first principle proves of what falls under its subject only the most common predicates, not a particular property. Such a property has its reason in a particular subject, as the ability to laugh in the rational, and not in a common one.",
+    "claims": [
+      "A most common principle proves only the most common predicates of what falls under it.",
+      "A particular property is not virtually included in a common subject."
+    ],
+    "concepts": [
+      "first principles",
+      "virtual containment",
+      "proper attribute"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8534"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8634": {
+    "summary": "Gives the logical reason: under the predicate of a universal affirmative one cannot descend to particulars, or there is a fallacy of the consequent. Holds against others that no form of descent, not even disjunct, is allowed under a term in merely confused supposition.",
+    "claims": [
+      "No descent is allowed under a term that has merely confused supposition."
+    ],
+    "concepts": [
+      "supposition",
+      "descent to singulars",
+      "fallacy of the consequent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8545"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8700": {
+    "summary": "Objection that one can descend under the predicate of the first principle, and reply: one can descend under both distributed subjects, any being and any contradiction, but not to which part of the contradiction is true.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "contradiction",
+      "descent to singulars"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8634"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8752": {
+    "summary": "Turns to the opening arguments. To the first, reports William of Ware's distinction: a natural object may be that to which a power is inclined, or that which it can reach by natural causes; in the second sense the intellect could know the adequate object without being able to know everything under it.",
+    "claims": [],
+    "concepts": [
+      "object of the intellect",
+      "natural inclination",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e138"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8835": {
+    "summary": "Continues it: being as being is granted to be the natural object in both senses, but the conclusion only in the first.",
+    "claims": [],
+    "concepts": [
+      "being as object of the intellect",
+      "natural inclination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8752"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8879": {
+    "summary": "Scotus's objection: this reply destroys itself. Explains what an adequate object is: what is found in everything that the power can perceive.",
+    "claims": [],
+    "concepts": [
+      "object of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8835"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8912": {
+    "summary": "Nothing can be naturally the first object of a power unless everything under it is naturally an object of it; otherwise it would exceed the power and not be adequate.",
+    "claims": [
+      "What is naturally the adequate object of a power includes only what the power can naturally reach."
+    ],
+    "concepts": [
+      "object of the intellect",
+      "natural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8879"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8938": {
+    "summary": "Names the fallacy in the argument, a change from 'this something' to 'of what kind'.",
+    "claims": [],
+    "concepts": [
+      "fallacy of figure of speech"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8835"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e8948": {
+    "summary": "Explains: I can naturally conceive being in general in one act, but this is not to know being as the adequate object, as included in everything intelligible. Rejects the reply of Francis (of Meyronnes), that one can know everything under the aspect of being and not in its own.",
+    "claims": [
+      "To know the concept of being in general is not to know being as the adequate object of the intellect."
+    ],
+    "concepts": [
+      "being as object of the intellect",
+      "common concepts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e8912",
+        "mm30o9-d1e76-d1e8938"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9018": {
+    "summary": "Scotus's own reply: denies that being as being is the adequate object that the intellect can reach by natural causes. In this state that is the essence of sensible things; for the created intellect by its nature, it is limited being. Being as common to finite and infinite is its natural object only as that to which it is inclined.",
+    "claims": [
+      "In this state the adequate object that the intellect can naturally reach is the essence of sensible things.",
+      "Being as being is the natural object of the intellect only by inclination.",
+      "The adequate object naturally attainable by a created intellect is limited being."
+    ],
+    "concepts": [
+      "being as object of the intellect",
+      "present state",
+      "quiddity of sensible things",
+      "natural inclination",
+      "finite being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e138",
+        "mm30o9-d1e76-d1e8752"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9088": {
+    "summary": "Confirms it from the greater: no power can by itself know even whiteness without the object's concurrence, though it is more perfect than whiteness; still less can it know a purely supernatural object by natural causes.",
+    "claims": [
+      "No cognitive power can produce its act without the concurrence of the object or of what takes its place."
+    ],
+    "concepts": [
+      "presence of the object",
+      "supernatural object",
+      "partial causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9018"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9139": {
+    "summary": "Difficulty: if we know by nature that the intellect is inclined to being as being, we can conclude that man is ordered to the most perfect being, and so know his last end.",
+    "claims": [],
+    "concepts": [
+      "natural inclination",
+      "last end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9018"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9178": {
+    "summary": "First reply: this inclination is not naturally known, since one would have to prove first that the intellect can come to rest in the most perfect being.",
+    "claims": [
+      "That the created intellect is naturally inclined to being as being is not naturally known."
+    ],
+    "concepts": [
+      "natural inclination",
+      "limits of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9139"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9213": {
+    "summary": "Second: even if it were known, it would not follow that the end can be reached by nature, nor that the intellect is known as ordered to it as last end.",
+    "claims": [],
+    "concepts": [
+      "natural inclination",
+      "last end",
+      "knowledge of relations"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9139"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9273": {
+    "summary": "Last: even if it were known that the intellect rests only in the most perfect being, it would not be known how it rests in it, whether by vision, enjoyment or otherwise.",
+    "claims": [],
+    "concepts": [
+      "rest of the appetite",
+      "beatific vision",
+      "enjoyment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9139"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9298": {
+    "summary": "On the third opening argument: the possible intellect is proportioned to 'God is three and one' in so far as it is naturally inclined to know it, but not as something that can be moved to it by phantasms and the agent intellect.",
+    "claims": [
+      "The intellect is proportioned to revealed truths by inclination but not to natural movers toward them."
+    ],
+    "concepts": [
+      "proportion of power and object",
+      "possible intellect",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e225"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9349": {
+    "summary": "It is proportioned by something else in two ways: by a supernatural mover that reveals, and by a form, the assent itself.",
+    "claims": [],
+    "concepts": [
+      "proportion of power and object",
+      "revelation",
+      "assent of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9298"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9378": {
+    "summary": "Distinguishes knowledge and assent. God first causes knowledge of the truth and then assent to it. Believer and unbeliever both understand what is said, but only the believer assents. This concerns the very first assent; I can now assent by giving credence to the saints, but no one could have done so firmly had it not been revealed to someone first.",
+    "claims": [
+      "Knowing what an article means and assenting to it are distinct acts.",
+      "No one could firmly assent to the articles unless they had first been revealed to someone."
+    ],
+    "concepts": [
+      "assent of faith",
+      "believer and unbeliever",
+      "revelation",
+      "acquired faith",
+      "testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9349"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9439": {
+    "summary": "The proportioning agent is supernatural, since only the divine will causes this knowledge and assent; and so is the assent.",
+    "claims": [],
+    "concepts": [
+      "assent of faith",
+      "divine will",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9349"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9459": {
+    "summary": "Reply to the charge of infinite regress: the possible intellect is of itself in obediential potency to the supernatural agent, and so is sufficiently proportioned to be moved by it immediately to any knowledge and any assent.",
+    "claims": [
+      "The intellect is of itself in obediential potency to God and needs nothing further to be moved by him."
+    ],
+    "concepts": [
+      "obediential potency",
+      "infinite regress",
+      "possible intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e225",
+        "mm30o9-d1e76-d1e9439"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9525": {
+    "summary": "Adds that obediential potency extends only to what a thing is capable of; and the intellect is naturally capable of this assent, being inclined to receive it.",
+    "claims": [
+      "A thing is in obediential potency only to what it is capable of receiving."
+    ],
+    "concepts": [
+      "obediential potency",
+      "natural inclination",
+      "assent of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9459"
+      ]
+    }
+  },
+  "mm30o9-d1e76-d1e9558": {
+    "summary": "Concludes that the series stops at the second step. The revealed truth cannot by itself move the intellect to assent, but the supernatural agent can immediately cause the assent that proportions the intellect to it.",
+    "claims": [
+      "A revealed truth is not by itself enough to move the intellect to assent.",
+      "Only a supernatural agent can immediately cause the assent that proportions the intellect to a revealed truth."
+    ],
+    "concepts": [
+      "assent of faith",
+      "divine causality",
+      "revelation",
+      "infinite regress"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e76-d1e9459"
+      ]
+    }
+  }
+}
