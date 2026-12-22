@@ -1,0 +1,235 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T12:59:10Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78x15_mm30o9-d1e5173.xml"
+  },
+  "mm30o9-d1e5173": {
+    "summary": "Lychetus's commentary on Scotus's question (Ordinatio III d.24) whether someone can have science and faith together about revealed credibles. He limits the question to coexistence, announces that Scotus rejects two opinions before giving his own answer, and expounds the first, that of Aquinas: our theology is subalternated to the knowledge of the blessed and so can be science while resting on faith. The remaining paragraphs defend Scotus's rejection of the arguments for this view. A subalternated science is science only for one who possesses the subalternating science and can resolve its conclusions into evident principles; believed principles yield science only per accidens; and the evidence of principles comes from the apprehension of their terms and not from inductive argument. The commentary does not expound the second opinion or Scotus's own solution.",
+    "claims": [
+      "A subalternated science is science only for one who also possesses the subalternating science.",
+      "Merely believed principles do not generate science properly speaking, but only science per accidens.",
+      "The subalternation of our theology to the knowledge of the blessed therefore does not show that science and faith coexist in the believer.",
+      "Principles are evident from the apprehension of their terms and not through inductive argument."
+    ],
+    "concepts": [
+      "faith and science",
+      "subalternation of sciences",
+      "theology as science",
+      "evidence of principles",
+      "induction",
+      "knowledge of the blessed"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e5173-d1e106",
+        "mm30o9-d1e5173-d1e111",
+        "mm30o9-d1e5173-d1e134",
+        "mm30o9-d1e5173-d1e145",
+        "mm30o9-d1e5173-d1e212",
+        "mm30o9-d1e5173-d1e217",
+        "mm30o9-d1e5173-d1e300",
+        "mm30o9-d1e5173-d1e351",
+        "mm30o9-d1e5173-d1e395",
+        "mm30o9-d1e5173-d1e482"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e106": {
+    "summary": "Printed rubric marking the start of Lychetus's commentary on Scotus's question; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e111": {
+    "summary": "Sets the scope of the question. Lychetus reports that Scotus distinguishes two possible articles: whether there can be science of revealed articles at all, which is not treated here, and whether science and faith can coexist about revealed objects of belief, which is the subject of the question.",
+    "claims": [
+      "The question concerns only whether science and faith about revealed credibles can exist together, not whether science of revealed articles is possible absolutely."
+    ],
+    "concepts": [
+      "faith and science",
+      "revealed credibles",
+      "division of the question"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e134": {
+    "summary": "Outlines Scotus's procedure in the second article: he first reports and rejects two opinions, then answers the question himself. The commentary that follows treats only the first opinion, that of Aquinas, and the replies to its arguments.",
+    "claims": [],
+    "concepts": [
+      "division of the question"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173-d1e111"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e145": {
+    "summary": "Expounds the first opinion, which Lychetus attributes to Aquinas (Summa I q.1 a.2): subalternated science can coexist with faith about revealed credibles, but subalternating science cannot. A subalternating science has immediate principles, known through their terms from the evidence of the thing; a subalternated science receives its principles from the higher one and supposes them to be true. The blessed therefore have vision and not faith, while our theology, subalternated to theirs, can exist together with faith.",
+    "claims": [
+      "A subalternating science has immediate principles known propter quid from the evidence of the thing.",
+      "A subalternated science takes its principles from the subalternating science and supposes them to be true.",
+      "The knowledge of the blessed excludes faith, because it is vision (opinion of Aquinas).",
+      "Our theology is subalternated to the theology of the blessed and so can coexist with faith (opinion of Aquinas)."
+    ],
+    "concepts": [
+      "subalternation of sciences",
+      "theology as subalternated science",
+      "knowledge of the blessed",
+      "evidence of the thing",
+      "propter quid knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173-d1e134"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e212": {
+    "summary": "Printed rubric introducing the next portion of commentary, on Scotus's replies to the arguments for Aquinas's opinion.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173-d1e145",
+        "mm30o9-d1e5173-d1e217"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e217": {
+    "summary": "Explains Scotus's reply to Aquinas's first argument by separating what a subalternated science is in itself from what it is for a given knower. In itself it is true science, since its conclusions can ultimately be resolved into principles that are per se known in the higher science. But it is science only for someone able to make that resolution, and so only for someone who has the subalternating science. Whoever lacks geometry can have opinion about a conclusion of optics, but not science.",
+    "claims": [
+      "A subalternated science is in itself true science, because its conclusions are resolvable into the per se known principles of the subalternating science.",
+      "A subalternated science is science only for one who also possesses the subalternating science.",
+      "Without geometry one can have opinion, but not science, about the conclusions of optics."
+    ],
+    "concepts": [
+      "subalternation of sciences",
+      "resolution into principles",
+      "science in itself and in the knower",
+      "opinion",
+      "optics and geometry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173-d1e145"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e300": {
+    "summary": "Explains the reply to the second argument, which inferred from the distinction between the habits of optics and geometry that one could be an expert in optics without being a geometer. Scotus grants that the habits are distinct but denies the inference: the principles of demonstration in optics are only believed and supposed there and are demonstrated in geometry, so optics as a science cannot be possessed without geometry.",
+    "claims": [
+      "Optics and geometry are distinct habits.",
+      "The distinction between two habits does not entail that the subalternated one can be possessed without the subalternating one.",
+      "The principles of optics are merely believed within optics and are demonstrated in geometry."
+    ],
+    "concepts": [
+      "distinction of habits",
+      "subalternation of sciences",
+      "optics and geometry",
+      "supposed principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173-d1e217"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e351": {
+    "summary": "Replies to the authority of Aristotle, which had been cited for the opinion that believed principles suffice for science. Lychetus says that Aristotle speaks there of science only per accidens: whoever gives credence to principles that are not better known than the conclusion has science accidentally. He cites Averroes's gloss to the same effect and concludes that the authority tells against the opinion. The wording of the quotation from Aristotle appears to be corrupt.",
+    "claims": [
+      "One who merely believes the principles has science of the conclusion only accidentally.",
+      "True science requires that the principles be known to the knower.",
+      "Aristotle's text supports the opposite of the opinion for which it was cited."
+    ],
+    "concepts": [
+      "science per accidens",
+      "belief in principles",
+      "Posterior Analytics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173-d1e145",
+        "mm30o9-d1e5173-d1e217"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e395": {
+    "summary": "Begins the reply to the authority of Averroes by distinguishing two senses of induction. Taken as a species of argument, induction does not suffice for science, because a universal is not known scientifically by being deduced from particulars. The evidence of principles does not depend on singulars: once terms such as 'whole' and 'part' are apprehended and combined, the intellect assents evidently. No further reason can be given for this than that the intellect and the terms are of such a kind.",
+    "claims": [
+      "Induction as a species of argumentation does not suffice to produce science.",
+      "The evidence of principles does not depend on singulars, and would remain even if no singular existed.",
+      "The intellect assents evidently to a principle from the mere apprehension and combination of its terms.",
+      "No other reason can be given why some propositions are per se known than the nature of their terms and of the intellect."
+    ],
+    "concepts": [
+      "induction",
+      "per se known propositions",
+      "apprehension of terms",
+      "evident assent",
+      "knowledge of principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173-d1e351"
+      ]
+    }
+  },
+  "mm30o9-d1e5173-d1e482": {
+    "summary": "Completes the reply with the second sense of induction: any knowledge that arises from the senses. In this sense knowledge of principles does depend on sense, since we apprehend their terms through it. But not every knowledge of the terms is enough for principles that generate science; the terms must be known under their proper notions. Confused knowledge of them suffices in some sciences, such as subalternated ones, provided that it can be reduced to distinct knowledge. A proposition per se known from terms confusedly grasped is also per se known from terms distinctly grasped, but not the reverse. Lychetus adds that Scotus here says that the metaphysician considers the quiddities of natural science distinctly, and notes that Scotus seems to hold the opposite in his questions on Metaphysics IX.",
+    "claims": [
+      "Knowledge of principles depends on sense insofar as their terms are apprehended through the senses.",
+      "Principles that generate science require knowledge of the terms under their proper notions.",
+      "In some sciences confused knowledge of the terms suffices, if it can be reduced to distinct knowledge.",
+      "What is per se known from terms confusedly known is per se known from terms distinctly known, but not conversely."
+    ],
+    "concepts": [
+      "induction",
+      "sense knowledge",
+      "confused and distinct knowledge",
+      "per se known propositions",
+      "metaphysics and natural science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e5173-d1e395"
+      ]
+    }
+  }
+}

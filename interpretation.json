@@ -1,0 +1,80 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
+    "generated_at": "2026-12-22T13:00:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-ancestors-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "scope": "Ancestor entries for Book III d.24, Book III and the whole work. No other distinction has interpreted items; Books I and II have none.",
+    "source_structure": "/scta-projectfiles/mm30o9.xml",
+    "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
+  },
+  "mm30o9-d1e5168": {
+    "summary": "Book III, distinction 24 consists of a single question, Lychetus's commentary on Scotus's question whether science and faith about revealed credibles can coexist. He expounds Aquinas's opinion that our theology, as subalternated to the knowledge of the blessed, can be science while resting on faith, and defends Scotus's replies to it. A subalternated science is science only for one who also has the subalternating science; believed principles yield science only per accidens; and principles are evident from the apprehension of their terms, not from inductive argument. The commentary does not expound the second opinion that it announces or Scotus's own solution.",
+    "claims": [
+      "A subalternated science is science only for one who also possesses the subalternating science.",
+      "Merely believed principles do not generate science properly speaking.",
+      "Principles are evident from the apprehension of their terms."
+    ],
+    "concepts": [
+      "faith and science",
+      "subalternation of sciences",
+      "theology as science",
+      "evidence of principles",
+      "induction"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e5173"
+      ]
+    }
+  },
+  "mm30o9-d1e2365": {
+    "summary": "Partial summary of Book III, resting on only one of its 10 divisions, distinction 24, on whether science and faith can coexist. It says nothing of the other distinctions. There Lychetus defends Scotus's rejection of Aquinas's view that our theology is a science subalternated to the knowledge of the blessed: such a science is science only for one who has the subalternating science as well.",
+    "claims": [
+      "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24).",
+      "Merely believed principles do not generate science properly speaking (Book 3 d. 24)."
+    ],
+    "concepts": [
+      "faith and science",
+      "subalternation of sciences",
+      "theology as science",
+      "evidence of principles"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e5168"
+      ],
+      "partial": true,
+      "coverage": "1 of 10 direct children have interpretations"
+    }
+  },
+  "mm30o9": {
+    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on a single question, Book III d. 24. Books I and II are not covered at all. In that question Lychetus sets out Scotus's procedure, expounds the opposed opinion of Aquinas that our theology is subalternated to the knowledge of the blessed, and defends Scotus's replies to it, adding references to Scotus's other works.",
+    "claims": [
+      "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24).",
+      "Merely believed principles do not generate science properly speaking (Book 3 d. 24)."
+    ],
+    "concepts": [
+      "faith and science",
+      "subalternation of sciences",
+      "theology as science",
+      "evidence of principles"
+    ],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e2365"
+      ],
+      "partial": true,
+      "coverage": "1 of 3 direct children have interpretations"
+    }
+  }
+}
