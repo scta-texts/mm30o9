@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book III d.24, Book III and the whole work. No other distinction has interpreted items; Books I and II have none.",
+    "scope": "Ancestor entries for Book III dd.23 and 24, Book III and the whole work. No other distinction has interpreted items; Books I and II have none.",
     "source_structure": "/scta-projectfiles/mm30o9.xml",
     "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
   },
@@ -34,12 +34,16 @@
     }
   },
   "mm30o9-d1e2365": {
-    "summary": "Partial summary of Book III, resting on only one of its 10 divisions, distinction 24, on whether science and faith can coexist. It says nothing of the other distinctions. There Lychetus defends Scotus's rejection of Aquinas's view that our theology is a science subalternated to the knowledge of the blessed: such a science is science only for one who has the subalternating science as well.",
+    "summary": "Partial summary of Book III, resting on only two of its 10 divisions, distinctions 23 and 24, both on faith. It says nothing of the other distinctions. In d. 23 Lychetus expounds Scotus's view that acquired faith suffices for firm assent and that infused faith is held on authority only, and adds that infused faith gives a firmer and infallible assent. In d. 24 he defends Scotus's rejection of Aquinas's view that our theology is a science subalternated to the knowledge of the blessed: such a science is science only for one who has the subalternating science as well.",
     "claims": [
+      "Infused faith is held on authority and cannot be demonstrated, and acquired faith suffices for firm assent (Book 3 d. 23).",
+      "Infused faith gives a firmer and infallible assent because it rests immediately on God (Book 3 d. 23).",
       "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24).",
       "Merely believed principles do not generate science properly speaking (Book 3 d. 24)."
     ],
     "concepts": [
+      "infused and acquired faith",
+      "certitude of faith",
       "faith and science",
       "subalternation of sciences",
       "theology as science",
@@ -49,19 +53,27 @@
       "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
+        "mm30o9-d1e5158",
         "mm30o9-d1e5168"
       ],
       "partial": true,
-      "coverage": "1 of 10 direct children have interpretations"
+      "coverage": "2 of 10 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:15:04Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
     }
   },
   "mm30o9": {
-    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on a single question, Book III d. 24. Books I and II are not covered at all. In that question Lychetus sets out Scotus's procedure, expounds the opposed opinion of Aquinas that our theology is subalternated to the knowledge of the blessed, and defends Scotus's replies to it, adding references to Scotus's other works.",
+    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on two questions, Book III dd. 23 and 24. Books I and II are not covered at all. In both Lychetus expounds Scotus's text phrase by phrase, defends it, and adds references to Scotus's other works. On d. 23 he explains why infused faith cannot be demonstrated and supplies an answer, from the Quodlibet, to a doubt about its certitude that Scotus left open. On d. 24 he defends Scotus's replies to Aquinas's view that our theology is subalternated to the knowledge of the blessed.",
     "claims": [
+      "Infused faith is held on authority and cannot be demonstrated, and acquired faith suffices for firm assent (Book 3 d. 23).",
+      "Infused faith gives a firmer and infallible assent because it rests immediately on God (Book 3 d. 23).",
       "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24).",
       "Merely believed principles do not generate science properly speaking (Book 3 d. 24)."
     ],
     "concepts": [
+      "infused and acquired faith",
+      "certitude of faith",
       "faith and science",
       "subalternation of sciences",
       "theology as science",
@@ -74,7 +86,36 @@
         "mm30o9-d1e2365"
       ],
       "partial": true,
-      "coverage": "1 of 3 direct children have interpretations"
+      "coverage": "1 of 3 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:15:04Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e5158": {
+    "summary": "Book III, distinction 23 consists of a single question, Lychetus's commentary on Scotus's question whether infused faith must be posited for revealed credibles. He expounds Scotus closely: acquired faith suffices for firm assent, infused faith can be understood in two ways, neither firmly asserted, and it is held only on the authority of Scripture and the saints. His own contributions are that heresy and infused faith are opposed by demerit and not formally, and an answer to the doubt that Scotus leaves open: with support from Quodlibet 14, he holds that infused faith gives a firmer and infallible assent, because it rests immediately on God.",
+    "claims": [
+      "Acquired faith suffices for firm assent to the articles.",
+      "Infused faith is held on authority and cannot be demonstrated.",
+      "Infused faith and heresy are opposed by demerit, not formally.",
+      "Infused faith gives a firmer and infallible assent because it rests immediately on God."
+    ],
+    "concepts": [
+      "infused faith",
+      "acquired faith",
+      "certitude of faith",
+      "formal object of faith",
+      "interpretation of Scotus"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e5163"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:15:04Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
     }
   }
 }
