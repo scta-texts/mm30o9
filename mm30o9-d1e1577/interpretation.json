@@ -1,0 +1,2329 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:48:01Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78x11_mm30o9-d1e1577.xml"
+  },
+  "mm30o9-d1e1577": {
+    "summary": "Lychetus expounds Scotus's question whether an angel's existence needs a measure distinct from itself. Against Henry of Ghent, Scotus argues that a measure posterior to and inseparable from the angel's existence cannot be really distinct from it, and that if it were distinct the existence could be without it, so it is not necessary to posit one. A long excursus shows that time contains many substantially different nows, while mobile substance in itself is measured by the aevum and only accidentally by time. Lychetus takes Scotus's preferred view to be that the angel's existence is measured neither by something else nor by itself, and appends his own doubts and replies on ten conclusions from the first two questions, on conservation, annihilation, contradiction in eternity and the real distinction of time from motion.",
+    "claims": [
+      "No measure really distinct from the angel's existence need be posited in it.",
+      "What is posterior to a thing, founded in it and inseparable from it through an intrinsic cause is really the same as it.",
+      "There are many substantially different nows in time, not a single flowing now.",
+      "A mobile substance is of itself measured by the aevum and only accidentally by time.",
+      "Conservation is a positive divine action, and annihilation is its cessation."
+    ],
+    "concepts": [
+      "measure of angelic existence",
+      "aevum",
+      "real distinction",
+      "inseparability",
+      "now of time",
+      "time and motion",
+      "conservation",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1577-d1e103",
+        "mm30o9-d1e1577-d1e108",
+        "mm30o9-d1e1577-d1e128",
+        "mm30o9-d1e1577-d1e162",
+        "mm30o9-d1e1577-d1e200",
+        "mm30o9-d1e1577-d1e205",
+        "mm30o9-d1e1577-d1e255",
+        "mm30o9-d1e1577-d1e357",
+        "mm30o9-d1e1577-d1e362",
+        "mm30o9-d1e1577-d1e398",
+        "mm30o9-d1e1577-d1e429",
+        "mm30o9-d1e1577-d1e451",
+        "mm30o9-d1e1577-d1e464",
+        "mm30o9-d1e1577-d1e510",
+        "mm30o9-d1e1577-d1e606",
+        "mm30o9-d1e1577-d1e809",
+        "mm30o9-d1e1577-d1e814",
+        "mm30o9-d1e1577-d1e949",
+        "mm30o9-d1e1577-d1e1049",
+        "mm30o9-d1e1577-d1e1253",
+        "mm30o9-d1e1577-d1e1370",
+        "mm30o9-d1e1577-d1e1441",
+        "mm30o9-d1e1577-d1e1519",
+        "mm30o9-d1e1577-d1e1539",
+        "mm30o9-d1e1577-d1e1574",
+        "mm30o9-d1e1577-d1e1613",
+        "mm30o9-d1e1577-d1e1652",
+        "mm30o9-d1e1577-d1e1712",
+        "mm30o9-d1e1577-d1e1823",
+        "mm30o9-d1e1577-d1e1910",
+        "mm30o9-d1e1577-d1e2092",
+        "mm30o9-d1e1577-d1e2112",
+        "mm30o9-d1e1577-d1e2190",
+        "mm30o9-d1e1577-d1e2250",
+        "mm30o9-d1e1577-d1e2287",
+        "mm30o9-d1e1577-d1e2326",
+        "mm30o9-d1e1577-d1e2394",
+        "mm30o9-d1e1577-d1e2477",
+        "mm30o9-d1e1577-d1e2555",
+        "mm30o9-d1e1577-d1e2658",
+        "mm30o9-d1e1577-d1e2706",
+        "mm30o9-d1e1577-d1e2782",
+        "mm30o9-d1e1577-d1e2798",
+        "mm30o9-d1e1577-d1e2853",
+        "mm30o9-d1e1577-d1e2891",
+        "mm30o9-d1e1577-d1e2896",
+        "mm30o9-d1e1577-d1e2946",
+        "mm30o9-d1e1577-d1e2979",
+        "mm30o9-d1e1577-d1e2999",
+        "mm30o9-d1e1577-d1e3004",
+        "mm30o9-d1e1577-d1e3012",
+        "mm30o9-d1e1577-d1e3034",
+        "mm30o9-d1e1577-d1e3052",
+        "mm30o9-d1e1577-d1e3061",
+        "mm30o9-d1e1577-d1e3079",
+        "mm30o9-d1e1577-d1e3116",
+        "mm30o9-d1e1577-d1e3128",
+        "mm30o9-d1e1577-d1e3137",
+        "mm30o9-d1e1577-d1e3148",
+        "mm30o9-d1e1577-d1e3155",
+        "mm30o9-d1e1577-d1e3205",
+        "mm30o9-d1e1577-d1e3231",
+        "mm30o9-d1e1577-d1e3278",
+        "mm30o9-d1e1577-d1e3311",
+        "mm30o9-d1e1577-d1e3346",
+        "mm30o9-d1e1577-d1e3379",
+        "mm30o9-d1e1577-d1e3418",
+        "mm30o9-d1e1577-d1e3470",
+        "mm30o9-d1e1577-d1e3526",
+        "mm30o9-d1e1577-d1e3576",
+        "mm30o9-d1e1577-d1e3620",
+        "mm30o9-d1e1577-d1e3655",
+        "mm30o9-d1e1577-d1e3707",
+        "mm30o9-d1e1577-d1e3757",
+        "mm30o9-d1e1577-d1e3869",
+        "mm30o9-d1e1577-d1e3876",
+        "mm30o9-d1e1577-d1e3887",
+        "mm30o9-d1e1577-d1e3898",
+        "mm30o9-d1e1577-d1e3907",
+        "mm30o9-d1e1577-d1e3918",
+        "mm30o9-d1e1577-d1e3932",
+        "mm30o9-d1e1577-d1e3941",
+        "mm30o9-d1e1577-d1e3957",
+        "mm30o9-d1e1577-d1e3983",
+        "mm30o9-d1e1577-d1e3996",
+        "mm30o9-d1e1577-d1e4055",
+        "mm30o9-d1e1577-d1e4093",
+        "mm30o9-d1e1577-d1e4119",
+        "mm30o9-d1e1577-d1e4150",
+        "mm30o9-d1e1577-d1e4181",
+        "mm30o9-d1e1577-d1e4225",
+        "mm30o9-d1e1577-d1e4254",
+        "mm30o9-d1e1577-d1e4279",
+        "mm30o9-d1e1577-d1e4331",
+        "mm30o9-d1e1577-d1e4351",
+        "mm30o9-d1e1577-d1e4356",
+        "mm30o9-d1e1577-d1e4406",
+        "mm30o9-d1e1577-d1e4435",
+        "mm30o9-d1e1577-d1e4462",
+        "mm30o9-d1e1577-d1e4484",
+        "mm30o9-d1e1577-d1e4530",
+        "mm30o9-d1e1577-d1e4563",
+        "mm30o9-d1e1577-d1e4589",
+        "mm30o9-d1e1577-d1e4670",
+        "mm30o9-d1e1577-d1e4689",
+        "mm30o9-d1e1577-d1e4705",
+        "mm30o9-d1e1577-d1e4812",
+        "mm30o9-d1e1577-d1e4836",
+        "mm30o9-d1e1577-d1e4852",
+        "mm30o9-d1e1577-d1e4876",
+        "mm30o9-d1e1577-d1e4888",
+        "mm30o9-d1e1577-d1e4919",
+        "mm30o9-d1e1577-d1e4930",
+        "mm30o9-d1e1577-d1e4974",
+        "mm30o9-d1e1577-d1e4994",
+        "mm30o9-d1e1577-d1e5003",
+        "mm30o9-d1e1577-d1e5052",
+        "mm30o9-d1e1577-d1e5076",
+        "mm30o9-d1e1577-d1e5131",
+        "mm30o9-d1e1577-d1e5225",
+        "mm30o9-d1e1577-d1e5271",
+        "mm30o9-d1e1577-d1e5345"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e103": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the title and initial arguments of the question whether an angel's existence has a measure other than itself; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e108": {
+    "summary": "Explains the title: the question is whether the angel's measure is really distinct from its existence. Bonaventure makes that measure an absolute, successive quantity, Henry of Ghent an absolute, indivisible one, but both treat it as really distinct.",
+    "claims": [],
+    "concepts": [
+      "measure of angelic existence",
+      "real distinction",
+      "aevum",
+      "Bonaventure",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1577-d1e128": {
+    "summary": "First initial argument for a distinct measure: the aevum is to an angel's existence as time is to motion. Time differs really from motion, as Aristotle proves (Physics IV) from the fact that motion is fast or slow and time is not; so the aevum differs from the angel's existence.",
+    "claims": [],
+    "concepts": [
+      "aevum",
+      "time and motion",
+      "real distinction",
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e162": {
+    "summary": "Second initial argument for a distinct measure: permanent and successive quantity belong to the same genus, so if permanent quantity differs really from its subject, successive quantity does too. The angel's existence belongs to the genus of substance and, on Bonaventure's view, is measured by successive quantity, so it differs from its measure.",
+    "claims": [],
+    "concepts": [
+      "successive quantity",
+      "permanent quantity",
+      "real distinction",
+      "substance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e200": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on Scotus's report of the two opinions; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e205": {
+    "summary": "Expounds what Scotus says follows from Bonaventure's opinion: it must grant that the aevum differs from the angel's existence. That existence is indivisible, whereas the aevum divides into many nows; and the existence can be in the first now without the second and remains when the first has gone.",
+    "claims": [
+      "If the aevum is a successive quantity, it must differ really from the angel's existence."
+    ],
+    "concepts": [
+      "aevum",
+      "real distinction",
+      "successive quantity",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e255": {
+    "summary": "Expounds Henry's opinion as Scotus reports it. One indivisible now measures the whole existence of each angel, however long, and stands and falls with it. The nows of the different angels are of one kind and together make up a discrete quantity, a number, that measures aeviternal things one by one. Each now is really distinct from the existence it measures, yet neither can exist without the other.",
+    "claims": [],
+    "concepts": [
+      "indivisible aevum",
+      "discrete quantity",
+      "real distinction",
+      "inseparability",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e357": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on Scotus's argument against Henry's opinion; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e362": {
+    "summary": "States the target of Scotus's argument against Henry: not the real distinction as such, but the combination of real distinction with the impossibility of either existing without the other. Scotus thinks it impossible that two things, one in the other, be wholly inseparable and yet not really the same. Lychetus prepares the proof with some assumptions.",
+    "claims": [
+      "It is impossible for two things, one of which is in the other, to be entirely inseparable and yet really distinct."
+    ],
+    "concepts": [
+      "inseparability",
+      "real distinction",
+      "real identity",
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e255"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e398": {
+    "summary": "First assumption for the proof: if two things are inseparable, and one is prior and the other posterior and founded in it, they are really the same. The order of priority is added to exclude correlatives, which are really distinct but inseparable because they are simultaneous by nature. Lychetus refers to his earlier exposition against Ockham.",
+    "claims": [
+      "Two inseparable things, the posterior of which is founded in the prior, are really the same.",
+      "Correlatives are really distinct and yet inseparable, because they are simultaneous by nature."
+    ],
+    "concepts": [
+      "inseparability",
+      "real identity",
+      "priority of nature",
+      "correlatives",
+      "William of Ockham"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e362"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e429": {
+    "summary": "Second assumption: the inseparable posterior must be founded in the prior through something intrinsic to it. If it were inseparable only because an extrinsic cause necessarily produced it there, real identity would not follow.",
+    "claims": [
+      "Inseparability proves real identity only when it comes from what is intrinsic to the prior thing, not from an extrinsic cause."
+    ],
+    "concepts": [
+      "inseparability",
+      "real identity",
+      "intrinsic and extrinsic cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e398"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e451": {
+    "summary": "Third assumption: the angel's existence is prior to its indivisible measure, since the measure is founded in that existence and what is founded is posterior to its foundation.",
+    "claims": [
+      "The angel's existence is prior to its measure, which is founded in it."
+    ],
+    "concepts": [
+      "priority of nature",
+      "measure of angelic existence",
+      "foundation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e362"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e464": {
+    "summary": "Fourth assumption: if the measure is inseparable from the angel's existence, this is through a cause intrinsic to that existence, as Henry's opinion must say. Together the assumptions yield Scotus's conclusion that it is contradictory for the inseparable measure to be really distinct from the existence. Lychetus then announces a closer reading of the wording.",
+    "claims": [
+      "If the angel's measure is inseparable from its existence through an intrinsic cause, the two cannot be really distinct."
+    ],
+    "concepts": [
+      "inseparability",
+      "real distinction",
+      "intrinsic and extrinsic cause",
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e398",
+        "mm30o9-d1e1577-d1e429",
+        "mm30o9-d1e1577-d1e451"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e510": {
+    "summary": "Expounds the wording of Scotus's argument as a dilemma. If the angel cannot exist without its measure, then the measure, which would be posterior if it were distinct, is not other than the angel's existence. If the measure is other, and so posterior, the existence can be without it, since an absolute thing prior to and really distinct from another can exist without it; and then there is no need to posit the measure.",
+    "claims": [
+      "An absolute thing prior to and really distinct from another can exist without it.",
+      "If the angel's measure were distinct from its existence, the existence could be without it, and it would not be necessary to posit it."
+    ],
+    "concepts": [
+      "real distinction",
+      "priority of nature",
+      "inseparability",
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e464"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e606": {
+    "summary": "Expounds the confirmation, which lists three grounds for a real distinction: actual separation, possible separation, or a proportion to other things that are separable. The third is illustrated from Metaphysics VII: flesh is no more in the definition of man than bronze is in that of the circle, even if man were never found without flesh. None of the three applies to the angel's existence and its measure, which are inseparable in act and in potency; nor are they like separable things, since a distinct thing without which another cannot exist is never prior to it, while the measure would be posterior.",
+    "claims": [
+      "Real distinction is known from actual separation, possible separation, or likeness of relation to things that are separable.",
+      "The angel's existence and its measure meet none of the conditions for a real distinction if they are inseparable."
+    ],
+    "concepts": [
+      "real distinction",
+      "separability",
+      "proportional argument",
+      "definition and matter",
+      "Aristotle's Metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e510"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e809": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on an objection taken from the now of time, and Scotus's reply to it; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e814": {
+    "summary": "Expounds an objection designed to show that the now of the aevum is both inseparable and really distinct from the angel's existence. The now of time is to the substance of the mobile thing as the now of the aevum is to the aeviternal thing, and the now of time differs from the mobile substance. It relies on reading Aristotle and Averroes as saying that there is one now in the whole of time, the same in substance and different in being, first as beginning and then as end of a stretch of time.",
+    "claims": [],
+    "concepts": [
+      "now of time",
+      "now of the aevum",
+      "mobile substance",
+      "sameness in substance and difference in being",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e606"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e949": {
+    "summary": "Begins Scotus's removal of the objection: there are, in Aristotle's own mind, substantially different nows in time. Lychetus gathers the texts of Physics IV and of Averroes in which before and after in motion are known through the thing carried, and the now is numbered as the thing carried is numbered.",
+    "claims": [
+      "According to Aristotle there are substantially different nows in time."
+    ],
+    "concepts": [
+      "now of time",
+      "mobile substance",
+      "time and motion",
+      "before and after"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e814"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1049": {
+    "summary": "Explains Scotus's first argument for many nows. Before and after in motion are known through one completed change after another, and before and after in time through one now after another. The now follows the mobile thing not absolutely but as subject to a change, so there are as many nows as completed changes. A second argument, marked (c) and run into the same paragraph, reaches the same conclusion from Aristotle: time is to motion as the now is to the mobile under change, and this is different throughout the motion.",
+    "claims": [
+      "The now of time follows the mobile thing as it is under a change, not as it is in itself.",
+      "As there are many completed changes in a motion, there are many substantially different nows in the time that measures it."
+    ],
+    "concepts": [
+      "now of time",
+      "completed change",
+      "before and after",
+      "time and motion",
+      "mobile substance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e949"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1253": {
+    "summary": "Expounds a third argument against a single now: if one now made up time by flowing through different states of being, time would be composed of indivisibles, contrary to Aristotle (Physics VI). For the same reason nothing indivisible can move: it would first traverse a space equal to itself, so that both its motion and the line would consist of indivisibles.",
+    "claims": [
+      "If a single flowing now made up time, time would be composed of indivisibles, which is impossible."
+    ],
+    "concepts": [
+      "composition of the continuum",
+      "indivisibles",
+      "now of time",
+      "motion of an indivisible"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e814",
+        "mm30o9-d1e1577-d1e1049"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1370": {
+    "summary": "Expounds Aristotle's first argument against a single now: things in the same indivisible are simultaneous, so if there were one instant in all of time, what happened a thousand years ago would be simultaneous with what happens today.",
+    "claims": [
+      "If there were only one now in all of time, everything measured by time would be simultaneous."
+    ],
+    "concepts": [
+      "now of time",
+      "simultaneity",
+      "Aristotle's Physics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e814"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1441": {
+    "summary": "Expounds Aristotle's second argument: every continuum has two distinct terms, as a line has two points and an hour two instants, and one instant cannot be both beginning and end of the same hour. Scotus adds that to say the now simply is the mobile substance makes the dispute merely verbal, and in fact favours the view that the now of the aevum is the same as the aeviternal thing.",
+    "claims": [
+      "Every continuum is bounded by two distinct terms, so an hour has two distinct instants.",
+      "If the now of time were just the mobile substance, the parallel would support the identity of the now of the aevum with the aeviternal thing."
+    ],
+    "concepts": [
+      "continuum",
+      "terms of a continuum",
+      "now of time",
+      "now of the aevum",
+      "real identity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e814",
+        "mm30o9-d1e1577-d1e1370"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1519": {
+    "summary": "States a rejoinder to the argument from terms: one and the same instant bounds the hour under different modes of being, as beginning in that it is prior and starts to flow, and as end in that it is posterior.",
+    "claims": [],
+    "concepts": [
+      "now of time",
+      "sameness in substance and difference in being",
+      "terms of a continuum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e1441"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1539": {
+    "summary": "Expounds Scotus's reply that being prior and being posterior are accidental to the instant, which can have the one without the other. It would then bound time only accidentally, whereas every indivisible of quantity either bounds a quantity of itself or is part of something discrete.",
+    "claims": [
+      "An indivisible in the genus of quantity either bounds a quantity of itself or is part of a discrete quantity.",
+      "Being prior or posterior is accidental to an instant supposed to be one in substance."
+    ],
+    "concepts": [
+      "terms of a continuum",
+      "indivisibles",
+      "now of time",
+      "quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e1519"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1574": {
+    "summary": "Expounds a further reply by asking to what genus these modes of being belong. If they are indivisibles of quantity, they suffice to bound the continuum without any substantially single now, although a mere aspect that is not real would then bound something real; if they belong to another genus, such as quality, a quality would be the reason for bounding a quantity.",
+    "claims": [
+      "The supposed modes of being of a single now cannot be what bounds time."
+    ],
+    "concepts": [
+      "terms of a continuum",
+      "quantity",
+      "now of time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e1539"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1613": {
+    "summary": "Expounds another argument against the rejoinder: a now that takes on one mode of being after another is itself changed, and every completed change is measured by a now. That now is either substantially different for each change, which is what Scotus claims, or again different only in being, and then there is an infinite regress.",
+    "claims": [
+      "A single now with successive modes of being would itself be changed and require further nows to infinity."
+    ],
+    "concepts": [
+      "now of time",
+      "completed change",
+      "infinite regress"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e1519"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1652": {
+    "summary": "Expounds a last argument against a single now, which asks about its subject. If it is in every mobile thing, or in all the completed changes of one motion, a numerically single accident is in many subjects; if it is in one only, the others go unmeasured. Lychetus illustrates with an hour's motion containing a hundred completed changes.",
+    "claims": [
+      "A numerically single now cannot measure many completed changes, since one accident is not in many subjects."
+    ],
+    "concepts": [
+      "now of time",
+      "completed change",
+      "accident and subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e1049"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1712": {
+    "summary": "Explains Scotus's interpretation of Aristotle's saying that the now is the same in substance and different in being: it is meant of any given now, which is one in substance but is considered now as the end of the past and now as the beginning of the future. To the objection that a first or last now has only one of these roles, Lychetus answers that there is no first part of time or first now, since every time is preceded by a now and every now by a time, as every motion and completed change precede one another to infinity.",
+    "claims": [
+      "Aristotle's now that is the same in substance and different in being is any given now, not one now for all time.",
+      "Every now is preceded by a time and every time by a now, to infinity.",
+      "Every now is the beginning of one part of time and the end of another."
+    ],
+    "concepts": [
+      "now of time",
+      "sameness in substance and difference in being",
+      "past and future",
+      "completed change",
+      "infinite divisibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e814"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1823": {
+    "summary": "Explains Scotus's illustration from the mobile thing. In itself, apart from motion and change, it is not measured by time or the now of time but, Lychetus says, by the aevum; it is measured by time only accidentally, as subject to motion. Under one change it is the same in substance yet different in being, in that the change ends one part of the motion and begins another, and the now is to be understood likewise.",
+    "claims": [
+      "The substance of a mobile thing is measured by time only accidentally, as it is subject to motion or change.",
+      "In itself the mobile substance is measured by the aevum."
+    ],
+    "concepts": [
+      "mobile substance",
+      "accidental measure",
+      "aevum",
+      "now of time",
+      "sameness in substance and difference in being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e1712"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e1910": {
+    "summary": "Expounds the wording of the illustration. 'Under one change' does not mean that the mobile thing has only one, since any motion involves infinitely many changes; it means one change considered both as end and as beginning. So too a thing in local motion is actually in one intermediate 'where', which ends its past 'where' and begins its future one, and is thus said to be in one place and another though not actually so. Aristotle's remark that what changes has something of both extremes is read in this sense.",
+    "claims": [
+      "Whatever moves undergoes infinitely many changes.",
+      "A thing in local motion is actually in an intermediate where, which is the end of the past where and the beginning of the future one."
+    ],
+    "concepts": [
+      "local motion",
+      "where (ubi)",
+      "completed change",
+      "infinite divisibility",
+      "mobile substance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e1823"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2092": {
+    "summary": "Quotes the question that Aristotle raises in Physics IV, whether the now that divides past from future stays one and the same or is always different, and asks how what has been said solves it.",
+    "claims": [],
+    "concepts": [
+      "now of time",
+      "past and future",
+      "Aristotle's Physics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e1712"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2112": {
+    "summary": "Expounds Scotus's answer: Aristotle does not expressly solve this question, as he does not the question whether time exists, but he gives the means. Each now, like each completed change, is one in substance and different by comparison to past and future; but in the whole of time there are many substantially different nows, as there are many completed changes in a motion.",
+    "claims": [
+      "In the whole of time there are many substantially different nows, each different in being only by comparison to past and future."
+    ],
+    "concepts": [
+      "now of time",
+      "sameness in substance and difference in being",
+      "completed change",
+      "Aristotle's Physics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2092",
+        "mm30o9-d1e1577-d1e1823"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2190": {
+    "summary": "Expounds Scotus's remark that the instant does not have as much identity in the whole of time as in respect of a single change. 'The instant' of a whole hour is taken in a general way as common to many instants, while the instant that measures one change is numerically one, so the two do not have the same identity.",
+    "claims": [
+      "'The instant' said of a whole time is common to many instants and not numerically one."
+    ],
+    "concepts": [
+      "now of time",
+      "numerical identity",
+      "completed change"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2112"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2250": {
+    "summary": "Adds a note for younger students on terms: 'in substance' means considered absolutely in itself, and 'in being' means considered under one comparison after another, as the mobile thing is compared with different parts of its motion.",
+    "claims": [
+      "'In substance' refers to a thing considered absolutely and 'in being' to its different comparisons."
+    ],
+    "concepts": [
+      "sameness in substance and difference in being",
+      "mobile substance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2190"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2287": {
+    "summary": "Expounds Scotus's reply to the objection from the now of time. If there is a now that is to the mobile substance as the now of the aevum is to the aeviternal thing, it is really the same as that substance; it is one and indivisible, but not in the genus of quantity, for otherwise it would be really distinct.",
+    "claims": [
+      "A now that measured the mobile substance as the now of the aevum measures the aeviternal thing would be really the same as that substance."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "mobile substance",
+      "real identity",
+      "quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e814"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2326": {
+    "summary": "Adds clarifications by Lychetus. 'Mobile substance' here means the substance in itself, whether moving or at rest. He thinks Scotus inclines to say that every substance is measured by the aevum, whether successive, as for Bonaventure, or indivisible, as for Henry. A measuring instant that belonged to quantity would have no place in an angel's existence if the angel's measure is one indivisible now really identical with that existence; on Bonaventure's view the successive nows would belong to quantity.",
+    "claims": [
+      "Scotus inclines to the view that every substance in itself is measured by the aevum (Lychetus's judgement)."
+    ],
+    "concepts": [
+      "mobile substance",
+      "aevum",
+      "quantity",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2287"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2394": {
+    "summary": "Expounds an objection against Scotus's reply, meant to show that a now one in substance and really distinct corresponds to the mobile substance. The mobile thing can be considered in the middle between the terms of a change, where different nows of time measure it, or at those terms, that is, under parts of motion, where time measures it.",
+    "claims": [],
+    "concepts": [
+      "mobile substance",
+      "now of time",
+      "completed change",
+      "time and motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2287"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2477": {
+    "summary": "Completes the objection. In a third way the mobile thing is considered as prior to motion and change, and then its own measure seems to be the now taken absolutely, which is one in substance. As the now that measures change differs really from change, and time from motion, so the now that measures the mobile substance would differ really from that substance.",
+    "claims": [],
+    "concepts": [
+      "mobile substance",
+      "real distinction",
+      "now of time",
+      "accidental measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2394"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2555": {
+    "summary": "Expounds Scotus's reply. He speaks doubtfully on whether time differs really from motion and the instant from change, since opinions vary, though Lychetus finds his argument for it probable. Even so, the now that measures the mobile substance in itself could be the same as it. Lychetus then explains, for beginners, how a continuum divides: into parts of the same proportion, by halving, without end; into parts of the same quantity, such as finger-breadths, only finitely.",
+    "claims": [
+      "It is probable that time differs really from motion and the instant from change.",
+      "A continuum is divisible to infinity into parts of the same proportion but not into parts of the same quantity."
+    ],
+    "concepts": [
+      "time and motion",
+      "real distinction",
+      "continuum",
+      "infinite divisibility",
+      "mobile substance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2477"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2658": {
+    "summary": "Explains the principle of Scotus's proof: no quantity is really the same as another unless both have the same parts in number and in size. Two continua with a hundred parts each still differ if the parts of one are a foot long and those of the other a finger's breadth.",
+    "claims": [
+      "Two quantities are really the same only if they have the same parts both in number and in size."
+    ],
+    "concepts": [
+      "quantity",
+      "real identity",
+      "continuum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2555"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2706": {
+    "summary": "Applies the principle to time and motion. A power of four moves something over two cubits, with a hundred finger-sized parts of motion and as many of time; a power of eight moves it over four cubits in the same time, with two hundred parts of motion but still a hundred of time. Time therefore differs really from motion, and the instants of time from the changes in the motion.",
+    "claims": [
+      "Equal times can contain motions with different numbers of parts, so time is really distinct from motion."
+    ],
+    "concepts": [
+      "time and motion",
+      "real distinction",
+      "velocity",
+      "completed change",
+      "now of time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2658"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2782": {
+    "summary": "Draws the consequence from that proof, if it is correct: the indivisible of one quantity, such as the change in a motion, is not the indivisible of another, such as the instant of time.",
+    "claims": [
+      "If time differs really from motion, a change is not really the same as an instant of time."
+    ],
+    "concepts": [
+      "completed change",
+      "now of time",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2706"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2798": {
+    "summary": "Expounds Scotus's denial that the conclusion carries over to permanent things. Successive things can have a different measure because the parts of measure and measured do not match, but no such mismatch appears in a permanent thing. To argue from motion to mobile substance is the fallacy of the consequent, like arguing that a soldier can take a castle because a king can. Lychetus adds that Scotus seems to hold that mobile substance is measured by the aevum.",
+    "claims": [
+      "The real distinction of time from motion does not show that a permanent substance is really distinct from its measure."
+    ],
+    "concepts": [
+      "permanent and successive things",
+      "fallacy of the consequent",
+      "mobile substance",
+      "aevum",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2706",
+        "mm30o9-d1e1577-d1e2477"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2853": {
+    "summary": "Explains what measures the mobile substance. In itself, and even as apt to undergo motion, it is measured only by the aevum. When actually moving or changing, it is measured accidentally by time or the instant, but of itself still by the aevum.",
+    "claims": [
+      "A mobile substance is measured of itself by the aevum and only accidentally by time, even when it is in motion."
+    ],
+    "concepts": [
+      "mobile substance",
+      "aevum",
+      "accidental measure",
+      "time and motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2798"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2891": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the second part of the question, on what measuring is; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2896": {
+    "summary": "Introduces Scotus's account of measure. To measure is to make an unknown quantity certain by a better known one, either in the imagination, as when a craftsman judges the height of a tower, or in reality. The first real way is by a quantity that exceeds the measured, as the first in each genus is the measure of the rest (Metaphysics X).",
+    "claims": [
+      "To measure is to make an unknown quantity certain through a better known quantity.",
+      "In every genus there is one thing that is the measure of everything in it."
+    ],
+    "concepts": [
+      "measure and measured",
+      "quidditative measure",
+      "certainty",
+      "Aristotle's Metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1577-d1e2946": {
+    "summary": "Adds that God is the first measure of all things in every genus, but only as an extrinsic measure. Were he an intrinsic measure he would be contained in a genus, which Scotus has disproved. Lychetus notes that John the Englishman, Bacon and Gregory of Rimini think otherwise, and refers to his own replies.",
+    "claims": [
+      "God is the extrinsic measure of everything in every genus and not an intrinsic measure of any.",
+      "God is not contained in a genus."
+    ],
+    "concepts": [
+      "God as measure",
+      "extrinsic measure",
+      "God not in a genus",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2896"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2979": {
+    "summary": "Gives the second real way of measuring, by a quantity that is exceeded: a smaller motion naturally measures a larger one by being repeated.",
+    "claims": [
+      "A smaller motion can measure a greater one by repetition."
+    ],
+    "concepts": [
+      "measure and measured",
+      "motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2896"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e2999": {
+    "summary": "Quotes only the opening words of Scotus's third way of measuring; from the first conclusion below, it is measuring by a quantity equal to the thing measured.",
+    "claims": [],
+    "concepts": [
+      "measure and measured"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2896",
+        "mm30o9-d1e1577-d1e3012"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3004": {
+    "summary": "Introduces the application of this account of measure to the angel's existence, in the form of several conclusions drawn from Scotus's text.",
+    "claims": [],
+    "concepts": [
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2896"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3012": {
+    "summary": "First conclusion: no intrinsic measure other than the thing itself need be posited in the angel's existence. A real measure is other than what it measures, but nothing intrinsic and really distinct is found there, and it could only be a measure of the third kind, equal to what it measures.",
+    "claims": [
+      "No intrinsic measure distinct from the angel's existence need be posited."
+    ],
+    "concepts": [
+      "measure of angelic existence",
+      "intrinsic measure",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3004",
+        "mm30o9-d1e1577-d1e510"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3034": {
+    "summary": "Second conclusion: the angel's existence cannot be its own measure either. A quantity can be its own measure when, distinctly known, it measures its parts that are known confusedly; but the angel's existence is indivisible and has no parts.",
+    "claims": [
+      "The angel's existence, being indivisible, cannot measure itself."
+    ],
+    "concepts": [
+      "measure of angelic existence",
+      "indivisibility",
+      "measure and measured"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3012"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3052": {
+    "summary": "Quotes the opening of the third conclusion, which begins from the claim that there is no need to posit anything absolute as the measure. The rest is left to Scotus's text.",
+    "claims": [
+      "It is not necessary to posit anything absolute as the measure of the angel's existence."
+    ],
+    "concepts": [
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3012"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3061": {
+    "summary": "Expounds the reply to the first initial argument: the parallel with time and motion fails, since the reason for making time a measure really distinct from motion does not apply to the angel's existence.",
+    "claims": [
+      "The reason for distinguishing time from motion does not apply to the angel's existence."
+    ],
+    "concepts": [
+      "time and motion",
+      "measure of angelic existence",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e128",
+        "mm30o9-d1e1577-d1e2706"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3079": {
+    "summary": "Expounds the reply to the second initial argument: there is properly neither quantity nor an indivisible of quantity in the angel's existence, which can be known by itself without anything added. Lychetus judges this to be Scotus's preferred view: the angel's existence is measured by no other measure, neither Bonaventure's successive one nor Henry's indivisible one, nor by itself.",
+    "claims": [
+      "The angel's existence can be known by itself and needs no added measure.",
+      "Scotus prefers the view that the angel's existence is measured neither by something else nor by itself (Lychetus's judgement)."
+    ],
+    "concepts": [
+      "measure of angelic existence",
+      "quantity",
+      "aevum",
+      "knowability"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e162",
+        "mm30o9-d1e1577-d1e3034"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3116": {
+    "summary": "Opens Lychetus's own set of doubts on the first and second questions of the distinction, beginning with three conclusions from the first question.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1577-d1e3128": {
+    "summary": "States the first conclusion to be tested: an angel cannot have being in a second instant except by another causation or by the same one continued.",
+    "claims": [
+      "An angel cannot exist in a second instant except by another causation or by the first one continued."
+    ],
+    "concepts": [
+      "conservation",
+      "causation",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3116"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3137": {
+    "summary": "States the second conclusion: nothing completely has its being by a causation if its opposite can be the case while that causation is posited.",
+    "claims": [
+      "Nothing completely has being by a causation with which its opposite is compatible."
+    ],
+    "concepts": [
+      "causation",
+      "possibility of non-being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3116"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3148": {
+    "summary": "States the third conclusion: to conserve a thing is a positive action.",
+    "claims": [
+      "To conserve a thing is a positive action."
+    ],
+    "concepts": [
+      "conservation",
+      "divine action"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3116"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3155": {
+    "summary": "First objection to the first conclusion. If the angel is produced in the second instant by another action, that action is either really the same as the first, and then there are not two, or really different. In the latter case the angel would really differ from itself, since its passive dependence on God is really the same as the angel.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "passive dependence",
+      "real identity",
+      "divine action"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3128"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3205": {
+    "summary": "Second objection to the first conclusion: distinct complete actions have distinct complete terms, so an angel existing in different instants by different actions would be a different product each time, or the same thing would be really produced twice.",
+    "claims": [],
+    "concepts": [
+      "action and term",
+      "conservation",
+      "production"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3128"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3231": {
+    "summary": "First objection to the second conclusion, from Scotus's own principle that a cause is prior to its effect even while it causes, as the divine will is prior to its volition. When God creates the angel, his complete action is present in that priority, and in that priority the opposite remains possible.",
+    "claims": [],
+    "concepts": [
+      "priority of cause to effect",
+      "divine will",
+      "contingency",
+      "creation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3137"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3278": {
+    "summary": "Second objection to the second conclusion: if the angel does not have its being in the second instant by the first causation, it has it by a further real action. The same thing would then depend on two total actions, each sufficient, although one action by itself has only one term.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "total cause",
+      "action and term"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3137"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3311": {
+    "summary": "Third objection, on the fate of the first action when a second is posited. If it remains, two or even a thousand total actions coexist for one effect. If it passes, the angel's being passes with it, since dependence and being are really the same, and the angel would never be conserved.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "passive dependence",
+      "total cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3278"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3346": {
+    "summary": "A further objection to the first conclusion, from the Son of God, who is continually generated. The same reasoning would require him to have being in a second instant by another real generation, so that there would be several generations and the first would not be simply necessary, contrary to Scotus's Quodlibet.",
+    "claims": [],
+    "concepts": [
+      "eternal generation of the Son",
+      "conservation",
+      "necessity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3128"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3379": {
+    "summary": "Lychetus replies to the first objection: the dependence that corresponds to the second action is real, and really the same as the first; they differ only in reason, as the angel's existence in the second instant differs from itself in the first. Two actions would mean two dependences only if their terms were really different, but here one and the same term is posited.",
+    "claims": [
+      "The angel's dependence on God in different instants is really one and differs only in reason."
+    ],
+    "concepts": [
+      "passive dependence",
+      "distinction of reason",
+      "conservation",
+      "action and term"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3155"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3418": {
+    "summary": "Replies to the second objection. Different actions that go from non-being to being have different terms unless the same term is restored; an annihilated angel that is restored is the same term posited twice. All the more is it one term when posited without interruption at different instants. Two complete actions are impossible only for one product posited once.",
+    "claims": [
+      "Two complete actions can have the same term if it is posited more than once.",
+      "An annihilated angel that is restored is the same angel."
+    ],
+    "concepts": [
+      "action and term",
+      "restoration of a being",
+      "conservation",
+      "annihilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3205"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3470": {
+    "summary": "Replies to the objection from the Son of God. He has the divine essence, which is a formal ground of necessary existence, so if he had being in a first instant he would necessarily have it in the second; a contingent product would of itself come to an end. There is just one real generation of the Son, called different only in its relation to different instants of our time.",
+    "claims": [
+      "What is contingently produced of itself would cease, unlike what is necessarily produced.",
+      "The Son is produced by a single real generation, multiplied only by relation to our time."
+    ],
+    "concepts": [
+      "eternal generation of the Son",
+      "necessary being",
+      "contingent being",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3346"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3526": {
+    "summary": "Replies to the first objection against the second conclusion. Lychetus grants Scotus's sayings that the cause is prior in nature to its effect and could then not posit it. The conclusion, however, concerns the effect already posited by a complete action: in that instant its opposite cannot hold, or the same thing would be and not be in the same instant.",
+    "claims": [
+      "A cause is prior in nature to its effect and in that priority can refrain from producing it.",
+      "Once the effect is posited in an instant, its opposite cannot hold in that instant."
+    ],
+    "concepts": [
+      "priority of cause to effect",
+      "contingency",
+      "contradiction",
+      "causation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3231"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3576": {
+    "summary": "Replies to the second objection by distinguishing ways of having being twice. The same thing cannot be produced twice in the same instant, nor be produced a second time as if never posited; but a thing already posited can be posited again in its whole being, whether immediately or after an interruption.",
+    "claims": [
+      "The same thing can be posited again in its whole being in another instant, with or without interruption."
+    ],
+    "concepts": [
+      "production",
+      "conservation",
+      "restoration of a being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3278"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3620": {
+    "summary": "Replies to the third objection that the first action both remains and passes. As the thing made, or as its real relation to God, it stays the same; what passes is the relation of reason by which it is considered as in the first instant.",
+    "claims": [
+      "The angel's real dependence on God remains the same; only the relation of reason to a given instant passes."
+    ],
+    "concepts": [
+      "passive dependence",
+      "relation of reason",
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3311"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3655": {
+    "summary": "Objection to the third conclusion, that conserving is a positive action. Suppose God does nothing to an angel after creating it. If it continues, it is not conserved by a positive action; if it ceases, it must be through something incompatible with it, as fire destroys the form of water by producing another form, but nothing incompatible with an angel is posited. The argument runs on into the next paragraph, the sentence being cut by the paragraph division.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "annihilation",
+      "incompatible forms",
+      "divine action"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3148"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3707": {
+    "summary": "Continues the sentence and objection of the preceding paragraph: God would annihilate the angel only by producing something incompatible with it, and none can be named. A confirmation appeals to Scotus's claim that annihilating requires as much power as creating: it either means producing something incompatible or is no act at all, and then it requires no power.",
+    "claims": [],
+    "concepts": [
+      "annihilation",
+      "divine power",
+      "incompatible forms",
+      "creation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3655"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3757": {
+    "summary": "Lychetus replies that without a positive causation in the second instant the angel at once ceases. Scotus's rule that a thing is destroyed by something incompatible was stated about necessary beings, not about everything; a creature of itself has being only for the instant in which it is produced. God annihilates it by not positing it, and annihilation is said to need as much power as creation because only the cessation of the divine will is followed by total nothingness. When the sun stops shining, light perishes but is not annihilated.",
+    "claims": [
+      "A creature of itself has being only for the instant in which it is produced.",
+      "Annihilation is not a positive action but God's not positing the thing in the next instant.",
+      "Only the cessation of the divine will is followed by the total non-being of the effect."
+    ],
+    "concepts": [
+      "annihilation",
+      "conservation",
+      "contingent being",
+      "divine will",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3655",
+        "mm30o9-d1e1577-d1e3707"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3869": {
+    "summary": "States the fourth conclusion to be tested: contradictories cannot be assigned in eternity.",
+    "claims": [
+      "Contradictories cannot be assigned in eternity."
+    ],
+    "concepts": [
+      "eternity",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3116"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3876": {
+    "summary": "States the fifth conclusion: it is a contradiction for an angel to have being positively in its own now of the aevum and not to have it in that same positive now.",
+    "claims": [
+      "It is contradictory for an angel to be and not to be positively in its own now of the aevum."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "contradiction",
+      "positive and negative non-being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3116"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3887": {
+    "summary": "States the sixth conclusion: the instant of the aevum that measures an angel's existence cannot by its own power coexist successively with infinite parts of our time.",
+    "claims": [
+      "The now of the aevum cannot by its own power coexist successively with infinite parts of time."
+    ],
+    "concepts": [
+      "coexistence with time",
+      "infinite duration",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3116"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3898": {
+    "summary": "States the seventh conclusion: nothing impossible follows from positing a successive measure in the simply indivisible existence of an angel.",
+    "claims": [
+      "Positing a successive measure of the angel's indivisible existence entails nothing impossible."
+    ],
+    "concepts": [
+      "successive measure",
+      "indivisibility",
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3116"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3907": {
+    "summary": "States the eighth conclusion: while the angel's absolute existence and God as producer and conserver remain the same, the angel's relations to God cannot succeed one another.",
+    "claims": [
+      "The angel's relations to God cannot succeed one another while their foundation and term remain the same."
+    ],
+    "concepts": [
+      "foundation and term of a relation",
+      "succession",
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3116"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3918": {
+    "summary": "Turns to two conclusions from the second question and states the first: it is impossible that the angel's existence be inseparable from the now of the aevum and yet really distinct from it. The name of the now is garbled in the text.",
+    "claims": [
+      "The angel's existence cannot be both inseparable from the now of the aevum and really distinct from it."
+    ],
+    "concepts": [
+      "inseparability",
+      "real distinction",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e362"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3932": {
+    "summary": "States the second conclusion from the second question: there appears to be nothing impossible in making time really distinct from motion.",
+    "claims": [
+      "It is not impossible that time be really distinct from motion."
+    ],
+    "concepts": [
+      "time and motion",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e2555"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3941": {
+    "summary": "First objection to the fourth conclusion: the principle that of anything one must affirm or deny being is true of God, and so, it is argued, contradictories hold of him in eternity.",
+    "claims": [],
+    "concepts": [
+      "contradiction",
+      "eternity",
+      "law of excluded middle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3869"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3957": {
+    "summary": "Second objection to the fourth conclusion, from the Trinity: the Son is not generated in the first instant of origin and is generated in the second, yet both instants belong to the one instant of eternity, so contradictories hold there.",
+    "claims": [],
+    "concepts": [
+      "eternal generation of the Son",
+      "instants of origin",
+      "contradiction",
+      "eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3869"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3983": {
+    "summary": "Third objection: eternity is as indivisible a measure as an instant of time, and since contradictories are reckoned in one instant of time, they can be in one instant of eternity.",
+    "claims": [],
+    "concepts": [
+      "eternity",
+      "instant",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3869"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e3996": {
+    "summary": "Replies to the first objection by distinguishing ways of taking eternity's presence. According to different presences there is no contradiction, since A can be with respect to one and not be with respect to another. A contradiction arises if A is and is not according to exactly the same presence, or according to the whole of it. The conclusion is meant only in the first sense.",
+    "claims": [
+      "Being and non-being are not contradictory in eternity when taken for different presences of it.",
+      "They are contradictory when taken for the same presence or for the whole of eternity."
+    ],
+    "concepts": [
+      "presence of eternity",
+      "eternity",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3941"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4055": {
+    "summary": "Applies the distinction to the Father's generating. With respect to the presence that corresponds to one instant of origin, 'the Father generates' and 'the Father does not generate' cannot both be true, though they can be for different presences; and with respect to the whole of eternity they are contradictory.",
+    "claims": [
+      "'The Father generates' and 'the Father does not generate' are contradictory if taken for the same or for the whole presence of eternity."
+    ],
+    "concepts": [
+      "eternal generation of the Son",
+      "instants of origin",
+      "presence of eternity",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3957",
+        "mm30o9-d1e1577-d1e3996"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4093": {
+    "summary": "Replies to the third objection that an instant of time has only momentary duration, whereas the instant of eternity has a permanent and necessary one and so can be considered under different presences.",
+    "claims": [
+      "The instant of eternity, unlike the instant of time, has permanent duration and so can be considered under different presences."
+    ],
+    "concepts": [
+      "eternity",
+      "instant",
+      "presence of eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3983"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4119": {
+    "summary": "First objection to the fifth conclusion: if God destroyed an angel and conserved its instant, the angel would be and not be in the same positive instant without contradiction, especially if the instant is really distinct from it.",
+    "claims": [],
+    "concepts": [
+      "now of the aevum",
+      "annihilation",
+      "contradiction",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3876"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4150": {
+    "summary": "Second objection to the fifth conclusion: suppose one now of the aevum corresponds to an hour of our time. God can annihilate the angel halfway through; if the now lasts the whole hour, the angel is and is not in the same now. To say that the now perishes with the angel does not help, as it is supposed to be an absolute, really distinct thing.",
+    "claims": [],
+    "concepts": [
+      "now of the aevum",
+      "coexistence with time",
+      "annihilation",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3876"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4181": {
+    "summary": "Third objection, a dilemma about how the contradiction is taken: if by the positive instant of the aevum, then an angel's being and not being in one instant of time would be no contradiction; if by the negative instant, this conflicts with Scotus, who allows an angel to be in its now positively and not be in it negatively.",
+    "claims": [],
+    "concepts": [
+      "contradiction",
+      "now of the aevum",
+      "positive and negative non-being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3876"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4225": {
+    "summary": "Fourth objection: if contradiction depends on a thing's own measure, then where there is no such measure there would be no contradiction between an angel's being and not being in the same instant of time, which seems absurd.",
+    "claims": [],
+    "concepts": [
+      "contradiction",
+      "intrinsic measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3876"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4254": {
+    "summary": "Fifth objection: there would be no contradiction in 'the instant of time is now' and 'immediately it is not', since an indivisible ceases not in the point in which it is but immediately after it.",
+    "claims": [],
+    "concepts": [
+      "ceasing to be",
+      "instant",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3876"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4279": {
+    "summary": "Lychetus replies to the first objection that the case is impossible: a measure does not remain when what it precisely measures is annihilated. He adds, as his own concession, that if one now of the aevum corresponds to a stretch of our time, the angel can be and not be in it according to different presences of it, though not according to the same one or the whole.",
+    "claims": [
+      "The instant that precisely measures a thing cannot remain when the thing is annihilated.",
+      "An angel can be and not be in the same now of the aevum according to different presences of it."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "presence of the aevum",
+      "annihilation",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4119",
+        "mm30o9-d1e1577-d1e3996"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4331": {
+    "summary": "Replies to the second objection in the same way: either the now of the aevum is annihilated along with the angel, or it stands and the angel is in it at one instant of time and not at another, according to different presences of it.",
+    "claims": [
+      "If one now of the aevum corresponds to a stretch of time, being and not being in it are for different presences of it."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "presence of the aevum",
+      "annihilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4150",
+        "mm30o9-d1e1577-d1e4279"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4351": {
+    "summary": "Says that the third objection is answered by the same considerations.",
+    "claims": [],
+    "concepts": [
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4181",
+        "mm30o9-d1e1577-d1e4279"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4356": {
+    "summary": "Replies to the fourth objection by accepting its consequence. Being and not being are contradictory only as simultaneous, that is, with respect to an indivisible measure; with every measure removed, intrinsic and extrinsic, there would formally be no contradiction. If contradiction is taken strictly by a thing's own intrinsic measure and the angel has none, then its being and not being would not be contradictory either.",
+    "claims": [
+      "Without any measure, intrinsic or extrinsic, there would formally be no contradiction, since contradiction requires simultaneity."
+    ],
+    "concepts": [
+      "contradiction",
+      "simultaneity",
+      "intrinsic measure",
+      "extrinsic measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4225"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4406": {
+    "summary": "First objection to the sixth conclusion: the now of the aevum can by nature coexist with infinite parts of time at once, if there were such, and so all the more successively, since it takes more power to do something all at once, as in carrying ten weights or being in several places.",
+    "claims": [],
+    "concepts": [
+      "coexistence with time",
+      "infinite duration",
+      "power",
+      "place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3887"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4435": {
+    "summary": "Second objection: the reason given is that successive coexistence with infinite time would require infinite power, but this fits simultaneous coexistence better. A body in infinite places at once would have infinite power, whereas to be in infinite places successively does not require it.",
+    "claims": [],
+    "concepts": [
+      "infinite power",
+      "place",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3887"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4462": {
+    "summary": "Third objection: if the reason is that the aevum does not last for ever, this supposes that to do so would be more perfect; but longer duration does not make a thing more perfect.",
+    "claims": [],
+    "concepts": [
+      "infinite duration",
+      "perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3887"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4484": {
+    "summary": "Lychetus replies to the first objection by denying the inference. To coexist with infinite successive parts by one's own power is to posit and conserve oneself in being endlessly, which needs infinite power. Carrying weights is different: one after another they need only the power required for a single one.",
+    "claims": [
+      "To coexist by one's own power with infinite successive time requires infinite power, because it requires conserving oneself for ever."
+    ],
+    "concepts": [
+      "infinite power",
+      "conservation",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4406"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4530": {
+    "summary": "Replies to the second objection that place and time are not alike. Coexisting with much time adds no perfection, as whiteness would be no more perfect for having existed through all past time. To be in several subjects or places at once by one's own power, however, is a mark of greater power.",
+    "claims": [
+      "Coexisting with more time does not make a thing more perfect.",
+      "To be in several places at once by one's own power requires greater power."
+    ],
+    "concepts": [
+      "place",
+      "presence in several places",
+      "perfection",
+      "infinite power",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4435"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4563": {
+    "summary": "Replies to the third objection by distinguishing two ways of lasting longer. To last by one's own power and by necessity of nature belongs to infinite power, as in God; to last not by one's own power adds no perfection in itself.",
+    "claims": [
+      "Endless duration by one's own nature belongs to infinite power; endless duration through another adds no perfection."
+    ],
+    "concepts": [
+      "infinite duration",
+      "infinite power",
+      "perfection",
+      "necessary being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4462"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4589": {
+    "summary": "First objection to the seventh conclusion, against a successive measure. It cannot be continuous, since its nows are not joined by anything; nor discontinuous, since one must say what causes the next now. If the angel does, the nows would correspond to adjacent instants of time, or an indivisible would be caused in time; if God does so directly, he could refrain, and the aeviternal thing could be without the aevum.",
+    "claims": [],
+    "concepts": [
+      "successive measure",
+      "now of the aevum",
+      "continuity",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3898"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4670": {
+    "summary": "Second objection to the seventh conclusion: a permanent thing as such is not measured by a successive measure, which would not make it known, whereas a measure should be better known than what it measures; and the angel's existence is perfectly permanent and all at once.",
+    "claims": [],
+    "concepts": [
+      "permanent and successive things",
+      "successive measure",
+      "measure and measured"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3898"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4689": {
+    "summary": "Third objection to the seventh conclusion: measure and measured are of one kind (Metaphysics X), so a successive measure would make the angel's existence successive, though it is indivisible.",
+    "claims": [],
+    "concepts": [
+      "homogeneity of measure",
+      "successive measure",
+      "indivisibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3898"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4705": {
+    "summary": "Lychetus replies to the first objection that the second now arises from the angel's substance. Nows of the aevum correspond alternately to an instant of our time and to the stretch of time that follows it, so that no two instants need be adjacent. An angel that coexists with only one instant can be annihilated only in the time that follows it, and God can annihilate a thing in any instant in the sense of any instant that ends a stretch of time.",
+    "claims": [
+      "Successive nows of the aevum correspond by turns to an instant and to the time immediately following it.",
+      "Things cannot be annihilated in adjacent instants, because there are none."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "coexistence with time",
+      "instant",
+      "annihilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4589"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4812": {
+    "summary": "Replies to the second objection that a permanent thing is measured successively not absolutely in itself but in its lasting existence. As God repeatedly posits it in being, it falls under one now of the aevum after another, and although indivisible it is called successive because the same thing is posited as it were infinitely many times.",
+    "claims": [
+      "A permanent thing can be measured successively in its enduring existence, insofar as God posits it again and again."
+    ],
+    "concepts": [
+      "permanent and successive things",
+      "conservation",
+      "now of the aevum",
+      "duration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4670"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4836": {
+    "summary": "Replies to the third objection in the same way: the angel's existence is successive only improperly, as the same being posited many times, and this is enough to satisfy the principle that measure and measured are of one kind.",
+    "claims": [
+      "The angel's existence can improperly be called successive because the same being is posited many times."
+    ],
+    "concepts": [
+      "homogeneity of measure",
+      "succession",
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4689",
+        "mm30o9-d1e1577-d1e4812"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4852": {
+    "summary": "First objection to the eighth conclusion: the angel's existence and God remain the same, and yet the angel, posited in different instants, has at least different relations of reason to God as producing and as conserving.",
+    "claims": [],
+    "concepts": [
+      "relation of reason",
+      "creation",
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3907"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4876": {
+    "summary": "Second objection to the eighth conclusion: new relations can arise while the absolute things remain the same, as with relations that come from without and with the union of human nature to the Word.",
+    "claims": [],
+    "concepts": [
+      "extrinsic relations",
+      "hypostatic union",
+      "foundation and term of a relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3907"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4888": {
+    "summary": "Lychetus replies that there can be new relations of reason if God is compared as positing the angel in different instants, but not if the angel's existence is taken in its absolute being, the same as it had in the first instant, since foundation and term remain always the same.",
+    "claims": [
+      "The angel's relations to God can be new only in reason, as it is compared with different instants."
+    ],
+    "concepts": [
+      "relation of reason",
+      "foundation and term of a relation",
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4852"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4919": {
+    "summary": "Concedes the second objection for relations that come from without: such a relation can be new without anything new in its foundation or term.",
+    "claims": [
+      "An extrinsic relation can be new without any novelty in its foundation or term."
+    ],
+    "concepts": [
+      "extrinsic relations",
+      "foundation and term of a relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4876"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4930": {
+    "summary": "First objection to the first conclusion of the second question, attacking the inference from inseparability to real identity. If inseparability suffices, the heaven's motion would be the same as the heaven; if it must come from an intrinsic necessary cause, a relation of reason that the divine intellect necessarily causes in itself would be really the same as it, which Scotus denies.",
+    "claims": [],
+    "concepts": [
+      "inseparability",
+      "real identity",
+      "motion of the heavens",
+      "relation of reason",
+      "divine intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3918"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4974": {
+    "summary": "Second objection: a substance that necessarily produces a real accident in itself, as the form of fire produces heat, would be really the same as that accident, which is false.",
+    "claims": [],
+    "concepts": [
+      "real identity",
+      "substance and accident",
+      "intrinsic and extrinsic cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3918"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e4994": {
+    "summary": "Refers, for the answer to these objections, to Lychetus's notes on an earlier question of the second book (distinction 1, question 5).",
+    "claims": [],
+    "concepts": [
+      "inseparability",
+      "real identity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e4930",
+        "mm30o9-d1e1577-d1e4974"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e5003": {
+    "summary": "Objection to the second conclusion of the second question: a particular motion cannot be without the time that precisely measures it and necessarily causes that time, so they are really the same. Scotus's proof from a faster motion shows only that the time differs from the slower motion, not from the motion it measures.",
+    "claims": [],
+    "concepts": [
+      "time and motion",
+      "real identity",
+      "velocity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e3932",
+        "mm30o9-d1e1577-d1e2706"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e5052": {
+    "summary": "Lychetus replies that although a particular time cannot be separated from its motion and is caused by it, the two are not therefore the same. If they were, time would have exactly as many parts as the motion, in number and size, but the time of one hour can include more.",
+    "claims": [
+      "An hour's time is really distinct from its motion, since it can go with motions that have different numbers of parts."
+    ],
+    "concepts": [
+      "time and motion",
+      "real distinction",
+      "quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e5003"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e5076": {
+    "summary": "Considers the further objection that a power twice as great covers the same distance in half an hour. The reply at first treats motions over the same space, fast or slow, as equal in number and size of parts, unless time and motion are both proportioned to the space; on that supposition the time would have just as many parts as the motion and so be really the same as it. The passage is hard to follow and seems to leave the matter open.",
+    "claims": [
+      "Fast and slow motions over the same space are equal in the number and size of their parts."
+    ],
+    "concepts": [
+      "time and motion",
+      "velocity",
+      "real identity",
+      "space"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e5052"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e5131": {
+    "summary": "Raises a doubt about a premise from the start of the question, that what is prior in nature and cannot be without a posterior is really the same as it. Everything prior in duration is really distinct from what is posterior, and Scotus elsewhere says that what is prior in nature is prior in duration. A subject would then be really distinct from its proper attribute, and the divine essence from the attributes and personal properties, although neither can be without the other.",
+    "claims": [],
+    "concepts": [
+      "priority of nature",
+      "priority of duration",
+      "real identity",
+      "subject and proper attribute",
+      "divine essence and attributes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e510"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e5225": {
+    "summary": "Second instance against the same premise: some things are really distinct although one inheres in the other, they are inseparable, and one is prior in nature. Examples are the first mobile and its motion, on the philosophers' view, and the being of reason that the divine intellect causes in the divine essence.",
+    "claims": [],
+    "concepts": [
+      "inseparability",
+      "real distinction",
+      "motion of the heavens",
+      "being of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e5131"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e5271": {
+    "summary": "Lychetus replies that priority in nature entails priority in duration only between opposites, such as privation and possession, which could otherwise be together in one instant. Where prior and posterior are compatible, as are subject and attribute or essence and attributes, they are together in duration. It is still true that what is prior in nature is not, of itself, prevented from being prior in duration; if it is, this is because it is the necessary cause, or quasi-cause, of the posterior.",
+    "claims": [
+      "Priority in nature entails priority in duration only between opposites.",
+      "A subject and its proper attribute, or the divine essence and its attributes, are simultaneous in duration."
+    ],
+    "concepts": [
+      "priority of nature",
+      "priority of duration",
+      "opposites",
+      "subject and proper attribute",
+      "divine essence and attributes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e5131"
+      ]
+    }
+  },
+  "mm30o9-d1e1577-d1e5345": {
+    "summary": "Refers the second instance to what Lychetus has noted on distinction 1, question 5.",
+    "claims": [],
+    "concepts": [
+      "inseparability",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1577-d1e5225"
+      ]
+    }
+  }
+}

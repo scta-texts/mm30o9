@@ -1,0 +1,2803 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:17:42Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78x11_mm30o9-d1e1627.xml"
+  },
+  "mm30o9-d1e1627": {
+    "summary": "Lychetus expounds two questions of Scotus: whether an angel is in place, and whether it requires a determinate place. Against Aquinas and Godfrey of Fontaines, Scotus argues that an angel is present to a place by its essence, prior to any operation there; it is not necessarily in place, since it has only a passive potency to be so, and it is contained definitively and never circumscriptively. The place it occupies has an upper and a lower limit, whether or not it can be in a point, and none is natural or violent to it. The commentary analyses the place of bodies, as an immobile surface and as a relation, and ends with a long defence, against Gregory of Rimini, of the 'where' as a real relation distinct from place and from what is located.",
+    "claims": [
+      "An angel is in place by its essence and not by its operation.",
+      "An angel is not necessarily in place; it has a passive potency to be in place definitively.",
+      "Place is immobile, and is incorruptible only by equivalence.",
+      "An angel can be in a continuous place neither larger nor smaller than certain limits.",
+      "The where is a real relation between container and contained, distinct from place as surface and from the thing located."
+    ],
+    "concepts": [
+      "angelic presence in place",
+      "definitive place",
+      "circumscriptive place",
+      "presence by operation",
+      "immobility of place",
+      "where (ubi)",
+      "determinate place",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1627-d1e104",
+        "mm30o9-d1e1627-d1e106",
+        "mm30o9-d1e1627-d1e149",
+        "mm30o9-d1e1627-d1e175",
+        "mm30o9-d1e1627-d1e195",
+        "mm30o9-d1e1627-d1e235",
+        "mm30o9-d1e1627-d1e332",
+        "mm30o9-d1e1627-d1e372",
+        "mm30o9-d1e1627-d1e412",
+        "mm30o9-d1e1627-d1e445",
+        "mm30o9-d1e1627-d1e465",
+        "mm30o9-d1e1627-d1e489",
+        "mm30o9-d1e1627-d1e553",
+        "mm30o9-d1e1627-d1e578",
+        "mm30o9-d1e1627-d1e609",
+        "mm30o9-d1e1627-d1e639",
+        "mm30o9-d1e1627-d1e642",
+        "mm30o9-d1e1627-d1e731",
+        "mm30o9-d1e1627-d1e859",
+        "mm30o9-d1e1627-d1e865",
+        "mm30o9-d1e1627-d1e930",
+        "mm30o9-d1e1627-d1e943",
+        "mm30o9-d1e1627-d1e1012",
+        "mm30o9-d1e1627-d1e1084",
+        "mm30o9-d1e1627-d1e1141",
+        "mm30o9-d1e1627-d1e1189",
+        "mm30o9-d1e1627-d1e1270",
+        "mm30o9-d1e1627-d1e1290",
+        "mm30o9-d1e1627-d1e1310",
+        "mm30o9-d1e1627-d1e1339",
+        "mm30o9-d1e1627-d1e1442",
+        "mm30o9-d1e1627-d1e1516",
+        "mm30o9-d1e1627-d1e1568",
+        "mm30o9-d1e1627-d1e1589",
+        "mm30o9-d1e1627-d1e1598",
+        "mm30o9-d1e1627-d1e1618",
+        "mm30o9-d1e1627-d1e1632",
+        "mm30o9-d1e1627-d1e1645",
+        "mm30o9-d1e1627-d1e1656",
+        "mm30o9-d1e1627-d1e1706",
+        "mm30o9-d1e1627-d1e1731",
+        "mm30o9-d1e1627-d1e1750",
+        "mm30o9-d1e1627-d1e1772",
+        "mm30o9-d1e1627-d1e1794",
+        "mm30o9-d1e1627-d1e1830",
+        "mm30o9-d1e1627-d1e1878",
+        "mm30o9-d1e1627-d1e1940",
+        "mm30o9-d1e1627-d1e1946",
+        "mm30o9-d1e1627-d1e2017",
+        "mm30o9-d1e1627-d1e2041",
+        "mm30o9-d1e1627-d1e2077",
+        "mm30o9-d1e1627-d1e2086",
+        "mm30o9-d1e1627-d1e2102",
+        "mm30o9-d1e1627-d1e2120",
+        "mm30o9-d1e1627-d1e2162",
+        "mm30o9-d1e1627-d1e2200",
+        "mm30o9-d1e1627-d1e2227",
+        "mm30o9-d1e1627-d1e2238",
+        "mm30o9-d1e1627-d1e2267",
+        "mm30o9-d1e1627-d1e2342",
+        "mm30o9-d1e1627-d1e2366",
+        "mm30o9-d1e1627-d1e2378",
+        "mm30o9-d1e1627-d1e2438",
+        "mm30o9-d1e1627-d1e2473",
+        "mm30o9-d1e1627-d1e2500",
+        "mm30o9-d1e1627-d1e2543",
+        "mm30o9-d1e1627-d1e2567",
+        "mm30o9-d1e1627-d1e2588",
+        "mm30o9-d1e1627-d1e2626",
+        "mm30o9-d1e1627-d1e2636",
+        "mm30o9-d1e1627-d1e2640",
+        "mm30o9-d1e1627-d1e2671",
+        "mm30o9-d1e1627-d1e2710",
+        "mm30o9-d1e1627-d1e2779",
+        "mm30o9-d1e1627-d1e2813",
+        "mm30o9-d1e1627-d1e2859",
+        "mm30o9-d1e1627-d1e2880",
+        "mm30o9-d1e1627-d1e2889",
+        "mm30o9-d1e1627-d1e2912",
+        "mm30o9-d1e1627-d1e2970",
+        "mm30o9-d1e1627-d1e2996",
+        "mm30o9-d1e1627-d1e3009",
+        "mm30o9-d1e1627-d1e3015",
+        "mm30o9-d1e1627-d1e3038",
+        "mm30o9-d1e1627-d1e3088",
+        "mm30o9-d1e1627-d1e3123",
+        "mm30o9-d1e1627-d1e3149",
+        "mm30o9-d1e1627-d1e3159",
+        "mm30o9-d1e1627-d1e3168",
+        "mm30o9-d1e1627-d1e3197",
+        "mm30o9-d1e1627-d1e3308",
+        "mm30o9-d1e1627-d1e3345",
+        "mm30o9-d1e1627-d1e3368",
+        "mm30o9-d1e1627-d1e3385",
+        "mm30o9-d1e1627-d1e3408",
+        "mm30o9-d1e1627-d1e3428",
+        "mm30o9-d1e1627-d1e3461",
+        "mm30o9-d1e1627-d1e3494",
+        "mm30o9-d1e1627-d1e3550",
+        "mm30o9-d1e1627-d1e3593",
+        "mm30o9-d1e1627-d1e3615",
+        "mm30o9-d1e1627-d1e3646",
+        "mm30o9-d1e1627-d1e3710",
+        "mm30o9-d1e1627-d1e3747",
+        "mm30o9-d1e1627-d1e3803",
+        "mm30o9-d1e1627-d1e3911",
+        "mm30o9-d1e1627-d1e3915",
+        "mm30o9-d1e1627-d1e3979",
+        "mm30o9-d1e1627-d1e4031",
+        "mm30o9-d1e1627-d1e4083",
+        "mm30o9-d1e1627-d1e4133",
+        "mm30o9-d1e1627-d1e4176",
+        "mm30o9-d1e1627-d1e4288",
+        "mm30o9-d1e1627-d1e4356",
+        "mm30o9-d1e1627-d1e4400",
+        "mm30o9-d1e1627-d1e4478",
+        "mm30o9-d1e1627-d1e4541",
+        "mm30o9-d1e1627-d1e4591",
+        "mm30o9-d1e1627-d1e4686",
+        "mm30o9-d1e1627-d1e4787",
+        "mm30o9-d1e1627-d1e4848",
+        "mm30o9-d1e1627-d1e4906",
+        "mm30o9-d1e1627-d1e5034",
+        "mm30o9-d1e1627-d1e5099",
+        "mm30o9-d1e1627-d1e5158",
+        "mm30o9-d1e1627-d1e5219",
+        "mm30o9-d1e1627-d1e5307",
+        "mm30o9-d1e1627-d1e5409",
+        "mm30o9-d1e1627-d1e5412",
+        "mm30o9-d1e1627-d1e5506",
+        "mm30o9-d1e1627-d1e5555",
+        "mm30o9-d1e1627-d1e5591",
+        "mm30o9-d1e1627-d1e5693",
+        "mm30o9-d1e1627-d1e5804",
+        "mm30o9-d1e1627-d1e5872",
+        "mm30o9-d1e1627-d1e5922",
+        "mm30o9-d1e1627-d1e6004",
+        "mm30o9-d1e1627-d1e6039",
+        "mm30o9-d1e1627-d1e6074",
+        "mm30o9-d1e1627-d1e6092",
+        "mm30o9-d1e1627-d1e6157",
+        "mm30o9-d1e1627-d1e6218",
+        "mm30o9-d1e1627-d1e6296"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e104": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the questions whether an angel is in place and whether it requires a determinate place; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e106": {
+    "summary": "Sets out the two questions. The first is whether an angel is in place, meaning not a circumscriptive place, since an indivisible spirit cannot be circumscribed, but a definitive or presential one: can its essence be present to the sun, a mountain or a stone? The second is whether it requires a place of a determinate size, and so whether it can be in a point, or in a place however large or small.",
+    "claims": [
+      "An angel, being spiritual and indivisible, cannot be circumscribed by a place.",
+      "To be in a place definitively is to be present to it by one's essence."
+    ],
+    "concepts": [
+      "angelic presence in place",
+      "definitive place",
+      "circumscriptive place",
+      "determinate place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1627-d1e149": {
+    "summary": "Outlines Scotus's procedure and reports the first opinion he rejects, that of Aquinas (Summa I): an angel is in place only by its operation and in no way by its own essence. Aquinas appeals to texts of John Damascene, which are to be answered later.",
+    "claims": [],
+    "concepts": [
+      "angelic presence in place",
+      "presence by operation",
+      "Thomas Aquinas",
+      "John Damascene"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e106"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e175": {
+    "summary": "Reports that this opinion falls under an article condemned and excommunicated by the bishop of Paris. To the reply that an excommunication does not cross the sea or reach beyond the diocese, Lychetus answers that an article condemned as heretical is condemned everywhere.",
+    "claims": [
+      "An article condemned as heretical is condemned everywhere."
+    ],
+    "concepts": [
+      "Parisian condemnation",
+      "presence by operation",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e149"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e195": {
+    "summary": "Reports the opinion of Godfrey of Fontaines (Quodlibet 8 q.13), who avoids the suspect wording: the angel is in place by application and not by presence. Lychetus judges it the same as the first. The application is not a first act, nor an immanent act such as understanding, which abstracts from place as much as the angel's existence does; so it is a transitive action, which is just operation.",
+    "claims": [
+      "To say that an angel is in place by application amounts to saying that it is there by a transitive operation.",
+      "An angel's existence and its immanent acts abstract from place."
+    ],
+    "concepts": [
+      "presence by application",
+      "presence by operation",
+      "Godfrey of Fontaines",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e149",
+        "mm30o9-d1e1627-d1e175"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e235": {
+    "summary": "Expounds Scotus's main argument against presence by operation, which turns Aquinas's own reasoning about God against him. Aquinas proves that God is everywhere from the principle that the mover is together with the moved. If this only concludes that God moves everything, it begs the question; if it concludes to the presence that belongs to divine immensity, then presence by essence is naturally prior to operation, which proves it only a posteriori. By parity, an angel is present to a place by its essence before it operates there.",
+    "claims": [
+      "Presence by essence is naturally prior to operation, and operation proves it only a posteriori.",
+      "An angel is present to a place by its essence before it is present by operation."
+    ],
+    "concepts": [
+      "presence by essence",
+      "presence by operation",
+      "divine immensity",
+      "mover and moved",
+      "Thomas Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e149"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e332": {
+    "summary": "Expounds a confirmation. If God, who has infinite power, does not act on anything unless present to it, an angel all the less can operate on something without being present to it by essence. Lychetus notes that whether God could act where he is not present is another question; in fact he is present in everything.",
+    "claims": [
+      "An angel cannot act on something to which it is not present by its essence."
+    ],
+    "concepts": [
+      "presence by essence",
+      "action at a distance",
+      "divine immensity",
+      "angelic operation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e235"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e372": {
+    "summary": "Expounds a second confirmation. If an angel moves a stone, the stone receives the motion either directly from the angel, which is then present to it, or by way of some other body, to which the angel is then present by essence, or there is an infinite regress.",
+    "claims": [
+      "An angel that moves a body must be present by essence to the body it moves immediately."
+    ],
+    "concepts": [
+      "mover and moved",
+      "presence by essence",
+      "infinite regress"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e332"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e412": {
+    "summary": "Expounds a second main argument: on the opinion that it is in place only by operation, an angel would often be nowhere. In the empyrean heaven it exercises no transitive operation, since that body is immobile; so it would not be in place there, or could never be there, although it is there at will.",
+    "claims": [
+      "If angels were in place only by operation, they would not be in place in the empyrean heaven."
+    ],
+    "concepts": [
+      "empyrean heaven",
+      "presence by operation",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e149"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e445": {
+    "summary": "Adds that an angel coming down from the empyrean to earth without operating in the places between would pass through them and so be present to them by its essence and not by operation.",
+    "claims": [
+      "An angel that passes through intermediate places without acting there is present to them by its essence."
+    ],
+    "concepts": [
+      "presence by essence",
+      "local motion of angels",
+      "empyrean heaven"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e412"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e465": {
+    "summary": "Expounds a third main argument: an angel that is in place by operation would be primarily in the whole heaven as in its place, since it moves the whole at once. Aristotle says that its power is so proportioned to the heaven that with one more star it would move it with toil.",
+    "claims": [
+      "If an angel were in place by operation, the mover of a heaven would have the whole heaven as its place."
+    ],
+    "concepts": [
+      "motion of the heavens",
+      "presence by operation",
+      "mover and moved"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e149"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e489": {
+    "summary": "Expounds Scotus's exclusion of Aristotle's idea that the angel is in some first part of the heaven. No part is primarily moved, since each part in turn is in the east and in the west; and if the angel stayed applied to one part it would be carried round accidentally with it. Nor does the heaven have a right-hand side, except in imagination.",
+    "claims": [
+      "No part of the heaven is moved first, so the moving angel cannot be placed in one part because it moves that part first."
+    ],
+    "concepts": [
+      "motion of the heavens",
+      "accidental motion",
+      "presence by operation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e465"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e553": {
+    "summary": "Adds that the angel cannot be placed there as of itself at rest either. On the opinion attacked it is in something only insofar as that thing is moved by it, and no other place can be assigned in which it would rest.",
+    "claims": [
+      "On the view that it is in place by operation, the moving angel could not be said to be at rest of itself."
+    ],
+    "concepts": [
+      "rest",
+      "motion of the heavens",
+      "presence by operation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e489"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e578": {
+    "summary": "Expounds a further argument: the reason by which something is in place must be formally in it, as surface is formally in the located body. A transitive operation is not in the angel but in the body it acts on, so it cannot be the reason why the angel is in place.",
+    "claims": [
+      "The formal reason for which something is in place must be formally in that thing.",
+      "A transitive operation is in the body acted on and not in the angel."
+    ],
+    "concepts": [
+      "formal reason of being in place",
+      "transitive operation",
+      "surface",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e195"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e609": {
+    "summary": "Expounds the last argument against the opinion: the angel's motion of a stone is received in the stone, which is in place circumscriptively, so whatever is in the stone is there circumscriptively by accident. An angel that is in place by such an operation would then be in place circumscriptively, by accident.",
+    "claims": [
+      "If an angel were in place by the motion it causes in a body, it would accidentally be in place circumscriptively."
+    ],
+    "concepts": [
+      "circumscriptive place",
+      "transitive operation",
+      "presence by operation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e578"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e639": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on Scotus's own solution, starting from the place of bodies; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e642": {
+    "summary": "Begins Scotus's own solution from the place of bodies. To every body but the outermost belong being in an actual place, whose sides it holds apart; in a determinate place equal to it; in place commensurately, part to part; in this place or that, though supernaturally one body can be in several; and in place naturally or violently. The first four belong to a body as having quantity and the fifth as having quality, since a place suits or harms a body because of the containing body's qualities.",
+    "claims": [
+      "Being in an actual, equal, commensurate and particular place belongs to a body by reason of its quantity.",
+      "Being in place naturally or violently belongs to a body by reason of qualities and not of place as such.",
+      "By supernatural power one body can be commensurately in several places at once."
+    ],
+    "concepts": [
+      "place of bodies",
+      "commensurate place",
+      "natural place",
+      "quantity",
+      "actual place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e106"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e731": {
+    "summary": "Expounds the first condition and Aristotle's definition of place as the first unmoved boundary of the containing body (the text prints 'corpus' where 'locus' is required). What contains exactly is the last surface, indivisible in depth, which cannot exist without a body. It need not be a body's boundary in order to contain, since if it were separated it would still contain. Place adds immobility to containment, which distinguishes it from a vessel; some explain this by a relation to the poles and the centre of the earth.",
+    "claims": [
+      "Place is the ultimate surface of the containing body, taken as immobile.",
+      "A surface contains immediately even if it is not the boundary of any body.",
+      "Immobility distinguishes a place from a vessel."
+    ],
+    "concepts": [
+      "place",
+      "Aristotle's definition of place",
+      "surface",
+      "immobility of place",
+      "containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e642"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e859": {
+    "summary": "Expounds Scotus's rejection of the view that place is immobile by its relation to the poles and the centre. When a hand is withdrawn from the air, the containing surface ceases to be, and with it any relation founded on it. Whether place is taken as something absolute or as a relation, it can thus be destroyed.",
+    "claims": [
+      "A relation to the poles and the centre cannot make place immobile, since it perishes with the surface in which it is founded."
+    ],
+    "concepts": [
+      "immobility of place",
+      "relation to the poles",
+      "surface",
+      "place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e731"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e865": {
+    "summary": "Reports a second attempt: place is immobile as the boundary of the containing body in relation to the whole universe, though not immobile in relation to the particular body, such as the air, in which it formally is.",
+    "claims": [],
+    "concepts": [
+      "immobility of place",
+      "relation to the universe",
+      "place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e859"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e930": {
+    "summary": "Expounds the rejection of the second attempt: the surface is related to the universe only through the part in which it is, so when that part changes the surface and its relation change too.",
+    "claims": [
+      "A containing surface is related to the universe only through the part in which it is."
+    ],
+    "concepts": [
+      "immobility of place",
+      "relation to the universe",
+      "surface"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e865"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e943": {
+    "summary": "Expounds Scotus's own view: place has an immobility opposed to local motion. It cannot be moved locally of itself, for then it would leave one place for another and be in a place, and so on to infinity; nor by accident, since it would then be accidentally in a place, with the same regress, as a likeness founded in a stone is moved with the stone.",
+    "claims": [
+      "Place cannot be moved locally, either of itself or by accident.",
+      "If place were in a place there would be an infinite regress."
+    ],
+    "concepts": [
+      "immobility of place",
+      "local motion",
+      "infinite regress",
+      "place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e859",
+        "mm30o9-d1e1627-d1e930"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1012": {
+    "summary": "Adds that if place could move, a thing at rest would move locally by having one containing place after another. To the objection that the heaven's surface moves with the heaven, Lychetus answers that place, whether as surface or as the relation of placing, is not in a place even by accident. Place as such is fixed, and what can be placed moves towards it; so when water flows past a fixed stake, the place of the stake is not said to move.",
+    "claims": [
+      "Place as such is fixed; it is what is located that moves to place.",
+      "A place is not in a place, even by accident."
+    ],
+    "concepts": [
+      "immobility of place",
+      "rest",
+      "local motion",
+      "material and formal place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e943"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1084": {
+    "summary": "Expounds Scotus's second thesis, that place is corruptible in itself but incorruptible by equivalence. Place can mean the locating body, its last surface, or the relation of that surface to what is located, which is place formally, or the formal 'where'. In the second and third senses it perishes when the located body withdraws.",
+    "claims": [
+      "Formally, place is the relation of the containing surface to the thing located.",
+      "Place, as surface or as relation, perishes in itself when the located body withdraws."
+    ],
+    "concepts": [
+      "incorruptibility by equivalence",
+      "material and formal place",
+      "where (ubi)",
+      "surface",
+      "relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e943"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1141": {
+    "summary": "Raises a doubt of Lychetus's own about the claim that place in the formal sense is corruptible. Whatever is corruptible of itself is generable of itself, but place in this sense is a relation, and Aristotle denies (Physics V) that there is motion in relation.",
+    "claims": [],
+    "concepts": [
+      "material and formal place",
+      "relation",
+      "generation and corruption",
+      "Aristotle's Physics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1084"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1189": {
+    "summary": "Adds a second argument for the doubt: if formal place were generated of itself, a body entering the air would at once generate an actual infinity of relations. For its infinitely many parts and points correspond, each to each, to those of the surface, and circumscription according to Scotus is precisely this correspondence of whole to whole and part to part.",
+    "claims": [],
+    "concepts": [
+      "actual infinity",
+      "circumscription",
+      "relation",
+      "material and formal place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1141"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1270": {
+    "summary": "Lychetus replies by granting that place in the formal sense is generable of itself. Aristotle's denial concerns only relations that come from within, whereas place, whether active or passive, is a relation that comes from without.",
+    "claims": [
+      "Place in the formal sense is a relation that comes from without and is generable of itself."
+    ],
+    "concepts": [
+      "extrinsic relations",
+      "material and formal place",
+      "generation and corruption"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1141"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1290": {
+    "summary": "Replies to the second argument that the relations are infinite as the parts of the body are; but as these cannot actually be marked off, each being divisible without end, neither can the relations. He adds that he sees nothing unacceptable in infinitely many relations, even real ones.",
+    "claims": [
+      "The relations founded in the parts of a located body are infinite only as those parts are, and cannot actually be marked off.",
+      "It is not unacceptable that there be infinitely many real relations."
+    ],
+    "concepts": [
+      "actual infinity",
+      "relation",
+      "infinite divisibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1189"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1310": {
+    "summary": "Explains the incorruptibility of place by equivalence. In the same instant in which one body leaves the air another enters, and a new surface and a new relation, similar to the first, take the place of the old.",
+    "claims": [
+      "Place is incorruptible by equivalence, because a like place succeeds in the same instant in which the first perishes."
+    ],
+    "concepts": [
+      "incorruptibility by equivalence",
+      "place",
+      "surface"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1084"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1339": {
+    "summary": "Expounds the difficult text. The numerically same place cannot remain in a succeeding container, since an accident does not pass from subject to subject. The succeeding place is nevertheless the same by equivalence with respect to local motion: there can be no local motion between the two, since the change takes place in an instant with no space between, just as there can be none from a place to the very same place.",
+    "claims": [
+      "A numerically same place cannot remain when the containing body changes.",
+      "Two places that succeed each other around the same content are equivalent with respect to local motion, since there can be no local motion between them."
+    ],
+    "concepts": [
+      "incorruptibility by equivalence",
+      "local motion",
+      "numerical identity",
+      "where (ubi)"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1310"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1442": {
+    "summary": "Continues the exposition: local motion is always between two 'wheres' that correspond to places different in species because of the space between them, such as up and down or right and left. Lychetus notes that they differ in species formally, by their relations to the universe, though the surfaces that found them do not. When a stone moves, its own 'where' perishes, but common places such as up perhaps do not.",
+    "claims": [
+      "Local motion is between wheres that correspond to specifically different places.",
+      "Up, down, right and left differ in species as relations to the universe and not as surfaces."
+    ],
+    "concepts": [
+      "local motion",
+      "where (ubi)",
+      "species of place",
+      "relation to the universe"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1339"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1516": {
+    "summary": "Explains why the difference in species depends on an intervening space: without space between, up and down could not be assigned. Places succeeding one another around the same content have no space between them, so they differ only in number and count as one with respect to local motion, since motion between them is as impossible as motion from a place to itself.",
+    "claims": [
+      "Specific difference between places depends on a space between them.",
+      "Wheres that succeed one another without intervening space count as one with respect to local motion."
+    ],
+    "concepts": [
+      "species of place",
+      "where (ubi)",
+      "local motion",
+      "incorruptibility by equivalence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1442"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1568": {
+    "summary": "Introduces a difficulty that Scotus raises in passing: whether every body with quantity, other than the first heaven, is necessarily in place just by having quantity.",
+    "claims": [],
+    "concepts": [
+      "place of bodies",
+      "quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e642"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1589": {
+    "summary": "Announces a double answer, first according to the philosophers and then according to the faithful.",
+    "claims": [],
+    "concepts": [
+      "place of bodies",
+      "philosophers and theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1568"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1598": {
+    "summary": "Gives the philosophers' answer: every body other than the heaven is necessarily within the sphere of things that act and are acted on, and so within some exact container of its own as well as in a common place.",
+    "claims": [
+      "According to the philosophers every sublunary body is necessarily in a place proper to it."
+    ],
+    "concepts": [
+      "place of bodies",
+      "common and proper place",
+      "philosophers and theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1589"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1618": {
+    "summary": "Gives the theologian's answer: a body is not necessarily in place, since God could make a stone outside the universe, and it would then be in no place.",
+    "claims": [
+      "It is not necessary that every body be in place, since God could make a stone outside the universe."
+    ],
+    "concepts": [
+      "place of bodies",
+      "divine power",
+      "body outside the universe"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1589"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1632": {
+    "summary": "Explains the first way in which God could do this: he could destroy the whole universe except for the stone, which would then be in no place.",
+    "claims": [
+      "God could destroy the whole universe apart from one stone, which would then not be in place."
+    ],
+    "concepts": [
+      "divine power",
+      "body outside the universe",
+      "place of bodies"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1618"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1645": {
+    "summary": "Explains the second way: even with another body present that is able to contain the stone, God could bring it about that the stone is not actually present to it and so is not located.",
+    "claims": [
+      "God could make a body fail to be present to another body that is apt to contain it."
+    ],
+    "concepts": [
+      "divine power",
+      "presence",
+      "place of bodies"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1618"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1656": {
+    "summary": "Expounds Scotus's conclusion: nothing absolute in a body requires that it be in place, or God could not make a stone without place. The body has necessarily only a passive potency to be in place, through its last surface. It is actually in place only when an actual place exists and is present to it. Lychetus refers to Quodlibet 11.",
+    "claims": [
+      "Nothing absolute in a body necessarily requires that it be in place.",
+      "A body has only a passive potency to be in place, actualised when an actual place is present to it."
+    ],
+    "concepts": [
+      "passive potency to place",
+      "place of bodies",
+      "presence",
+      "surface",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1632",
+        "mm30o9-d1e1627-d1e1645"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1706": {
+    "summary": "Expounds the second condition, being in actual place: a body cannot be in place without making the last surface of the container actual, which it does by holding its sides apart.",
+    "claims": [
+      "A located body makes the containing surface actual by holding its sides apart."
+    ],
+    "concepts": [
+      "actual place",
+      "surface",
+      "place of bodies"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e642"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1731": {
+    "summary": "Adds that a part in a whole does not of itself hold the container's sides apart. Matter and form, and also integral parts, are in the whole not as something located in a place but as parts in a whole (Physics IV).",
+    "claims": [
+      "Parts are in a whole as parts and not as things in a place."
+    ],
+    "concepts": [
+      "part and whole",
+      "actual place",
+      "being in"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1706"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1750": {
+    "summary": "Expounds the third condition: by its quantity a body requires a place equal to it, that is, a containing surface equal to its own. This is meant of proper and not of common place.",
+    "claims": [
+      "A body requires a proper place equal to its own surface."
+    ],
+    "concepts": [
+      "determinate place",
+      "quantity",
+      "common and proper place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e642"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1772": {
+    "summary": "Expounds the fourth condition: by its surface a body is in place commensurately, with part answering to part and whole to whole.",
+    "claims": [
+      "A body is in place commensurately, part corresponding to part and whole to whole."
+    ],
+    "concepts": [
+      "commensurate place",
+      "surface",
+      "place of bodies"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e642"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1794": {
+    "summary": "Expounds the fifth condition, being in this place and not in another. It belongs to a body from the determinate place that contains it and is commensurate with it. Lychetus adds that this is meant of circumscriptive place taken formally, as a relation; taken materially, as surface, one place can belong to two or three bodies.",
+    "claims": [
+      "Being in this place and not another belongs to a body from the determinate place that locates it.",
+      "As a surface, one place can be the place of several bodies."
+    ],
+    "concepts": [
+      "determinate place",
+      "circumscriptive place",
+      "material and formal place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e642"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1830": {
+    "summary": "Expounds the sixth condition, being in place naturally or violently, which belongs to a body as a natural body with a determinate form and qualities, apt to be preserved by one container and corrupted by another. Naturalness is quite accidental to the notion of place, which is the surface or the relation founded in it, because it depends on the container's qualities.",
+    "claims": [
+      "A body is in its natural place when it is contained by a body apt to preserve it.",
+      "Being natural is accidental to the notion of place."
+    ],
+    "concepts": [
+      "natural place",
+      "qualities",
+      "place",
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e642"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1878": {
+    "summary": "Discusses a difficulty raised by some expositors of Scotus: is something moved locally when the place around it keeps changing, like a plant in the wind? They deny it, since the plant does not leave its place but the place leaves it, and it keeps its distance from the poles. Lychetus finds this well said but hardly Scotus's mind, since Scotus says that whatever has one place after another moves locally; he leaves the question open.",
+    "claims": [
+      "According to Scotus whatever successively has one place after another is moved locally."
+    ],
+    "concepts": [
+      "local motion",
+      "rest",
+      "immobility of place",
+      "Scotist expositors"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1012",
+        "mm30o9-d1e1627-d1e1339"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1940": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on Scotus's answer to the question whether an angel is in place; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e1946": {
+    "summary": "Expounds Scotus's answer to the first question. An angel is not necessarily in place: if a body can be without place, so all the more can an angel. This is meant of definitive place, by which it is present to a body, since God could make an angel with no body in existence, or not present to one that exists. The angel has only a passive potency to such a place, founded in its substance, in its limited nature or in something extrinsic, so no intrinsic reason for its necessarily being in place need be sought.",
+    "claims": [
+      "An angel is not necessarily in place.",
+      "An angel has a passive potency to be in definitive, not circumscriptive, place.",
+      "There is nothing intrinsic to an angel by which it must actually be in place."
+    ],
+    "concepts": [
+      "angelic presence in place",
+      "definitive place",
+      "passive potency to place",
+      "limited nature",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1656",
+        "mm30o9-d1e1627-d1e106"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2017": {
+    "summary": "Reports some expositors of Scotus who follow Peter of Candia: since God, being everywhere, and all other things are in place, this must be granted of angels. Actually being in place belongs to an angel contingently, but being able to be in place belongs to it necessarily.",
+    "claims": [],
+    "concepts": [
+      "angelic presence in place",
+      "passive potency to place",
+      "Peter of Candia",
+      "Scotist expositors"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1946"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2041": {
+    "summary": "Reports the reason these expositors give, after Peter of Candia: being in place is said of all things, even God, so it follows from something common to all, namely being. An angel can be in place, in its own definitive way, because it is a being.",
+    "claims": [],
+    "concepts": [
+      "being",
+      "transcendentals",
+      "angelic presence in place",
+      "Peter of Candia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2017"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2077": {
+    "summary": "Judges that this position is not much to Scotus's purpose, though it may be true in some points. The reasons follow.",
+    "claims": [
+      "Peter of Candia's explanation is not to Scotus's purpose."
+    ],
+    "concepts": [
+      "Peter of Candia",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2041"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2086": {
+    "summary": "Gives the first reason: as the ground of the angel's potency to be in place Scotus names its substance, its limited nature or something extrinsic, and not being as common to God and creature.",
+    "claims": [
+      "Scotus grounds the angel's potency to place in its substance or limited nature and not in common being."
+    ],
+    "concepts": [
+      "passive potency to place",
+      "limited nature",
+      "being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1946",
+        "mm30o9-d1e1627-d1e2041"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2102": {
+    "summary": "Gives the second reason: from God's being in place it would rather follow that an angel is necessarily in place, since God necessarily is; but this is false, so another reason must be given.",
+    "claims": [
+      "God's being in place does not explain why an angel can be in place."
+    ],
+    "concepts": [
+      "divine immensity",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2017"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2120": {
+    "summary": "Argues that being in place is not said of all things. Place itself would then be in a place, to infinity; and if it were said of all equally, it would belong to an angel as necessarily as to God, while if it is said unequally, necessarily of one and contingently of another, there must be different reasons for it.",
+    "claims": [
+      "Being in place is not predicated of everything, since place is not in place.",
+      "Necessary and contingent presence in place cannot have a single common reason."
+    ],
+    "concepts": [
+      "place",
+      "infinite regress",
+      "divine immensity",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2041",
+        "mm30o9-d1e1627-d1e943"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2162": {
+    "summary": "Rejects the reason taken from being: if a thing could be in place because it is a being, then every being could. Definitive place would even belong to God. Lychetus concludes that the reason an angel can be in place definitively is perhaps simply that it is a nature limited in this way.",
+    "claims": [
+      "An angel can be in place definitively because it is a limited nature and not because it is a being."
+    ],
+    "concepts": [
+      "definitive place",
+      "limited nature",
+      "being",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2041",
+        "mm30o9-d1e1627-d1e2086"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2200": {
+    "summary": "Applies the second condition of bodies to angels: an angel that can be in place need not be in actual place in the circumscriptive sense. Being indivisible, it does not hold the container's sides apart and so does not make the containing surface actual.",
+    "claims": [
+      "An angel does not hold apart the sides of a containing body, and so is not in actual circumscriptive place."
+    ],
+    "concepts": [
+      "actual place",
+      "indivisibility",
+      "circumscriptive place",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1706",
+        "mm30o9-d1e1627-d1e1946"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2227": {
+    "summary": "Introduces the third condition, being in a determinate and equal place, as doubtful for angels. This is the matter of the second question: whether an angel requires a determinate place.",
+    "claims": [],
+    "concepts": [
+      "determinate place",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1750",
+        "mm30o9-d1e1627-d1e106"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2238": {
+    "summary": "Explains the question: does an angel determine for itself one definitive place, so that it cannot be in a larger or a smaller? It is commonly granted that it cannot be in a place however large, since that is proper to God. Scotus infers that if it could be in one however large, it could be, it seems, in one however small.",
+    "claims": [
+      "It is proper to God to be in a place however large."
+    ],
+    "concepts": [
+      "determinate place",
+      "definitive place",
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2227"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2267": {
+    "summary": "Expounds the converse argument from Euclid: what can be in one of two equal spaces can be in the other unless its shape prevents it. Water fills a square but not an equal rectangle, because of its shape; but an angel has no shape to prevent it. If it cannot be in a place however large, it cannot be in one however small. The description of the rectangle's sides in the text seems to have lost a negation.",
+    "claims": [
+      "What can be in one of two equal places can be in the other unless its shape prevents it.",
+      "If an angel cannot be in a place however large, it cannot be in a place however small."
+    ],
+    "concepts": [
+      "determinate place",
+      "shape",
+      "Euclid",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2238"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2342": {
+    "summary": "Expounds the wording of the principle: what can be in one of two equal quantities can be in the other unless a shape is repugnant to it that marks off what is in the one from what is in the other.",
+    "claims": [
+      "Only a difference in shape prevents what is in one equal quantity from being in another."
+    ],
+    "concepts": [
+      "shape",
+      "quantity",
+      "determinate place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2267"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2366": {
+    "summary": "Explains the minor premise: no shape of place is repugnant to an angel, because shape is repugnant only to what has quantitative parts.",
+    "claims": [
+      "No shape of place is repugnant to an angel, since an angel has no quantitative parts."
+    ],
+    "concepts": [
+      "shape",
+      "indivisibility",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2342"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2378": {
+    "summary": "Expounds the inference: if an angel could be in a square however small, it could be in a rectangle of equal area, however narrow, and so in one as long as you like. This seems unacceptable, so an angel cannot be in a place however small.",
+    "claims": [
+      "If an angel could be in any place however small, it could be in a place however long."
+    ],
+    "concepts": [
+      "determinate place",
+      "shape",
+      "Euclid"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2267",
+        "mm30o9-d1e1627-d1e2366"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2438": {
+    "summary": "Expounds Scotus's clarification by contrast with water: water can be in a very small square and yet not in the equal rectangle, because that shape is repugnant to it; as no shape is repugnant to an angel, it would be able to be in the rectangle.",
+    "claims": [
+      "Water is kept from an equal place by its shape, but an angel is not."
+    ],
+    "concepts": [
+      "shape",
+      "determinate place",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2378"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2473": {
+    "summary": "Expounds an argument from virtual quantity: a power to make oneself present to a place smaller and smaller without end would be infinite, just as a power to be present to one larger and larger without end would be.",
+    "claims": [
+      "The power to be present to ever smaller places without limit would be infinite."
+    ],
+    "concepts": [
+      "virtual quantity",
+      "infinite power",
+      "determinate place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2267"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2500": {
+    "summary": "Reports that Scotus leaves undecided whether an angel can be in a point as in a place, seeing no necessary reason on either side. The first reason he gives is that an angel's indivisibility, unlike a point's, is not limited in the genus of quantity, while being in a point seems to need such an indivisible. The text assigns this reason to the affirmative side, but it supports the negative, so a 'non' seems to have dropped out.",
+    "claims": [
+      "There is no necessary reason either for or against an angel's being in a point.",
+      "An angel's indivisibility, unlike a point's, does not belong to the genus of quantity."
+    ],
+    "concepts": [
+      "point",
+      "indivisibility",
+      "angelic presence in place",
+      "quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2473"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2543": {
+    "summary": "Gives the reason for the other side, that an angel can be in a point: what entails nothing unacceptable is possible. The only thing that might seem to follow is that the angel could not move locally over a space unless the space were composed of points.",
+    "claims": [],
+    "concepts": [
+      "point",
+      "composition of the continuum",
+      "local motion of angels"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2500"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2567": {
+    "summary": "Expounds Scotus's answer that this does not follow: from a point an angel could move itself at once through the continuum of which that point is the end. So there is no necessary reason for either side.",
+    "claims": [
+      "An angel in a point could move continuously over the continuum that the point bounds, without the continuum being composed of points."
+    ],
+    "concepts": [
+      "point",
+      "local motion of angels",
+      "continuum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2543"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2588": {
+    "summary": "Expounds Scotus's own answer to the second question. An angel has a determinate place, but indeterminately: there is a place than which it cannot have a larger, and one than which it cannot have a smaller, speaking of continuous place, although it can perhaps be in a point. The absurdity of the endlessly long rectangle follows from the smallest continuous place but not from being in a point.",
+    "claims": [
+      "An angel has an upper and a lower limit to the size of the continuous place in which it can be.",
+      "It may be that an angel can be in a point."
+    ],
+    "concepts": [
+      "determinate place",
+      "point",
+      "angelic presence in place",
+      "continuum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2267",
+        "mm30o9-d1e1627-d1e2378",
+        "mm30o9-d1e1627-d1e2567"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2626": {
+    "summary": "Introduces two opposite views, both probable according to Scotus, on whether an angel can vary its place between these limits.",
+    "claims": [],
+    "concepts": [
+      "determinate place",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2588"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2636": {
+    "summary": "States the first view: though an angel can make itself present to this place or that, when it is in place it is necessarily in one of a fixed size, so that by its own power it cannot be in a larger or smaller, at once or successively.",
+    "claims": [
+      "On one probable view, an angel can be only in a place of one fixed size."
+    ],
+    "concepts": [
+      "determinate place",
+      "angelic power",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2626"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2640": {
+    "summary": "Supports the first view by comparison with bodies: just as a body's last surface determines the exact size of its place, so an angel's virtual quantity would seem to determine the exact size of its own, though it could be in other equal places one after another.",
+    "claims": [
+      "On this view the virtual quantity of an angel determines the size of its place, as surface does for a body."
+    ],
+    "concepts": [
+      "virtual quantity",
+      "determinate place",
+      "surface"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2636"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2671": {
+    "summary": "States the second view: an angel has a largest and a smallest place, say three cubits and a finger's breadth, but between them can by its own power make itself present to a larger or a smaller.",
+    "claims": [
+      "On the other probable view, an angel can by its own power occupy a larger or smaller place within its limits."
+    ],
+    "concepts": [
+      "determinate place",
+      "angelic power",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2626"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2710": {
+    "summary": "Applies the fifth condition: an angel is in this or that place, since it is not everywhere, and can bring itself to one place or another. The active power that brings something to a genus brings it to a species and an individual, as what gives colour gives some particular colour. So the power by which an angel makes itself be in place in general is the same as that by which it makes itself be in this place.",
+    "claims": [
+      "An angel is in a particular place, since it is not everywhere.",
+      "The power by which an angel makes itself be in place is the same as that by which it makes itself be in this place."
+    ],
+    "concepts": [
+      "determinate place",
+      "active and passive potency",
+      "angelic self-motion",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1794",
+        "mm30o9-d1e1627-d1e1946"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2779": {
+    "summary": "Applies the sixth condition: an angel is not in any place naturally, since it would then be in another violently, as a light body is naturally above and violently below. Nor does any body naturally preserve or corrupt it, which is why a body has a natural place.",
+    "claims": [
+      "An angel is in no place naturally or violently.",
+      "No body has a natural aptitude to preserve or corrupt an angel."
+    ],
+    "concepts": [
+      "natural place",
+      "angelic presence in place",
+      "natural and violent motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1830"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2813": {
+    "summary": "Expounds the confirmation from Avicenna: a motion is natural when it tends to an end to which the mobile thing naturally inclines and in which it rests naturally, so that leaving it would be violent. If the heaven's motion, or an angel's to some place, were natural, its rest there would be natural and its motion elsewhere violent, which is unacceptable.",
+    "claims": [
+      "If an angel moved naturally to some place, its motion away from it would be violent."
+    ],
+    "concepts": [
+      "natural and violent motion",
+      "rest",
+      "Avicenna",
+      "local motion of angels"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2779"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2859": {
+    "summary": "Notes that, as follows from the sixth point, the angel's passive potency to place falls under the division of natural, violent and neutral potency, and refers to Scotus's prologue and Lychetus's exposition of it.",
+    "claims": [],
+    "concepts": [
+      "neutral potency",
+      "passive potency to place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2779"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2880": {
+    "summary": "Introduces the replies to the initial arguments of the first question, whether an angel is in place.",
+    "claims": [],
+    "concepts": [
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e1946"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2889": {
+    "summary": "Expounds the reply to the first argument: all the authorities that deny place to spirits are to be understood of circumscriptive place. No spiritual creature is in place in that way, nor moved by God through such a place; but it is in place definitively, by presence.",
+    "claims": [
+      "No spiritual creature is in place circumscriptively, but spiritual creatures are in place definitively."
+    ],
+    "concepts": [
+      "circumscriptive place",
+      "definitive place",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e106"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2912": {
+    "summary": "Expounds the reply to the second argument, from Aristotle. A body's surface does contain an angel, but only definitively: the whole of it is within the surface and nothing of it outside. This does not make the surface act on it, since containment by place is not like that of matter by form or of individuals by species. Nor is it circumscriptive, since that also requires that part answer to part, and an angel has no parts.",
+    "claims": [
+      "A corporeal surface contains an angel only in that nothing of the angel is outside it.",
+      "Containment by place does not imply any action of the container on what it contains.",
+      "Circumscription requires correspondence of parts, which an angel does not have."
+    ],
+    "concepts": [
+      "containment",
+      "definitive place",
+      "circumscriptive place",
+      "surface",
+      "angelic presence in place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2889"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2970": {
+    "summary": "Expounds the reply to the last argument by denying that whatever is in place has position. This is so whether position is taken as the order of parts in a whole, or as the category, which adds the order of the whole and parts to the container. This ends the exposition of Scotus's question.",
+    "claims": [
+      "Not everything that is in place has position."
+    ],
+    "concepts": [
+      "position (situs)",
+      "angelic presence in place",
+      "categories"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2912"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e2996": {
+    "summary": "Opens a long discussion of Gregory of Rimini (Sentences II d.6), who sets two conclusions against Scotus. Lychetus first reports his text.",
+    "claims": [],
+    "concepts": [
+      "Gregory of Rimini",
+      "where (ubi)"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1627-d1e3009": {
+    "summary": "Reports Gregory's first conclusion: neither an angel nor anything else, when it moves, acquires some permanent thing distinct from itself and inhering in it, which many suppose and call its 'where'.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "local motion",
+      "Gregory of Rimini",
+      "inherence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e2996"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3015": {
+    "summary": "Reports Gregory's second conclusion, that the 'where' is not a thing distinct from place and what is located, and his plan to prove the first conclusion for bodies, where such a thing would seem more likely.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "place",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3009"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3038": {
+    "summary": "Reports the start of Gregory's first argument. If a moving body acquires a new 'where' it loses its old one, and this either in time or in an instant. If in time, then part by part, either by the parts of the mobile or by those of the 'where', and these either extended parts or degrees of intensity.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "local motion",
+      "successive acquisition",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3009"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3088": {
+    "summary": "Reports Gregory's exclusion of the first alternative. If the body leaves its 'where' part by part, the other part either keeps its 'where' and is at rest while the first moves, or takes over the 'where' that another part had, so that an accident passes from subject to subject.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "part and whole",
+      "migration of accidents",
+      "rest"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3038"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3123": {
+    "summary": "Reports Gregory's exclusion of the second alternative, that the body leaves the 'where' by the extended parts of that 'where'. The part still left is either in the same part of the body, which is then at rest while the whole moves, or in another part, having passed from subject to subject.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "migration of accidents",
+      "rest"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3038"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3149": {
+    "summary": "States the third alternative, that the whole mobile leaves one essential part of the 'where' before another, and turns to refute it.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "intensity of forms"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3038"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3159": {
+    "summary": "Reports Gregory's first reason against it: the 'where' has no such parts, or it would admit of more and less, which the author of the Six Principles denies.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "intensity of forms",
+      "Book of Six Principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3149"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3168": {
+    "summary": "Reports Gregory's further reasons: no body is said to be more in one and the same place at one time than at another; and each part would keep something of its first 'where' and so still be in the same place and at rest.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "intensity of forms",
+      "rest"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3149"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3197": {
+    "summary": "Reports Gregory's parallel argument that a new 'where' is not acquired part by part, and his argument that a body does not lose or gain a 'where' in an instant either. In the first instant of change it would have moved on by something divisible, although motion acquires part before part, or by an indivisible, and then there would be a first completed change, against Physics VI, and continuous motion would be destroyed.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "completed change",
+      "continuous motion",
+      "instant",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3038",
+        "mm30o9-d1e1627-d1e3088"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3308": {
+    "summary": "Reports Gregory's second form of the argument. If the moving body acquires a new 'where' C in an instant, it either keeps it for a time, and then is at rest while moving, or loses it in the same instant in which it acquires it, and so is at once changed to C and from C.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "instant",
+      "local motion",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3197"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3345": {
+    "summary": "Reports the further absurdity: in that instant the body both has and does not have C, since what has first been changed is in that to which it has been changed and not in that from which it has been changed (Physics VI).",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "instant",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3308"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3368": {
+    "summary": "Reports Gregory's restatement in terms of C itself: in the same instant it is first generated and first corrupted, and so both is and is not.",
+    "claims": [],
+    "concepts": [
+      "generation and corruption",
+      "where (ubi)",
+      "contradiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3308"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3385": {
+    "summary": "Reports a further consequence: the generation and corruption of numerically the same thing would succeed each other with nothing between, which Aristotle (Physics VIII) and Averroes think impossible.",
+    "claims": [],
+    "concepts": [
+      "generation and corruption",
+      "where (ubi)",
+      "Aristotle's Physics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3368"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3408": {
+    "summary": "Reports a further consequence: by the same reasoning the body would acquire every 'where' in one instant, and the whole continuous motion would take place in a single instant.",
+    "claims": [],
+    "concepts": [
+      "instant",
+      "local motion",
+      "where (ubi)"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3308"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3428": {
+    "summary": "Reports Gregory's third form of the argument: if the body changes from and to each 'where' in an instant, its motion is composed solely of completed changes and the time that measures it of instants.",
+    "claims": [],
+    "concepts": [
+      "completed change",
+      "composition of the continuum",
+      "where (ubi)",
+      "time and motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3197"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3461": {
+    "summary": "Reports Gregory's second main argument: the first heaven moves locally and yet acquires no 'where', since nothing contains it, as the Six Principles says. So not everything that moves locally acquires such a thing, and as no experience or authority supports it, it is a fiction elsewhere too.",
+    "claims": [],
+    "concepts": [
+      "motion of the heavens",
+      "where (ubi)",
+      "Book of Six Principles",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3009"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3494": {
+    "summary": "Reports Gregory's third main argument: a body in local motion would have two motions at once, one to place and one to 'where'. A fifth kind of motion would have to be added to Aristotle's four, and motion to place would have no category to belong to.",
+    "claims": [],
+    "concepts": [
+      "local motion",
+      "categories",
+      "where (ubi)",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3009"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3550": {
+    "summary": "Reports Gregory's fourth main argument: if 'where' and place were distinct things, neither with a causality that God could not supply, God could move a body from its place while its 'where' remained, or renew its 'where' while it stayed in the same place. To rest in respect of 'where', however, is just to remain in the same place.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "place",
+      "divine power",
+      "rest",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3009"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3593": {
+    "summary": "Reports Gregory's first argument for the second conclusion, from the same basis: if the 'where' were such a thing, by God's power a body could be in the same place as before and not be where it was, or the reverse, which is unintelligible.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "place",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3015",
+        "mm30o9-d1e1627-d1e3550"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3615": {
+    "summary": "Reports a second argument: suppose that God annihilates only Socrates' 'where' and changes nothing else. If he is no longer in the place he has undergone another change, contrary to the supposition; if he is, no such thing is needed for being there, and since neither experience, revelation nor reason supports it, it is posited in vain.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "divine power",
+      "annihilation",
+      "parsimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3015"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3646": {
+    "summary": "Reports a third argument by division. The 'where' is not something absolute. Nor is it the relation of place to what is located, or place would have a 'where'; nor that of the located to its place, since mutual relations belong to one category, that of relation, to which his opponents do not assign the 'where'.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "relation",
+      "categories",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3015"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3710": {
+    "summary": "Reports a fourth argument, from ordinary questions: to ask where Socrates is, whither he went or whence he came is to ask about a place, and the answer names a place; so the 'where' is just place.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "place",
+      "categories",
+      "ordinary language"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3015"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3747": {
+    "summary": "Reports a confirmation: 'in the church' or 'in the schools' is a proper answer to 'Where is he?', and such terms signify extrinsic places, not something inhering. Gregory adds Averroes's statements that the place of a located body is its 'where'.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "place",
+      "Averroes",
+      "ordinary language"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3710"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3803": {
+    "summary": "Reports Gregory's appeal to Boethius's On the Trinity and its commentator: to say that a man is in the forum or that God is everywhere is not to say that anything inheres in him, as when he is called white, but relates him to something extrinsic, the place.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "Boethius",
+      "extrinsic denomination",
+      "inherence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3710"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3911": {
+    "summary": "Reports the first objection that Gregory raises against himself: if 'where' is place, it will be a species of quantity, as Aristotle makes place, and there will not be ten categories.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "categories",
+      "quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3015"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3915": {
+    "summary": "Reports a second objection, from the Six Principles: the 'where' is a circumscription that proceeds from the circumscription of place, and is in what is circumscribed, whereas place is in what contains; so they differ in essence and in subject. The paragraph goes on to Gregory's reply to the first objection: the inference about species of quantity is an equivocation in the middle term, as when one argues that grammar is a relation because it is a discipline.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "circumscription",
+      "Book of Six Principles",
+      "equivocation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3911"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e3979": {
+    "summary": "Reports Gregory's second reply: place is not a species of quantity but an attribute of it, as Averroes says. One thing is called surface as having two dimensions and place as that in which something else is, and because of these different concepts the same thing belongs to different categories.",
+    "claims": [],
+    "concepts": [
+      "place",
+      "surface",
+      "categories",
+      "quantity",
+      "Averroes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3911"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4031": {
+    "summary": "Reports Gregory's reply to the authority of the Six Principles: the author speaks loosely, and by 'circumscription' means nothing distinct from place and located thing, but only that to be somewhere is to be contained and circumscribed by that place.",
+    "claims": [],
+    "concepts": [
+      "circumscription",
+      "where (ubi)",
+      "Book of Six Principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3915"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4083": {
+    "summary": "Reports Gregory's reply to the words that place and 'where' are not in the same thing. 'To be in' here means predication, not inherence: 'place' is said of the container, while 'in the forum' is said of what is contained, so Socrates is in the forum but the forum is not. Gregory leaves aside whether this is the right account of the 'where'.",
+    "claims": [],
+    "concepts": [
+      "where (ubi)",
+      "predication",
+      "containment",
+      "Book of Six Principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3915"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4133": {
+    "summary": "Lychetus begins his reply to Gregory with a principle quoted from Scotus's Quodlibet. The acquisition of a relation can be successive without succession in an absolute form: a body becomes present part by part to the same part of the place, and with the same part to different parts of the place. Circumscription is thus successive, though the body and the place are not.",
+    "claims": [
+      "There can be succession in a relation, such as circumscription, without succession in the absolute forms of body or place.",
+      "The divisibility of circumscription follows from that of body and place."
+    ],
+    "concepts": [
+      "circumscription",
+      "succession",
+      "relation",
+      "divisibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3038"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4176": {
+    "summary": "First preliminary, by the example of a body two feet long that passes from air into water. The passive circumscription, or total 'where', is a real relation founded in the body and terminated at the containing surface, matched by an active one in that surface. It is acquired successively: as each part of the body moves on to a further part of the surface, its earlier relation ceases and another succeeds.",
+    "claims": [
+      "The where is a real relation, passive circumscription, founded in the located body and terminated at the containing surface.",
+      "Active circumscription is the corresponding relation of the containing surface to the body."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "circumscription",
+      "relation",
+      "successive acquisition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e4133"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4288": {
+    "summary": "Draws two consequences: one part of the body has successive relations to different parts of the surface, because the container is divisible; and different parts of the body have successive relations to the same part of the surface, because the body is divisible.",
+    "claims": [
+      "Succession in the where arises from the divisibility of the container and from that of the mobile body."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "succession",
+      "divisibility",
+      "local motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e4176"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4356": {
+    "summary": "Second preliminary: the total 'where' that a body has when fully in place is not made up of the successive relations, which have ceased. It results in the last instant of the motion as one circumscription of whole to whole, and is made up of the partial presences of the body's parts at rest.",
+    "claims": [
+      "The total where of a body results in the last instant of its motion and is made up of the partial presences of its parts."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "circumscription",
+      "part and whole",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e4176"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4400": {
+    "summary": "Third preliminary: a 'where' is lost successively in the same way as it is acquired. The succession in local motion can come from the divisibility of the container alone, as when something indivisible moves over a magnitude; from that of the mobile alone; or from that of both, as in circumscriptive motion.",
+    "claims": [
+      "Local motion can be successive from the divisibility of the space alone, of the mobile alone, or of both.",
+      "An indivisible thing moving over a magnitude moves successively because the space is divisible."
+    ],
+    "concepts": [
+      "local motion",
+      "succession",
+      "divisibility",
+      "motion of an indivisible"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e4288"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4478": {
+    "summary": "Fourth preliminary: a thing leaves its place either by going out of it to another, or, while itself fixed, because one container after another succeeds, like a stake in flowing water. In the first way, when the whole moves, the whole and each part constantly gain new relations to the container.",
+    "claims": [
+      "A thing can be said to move locally by leaving its place or, while fixed, by the succession of containers.",
+      "When a whole body leaves its place, the whole and each part constantly acquire new relations."
+    ],
+    "concepts": [
+      "local motion",
+      "where (ubi)",
+      "succession of containers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e4400"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4541": {
+    "summary": "Completes the fourth preliminary. In the first kind of motion the body, before it has entirely left its place, acquires a new adequate place that includes part of the old surface and part of the new, so all its relations keep changing. In the second kind this need not be so: the body may lose its earlier relation in one part only.",
+    "claims": [
+      "In leaving its place a body continually has a new adequate place that includes part of the old one."
+    ],
+    "concepts": [
+      "local motion",
+      "adequate place",
+      "where (ubi)",
+      "succession of containers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e4478"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4591": {
+    "summary": "Replies to Gregory's first argument. A body naturally loses its former 'where' when it acquires another, though supernaturally it could acquire a new one without losing the old. It moves in time and successively, because both mobile and container are divisible. In motion proper no part rests while another moves, since when one part acquires a new relation every other part does.",
+    "claims": [
+      "Naturally a body loses its where in acquiring another; by divine power it could acquire a second without losing the first.",
+      "When a body moves out of its place, every part acquires a new relation at once and none is at rest."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "local motion",
+      "succession",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3038",
+        "mm30o9-d1e1627-d1e3088",
+        "mm30o9-d1e1627-d1e4478"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4686": {
+    "summary": "Adds that in the second kind of motion, where the container changes, a body can move in one part and rest in another, as a surface can whiten in one part and stay black in another. This does not make it move and rest without qualification: to infer that is the fallacy from the qualified to the unqualified. Nor is it against Aristotle, who speaks of what moves primarily, as a whole. The moved part has a new relation and not the old one.",
+    "claims": [
+      "A body can move in one part and rest in another without both moving and resting absolutely."
+    ],
+    "concepts": [
+      "local motion",
+      "rest",
+      "fallacy of the qualified and unqualified",
+      "part and whole"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3088",
+        "mm30o9-d1e1627-d1e4541"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4787": {
+    "summary": "Replies to the remaining alternatives. The other part of the mobile has neither all nor part of its earlier 'where'. That the 'where' has no degrees can be granted; still the total 'where' can be lost in part, since it is a whole composed of many partial relations, and this is not to become more or less intense, which belongs to a simple form.",
+    "claims": [
+      "The total where is composed of partial wheres and can be lost part by part without varying in intensity."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "part and whole",
+      "intensity of forms"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3123",
+        "mm30o9-d1e1627-d1e3149",
+        "mm30o9-d1e1627-d1e3159"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4848": {
+    "summary": "Replies to Gregory's argument about acquiring a new 'where'. The one relation by which a body is fully present to its adequate place arises in the last instant and is the end of the motion, not acquired by motion. What the motion acquires successively are the partial relations that succeed one another. The rest of Gregory's text therefore proves nothing against Scotus.",
+    "claims": [
+      "The where of the whole body to its adequate place arises in the last instant as the term of local motion.",
+      "What is acquired successively by local motion is a series of relations."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "term of motion",
+      "succession",
+      "adequate place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3197",
+        "mm30o9-d1e1627-d1e4356"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e4906": {
+    "summary": "Replies to the arguments against change of 'where' in an instant. They hold for continuous motion by natural power, which Lychetus grants. If they are meant to show that nothing can pass from place to place in an instant, he denies it: an angel can in an instant make itself present to another 'where', without continuous motion. It is not absolutely impossible that the same 'where' be acquired and lost in one instant, as God could create and annihilate an angel in one instant; but he does not press this.",
+    "claims": [
+      "Continuous motion from place to place cannot naturally occur in an instant.",
+      "An angel can make itself present to another where in an instant, not by continuous motion."
+    ],
+    "concepts": [
+      "instantaneous motion",
+      "where (ubi)",
+      "local motion of angels",
+      "continuous motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3197",
+        "mm30o9-d1e1627-d1e3308",
+        "mm30o9-d1e1627-d1e3368"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5034": {
+    "summary": "Replies to the argument from the first heaven. It has no passive circumscription and so, in Aristotle's sense, is not in place, but it has an active 'where', by which it circumscribes what it contains, and in moving it constantly acquires new active relations. The succession is in these relations, not in the parts of the heaven or of the bodies contained.",
+    "claims": [
+      "The first heaven in moving acquires an ever new active where towards the bodies it contains.",
+      "The succession of the heaven's motion is in its relations and not in its parts."
+    ],
+    "concepts": [
+      "motion of the heavens",
+      "active and passive where",
+      "circumscription",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3461",
+        "mm30o9-d1e1627-d1e4176"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5099": {
+    "summary": "Replies to the third argument, that there would be two motions. Lychetus says that this rests on a false picture. The quantity traversed and the parts of the mobile are permanent, so there would be no succession in motion taken only as over a quantity; the succession of local motion is in the 'where' itself, in which one relation follows another.",
+    "claims": [
+      "There is not one motion over a space and another to a where; the succession of local motion lies in the where itself."
+    ],
+    "concepts": [
+      "local motion",
+      "where (ubi)",
+      "succession",
+      "quantity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3494"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5158": {
+    "summary": "Adds a second reply, which he thinks less good: even if there were two motions, no fifth kind would follow. Motion to 'where' would belong to that category, and local motion to quantity, not because the body gains quantity but because it traverses one part of it after another.",
+    "claims": [
+      "Even if there were distinct motions to place and to where, no fifth kind of motion would follow."
+    ],
+    "concepts": [
+      "local motion",
+      "categories",
+      "quantity",
+      "where (ubi)"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3494",
+        "mm30o9-d1e1627-d1e5099"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5219": {
+    "summary": "Replies to the fourth argument. If 'place' is just the containing surface, a thing can rest in it without resting in a circumscriptive 'where': Christ's body is under the surface of the bread's quantity but not circumscribed there, since circumscription is commensuration, a relation. The converse does hold: what rests in its 'where' rests in its place. God cannot move a body from the surface while keeping its 'where', since a relation cannot exist without its term.",
+    "claims": [
+      "A thing can be under a containing surface without having a circumscriptive where, as Christ's body is in the Eucharist.",
+      "What rests in its where rests in its place, but not conversely.",
+      "God cannot conserve a relation without its term."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "circumscriptive place",
+      "Eucharist",
+      "relation",
+      "rest"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3550"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5307": {
+    "summary": "Continues the reply. That 'where' and place differ in essence and subject does not entail that God can preserve the 'where' without the place; fatherhood too differs from the Son, yet God cannot make a father without a son. As for renewing the 'where' while the body stays in its place: God can put a body in several places at once, each with its own 'where', but without a new containing surface it cannot have a new circumscriptive 'where'.",
+    "claims": [
+      "Real distinction between a relation and its term does not entail that God can conserve the relation without the term.",
+      "God can make the same body be in several adequate places at once."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "relation",
+      "divine power",
+      "presence in several places",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3550",
+        "mm30o9-d1e1627-d1e5219"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5409": {
+    "summary": "Turns to Gregory's arguments for the second conclusion, that the 'where' is nothing distinct from place and what is located, and notes that Scotus holds the opposite in Book IV and the Quodlibet.",
+    "claims": [
+      "The where is something distinct from place and what is located."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "place",
+      "Gregory of Rimini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3015"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5412": {
+    "summary": "Replies to the first argument by distinguishing senses. A thing can be under the same surface as before and lack the 'where' it had, if it is there but not circumscriptively, like Christ's body under the bread's quantity. It is impossible, however, for a thing to stay commensurate with a surface and not have the same 'where', because the commensuration is itself that relation.",
+    "claims": [
+      "While a body remains commensurate with a surface, its circumscriptive where necessarily remains.",
+      "A body can be under a surface without a circumscriptive where."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "commensurate place",
+      "Eucharist",
+      "relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3593"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5506": {
+    "summary": "Replies to the second argument, in which God annihilates only Socrates' 'where'. If Socrates is there commensurately, no power can destroy the 'where', since commensuration is or includes that relation. If he is there only definitively, his circumscriptive 'where' can be annihilated. Lychetus holds, however, that even to be in place definitively, perfectly present to a place, entails a relation of presence to it.",
+    "claims": [
+      "No power can remove the relation while a body remains commensurate with its place.",
+      "Being in place definitively also entails a relation of presence to the place."
+    ],
+    "concepts": [
+      "definitive place",
+      "relation of presence",
+      "where (ubi)",
+      "divine power",
+      "commensurate place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3615"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5555": {
+    "summary": "Admits the case in which God annihilates Socrates' circumscriptive 'where' and makes no other change, and begins to answer the dilemma whether he is then in the place. Lychetus denies that not being there would require another positive change, by which something is gained or lost. The wording of the dilemma is confused in the text.",
+    "claims": [
+      "If only his where is annihilated, Socrates need not undergo a further positive change to cease to be in place."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "change",
+      "annihilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3615",
+        "mm30o9-d1e1627-d1e5506"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5591": {
+    "summary": "Argues that if being in place meant merely being contained by a surface, with nothing formal in Socrates, then his ceasing to be there would be no change in him; otherwise God too would change in being present to tomorrow and not to today. If it means something positive in him, he does change in losing it. With his circumscriptive 'where' annihilated he would not be there circumscriptively, which is what Gregory needs.",
+    "claims": [
+      "A change of presence that adds or removes nothing in a thing is not a change in it.",
+      "If being in place is something positive in the located thing, to lose it is to change."
+    ],
+    "concepts": [
+      "change",
+      "presence",
+      "where (ubi)",
+      "divine immutability"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e5555"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5693": {
+    "summary": "Replies to the third argument by accepting that the 'where' is a relation in both directions, active in the place and passive in the thing located. Only the passive 'where' makes something be in place, so the containing surface is not itself in a place, and no regress follows; place, as Scotus says, is immobile. Both relations belong to the category of 'where', since they come from without.",
+    "claims": [
+      "The where is twofold: active in the container and passive in the thing located.",
+      "A thing is in place only by its passive where.",
+      "Both relations are extrinsic and belong to the category of where."
+    ],
+    "concepts": [
+      "active and passive where",
+      "categories",
+      "extrinsic relations",
+      "immobility of place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3646",
+        "mm30o9-d1e1627-d1e943"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5804": {
+    "summary": "Replies to the fourth argument, from ordinary questions. People commonly ask about and answer with the material place, such as a church; asked further whether a thing exactly contained is related to its container, those who know would say yes. In the same way one answers that Francis is like John in whiteness, but it does not follow that likeness is nothing but the two white things.",
+    "claims": [
+      "Ordinary questions about where something is concern material place and do not show that the where is no relation."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "ordinary language",
+      "material and formal place",
+      "relation of likeness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3710"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5872": {
+    "summary": "Replies to the confirmation by distinguishing what 'where' signifies, namely a relation, from what it denominates or its material sense, namely the container. Common questions take it in the second way, as when a place is called healthy because of the container's qualities.",
+    "claims": [
+      "'Where' formally signifies a relation, and materially the container."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "material and formal place",
+      "signification"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3747"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e5922": {
+    "summary": "Replies to the authority of Averroes on Metaphysics V, which Lychetus thinks tells against Gregory. Averroes makes the relation of container to contained the category of 'where', as the converse of that of having. He says that 'in' fits the relation of contained to container and 'have' that of container to contained.",
+    "claims": [
+      "For Averroes the category of where is a relation between container and contained."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "Averroes",
+      "categories",
+      "habit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3747"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e6004": {
+    "summary": "Concludes from Averroes that, as the category of habit is neither the possessor nor the thing possessed but the relation between them, so the category of 'where' is neither the surface nor the thing contained but their relation. The passages from the Physics commentary and from Boethius are to be answered in the same way.",
+    "claims": [
+      "The category of where is the relation between container and contained and neither of the two."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "categories",
+      "habit",
+      "relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e5922",
+        "mm30o9-d1e1627-d1e3803"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e6039": {
+    "summary": "Turns to Gregory's replies to the objections he raised against himself. The inference 'place is a species of quantity, the where is place, so the where is a species of quantity' is no equivocation if, as Gregory says, the two are entirely the same, for what is true of one is then true of the other.",
+    "claims": [
+      "If where and place were wholly the same, whatever is true of place would be true of where."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "equivocation",
+      "categories",
+      "identity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3915"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e6074": {
+    "summary": "Adds that there is no equivocation where the middle term has just one thing signified, and on Gregory's view place and 'where' both signify the last surface of the containing body.",
+    "claims": [
+      "On Gregory's view place and where signify the same thing, so no equivocation can arise between them."
+    ],
+    "concepts": [
+      "equivocation",
+      "where (ubi)",
+      "surface"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e6039"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e6092": {
+    "summary": "Rejects Gregory's second reply, that place is an attribute and not a species of quantity. If place belongs to quantity in any way, so does the 'where', and there would be motion in three categories only, against Aristotle. If it does not, it belongs to the category of 'where' and is either absolute, and then just the surface, or a relation founded in the surface and terminated at the located thing, which is Lychetus's thesis.",
+    "claims": [
+      "If where is the same as place in the category of quantity, there is motion in only three categories, against Aristotle.",
+      "Place formally is a relation founded in the containing surface and terminated at what is located."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "categories",
+      "place",
+      "quantity",
+      "relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3979"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e6157": {
+    "summary": "Rejects Gregory's claim that surface and place are one thing under different aspects. As containing, the surface is either only a surface, and then place does not differ from it, or adds something, which cannot be absolute and must be a relation. If it is a real relation, the point is granted; if a relation of reason, place would belong to no category and would not exist unless some intellect made the comparison.",
+    "claims": [
+      "Place adds to the containing surface a real relation to what is contained.",
+      "Place does not depend on a comparison made by the intellect."
+    ],
+    "concepts": [
+      "place",
+      "surface",
+      "relation",
+      "relation of reason",
+      "categories"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e3979"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e6218": {
+    "summary": "Rejects Gregory's reading of the Six Principles as forced. The author means two circumscriptions, active and passive, that arise in the same instant, when the containing surface surrounds the thing: the passive one is a relation founded in the located thing and terminated at the surface, the active one the reverse. To be circumscribed formally is thus not simply the same as to be in a place taken as surface.",
+    "claims": [
+      "Active and passive circumscription are two relations that arise in the same instant.",
+      "To be circumscribed is not simply the same as to be within a surface."
+    ],
+    "concepts": [
+      "circumscription",
+      "active and passive where",
+      "Book of Six Principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e4031"
+      ]
+    }
+  },
+  "mm30o9-d1e1627-d1e6296": {
+    "summary": "Rejects Gregory's reading of the words that place and 'where' are not in the same thing. The author does not mean predication but true inherence, apart from any act of the intellect.",
+    "claims": [
+      "The Book of Six Principles speaks of the real inherence of the where in what is circumscribed."
+    ],
+    "concepts": [
+      "where (ubi)",
+      "inherence",
+      "predication",
+      "Book of Six Principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1627-d1e4083"
+      ]
+    }
+  }
+}

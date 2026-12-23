@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for the Prologue of Book I, Book I d.37, Book I, Book III dd.23 and 24, Book III and the whole work. No other distinction has interpreted items; Book II has none.",
+    "scope": "Ancestor entries for the Prologue of Book I, Book I d.37, Book I, Book II d.2 (2 partes), Book II, Book III dd.23 and 24, Book III and the whole work. No other distinction has interpreted items.",
     "source_structure": "/scta-projectfiles/mm30o9.xml",
     "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
   },
@@ -64,7 +64,7 @@
     }
   },
   "mm30o9": {
-    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on the Prologue and d. 37 of Book I and on Book III dd. 23 and 24. The other distinctions, and Book II altogether, are not covered. Lychetus expounds Scotus phrase by phrase, raises difficulties of his own, and defends him against Thomists, Henry of Ghent, Gregory of Rimini and Ockham. Most of what is covered gives a Scotist account of theology and faith: man needs revelation to know his end; theology has God as deity for its subject, is practical, and is not subordinate to the knowledge of the blessed; faith is held on authority, and infused faith is the firmer because it rests immediately on God. In Book I d. 37 he grants action at a distance and rests God's being everywhere on his immensity. The section of the Prologue on Scripture is a later supplement by another author.",
+    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on the Prologue and d. 37 of Book I, Book II d. 2 and Book III dd. 23 and 24. The other distinctions are not covered. Lychetus expounds Scotus phrase by phrase, raises difficulties of his own, and defends him against Thomists, Henry of Ghent, Gregory of Rimini and Ockham. Most of what is covered gives a Scotist account of theology and faith: man needs revelation to know his end; theology has God as deity for its subject, is practical, and is not subordinate to the knowledge of the blessed; faith is held on authority, and infused faith is the firmer because it rests immediately on God. In Book I d. 37 he grants action at a distance and rests God's being everywhere on his immensity. In Book II d. 2 he holds with Scotus that an angel is in place by its essence and not by its operation, and that no continuum is composed of indivisibles. The section of the Prologue on Scripture is a later supplement by another author.",
     "claims": [
       "Man needs supernatural knowledge in this life in order to act for his last end (Book 1 Prologue).",
       "Theology is not a science subordinate to that of God and the blessed (Book 1 Prologue).",
@@ -74,7 +74,9 @@
       "Infused faith gives a firmer and infallible assent because it rests immediately on God (Book 3 d. 23).",
       "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24).",
       "A created agent can act where it is not present, so that God's acting everywhere does not prove his presence everywhere (Book 1 d. 37).",
-      "God is everywhere by reason of his immensity (Book 1 d. 37)."
+      "God is everywhere by reason of his immensity (Book 1 d. 37).",
+      "An angel is in place by its essence, prior to any operation there (Book 2 d. 2).",
+      "No continuum, permanent or successive, is composed of indivisibles or minimal parts (Book 2 d. 2)."
     ],
     "concepts": [
       "necessity of revelation",
@@ -87,19 +89,22 @@
       "certitude of faith",
       "faith and science",
       "divine immensity",
-      "action at a distance"
+      "action at a distance",
+      "angelic place",
+      "composition of the continuum"
     ],
     "_metadata": {
       "level": "work",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "mm30o9-d1e61",
+        "mm30o9-d1e1478",
         "mm30o9-d1e2365"
       ],
       "partial": true,
-      "coverage": "2 of 3 direct children have interpretations",
+      "coverage": "3 of 3 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-23T04:23:06Z",
+      "generated_at": "2026-12-23T18:43:30Z",
       "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
     }
   },
@@ -343,6 +348,131 @@
       ],
       "model": "claude-opus-5-6",
       "generated_at": "2026-12-23T04:23:06Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e1561": {
+    "summary": "On how angels last. Lychetus holds with Scotus that the aevum is separable from time, and that Bonaventure's succession in angelic existence can be defended against Henry of Ghent but is not necessary. No measure really distinct from the angel's existence need be posited, and three ways of positing the aevum are set out. Angelic operations have the same kind of measure as angelic existence.",
+    "claims": [
+      "No measure really distinct from an angel's existence need be posited.",
+      "A succession in the angels' existence can be defended but is not necessary.",
+      "Angelic operations have the same kind of measure as angelic existence, and not discrete time."
+    ],
+    "concepts": [
+      "aevum",
+      "angelic existence",
+      "succession",
+      "measure of duration",
+      "discrete time"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1566",
+        "mm30o9-d1e1577",
+        "mm30o9-d1e1588",
+        "mm30o9-d1e1599"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T18:43:30Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e1611": {
+    "summary": "On the place and motion of angels. An angel is in place by its essence and not by operation, only definitively and not necessarily, and its 'where' is a real relation, against Gregory of Rimini. By divine power it can be in several places, and several angels can share one. It can move itself, continuously through infinitely many places, or arrive elsewhere in an instant by an indivisible change. Most of the part defends the premise that no continuum is composed of indivisibles or least parts.",
+    "claims": [
+      "An angel is in place by its essence, prior to any operation there.",
+      "An angel is not necessarily in place, and is never there circumscriptively.",
+      "The 'where' (ubi) is a real relation, distinct from the place and from what is in it.",
+      "No continuum, permanent or successive, is composed of indivisibles or minimal parts.",
+      "An angel can move itself continuously, and by indivisible change can arrive elsewhere in an instant."
+    ],
+    "concepts": [
+      "angelic place",
+      "definitive place",
+      "where (ubi)",
+      "composition of the continuum",
+      "motion of angels",
+      "instantaneous motion"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1627",
+        "mm30o9-d1e1638",
+        "mm30o9-d1e1649",
+        "mm30o9-d1e1661",
+        "mm30o9-d1e1672",
+        "mm30o9-d1e1683",
+        "mm30o9-d1e1694"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T18:43:30Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e1556": {
+    "summary": "Lychetus expounds Scotus on the duration, place and motion of angels. An angel's existence needs no really distinct measure, and its operations need no discrete time. An angel is in place definitively, by its essence and not its operation, though not necessarily. It can move itself, continuously or by arriving elsewhere in an instant. The longest question defends at length that no continuum is composed of indivisibles.",
+    "claims": [
+      "No measure really distinct from an angel's existence need be posited.",
+      "An angel is in place by its essence, prior to any operation there.",
+      "An angel is not necessarily in place, and is never there circumscriptively.",
+      "The 'where' (ubi) is a real relation, distinct from the place and from what is in it.",
+      "No continuum, permanent or successive, is composed of indivisibles or minimal parts.",
+      "An angel can move itself continuously, and by indivisible change can arrive elsewhere in an instant."
+    ],
+    "concepts": [
+      "aevum",
+      "angelic place",
+      "definitive place",
+      "where (ubi)",
+      "composition of the continuum",
+      "motion of angels",
+      "instantaneous motion"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1561",
+        "mm30o9-d1e1611"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T18:43:30Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e1478": {
+    "summary": "Partial summary of Book II, resting on distinction 2 alone; it says nothing of the other distinctions. Lychetus expounds Scotus on the duration, place and motion of angels. An angel's existence needs no really distinct measure, and its operations need no discrete time. An angel is in place definitively, by its essence and not its operation, though not necessarily. It can move itself, continuously or by arriving elsewhere in an instant. The longest question defends at length that no continuum is composed of indivisibles.",
+    "claims": [
+      "No measure really distinct from an angel's existence need be posited.",
+      "An angel is in place by its essence, prior to any operation there.",
+      "An angel is not necessarily in place, and is never there circumscriptively.",
+      "The 'where' (ubi) is a real relation, distinct from the place and from what is in it.",
+      "No continuum, permanent or successive, is composed of indivisibles or minimal parts.",
+      "An angel can move itself continuously, and by indivisible change can arrive elsewhere in an instant."
+    ],
+    "concepts": [
+      "aevum",
+      "angelic place",
+      "definitive place",
+      "where (ubi)",
+      "composition of the continuum",
+      "motion of angels",
+      "instantaneous motion"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1556"
+      ],
+      "partial": true,
+      "coverage": "1 of 33 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T18:43:30Z",
       "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
     }
   }

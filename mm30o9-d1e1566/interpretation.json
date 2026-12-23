@@ -1,0 +1,1835 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:45:19Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78x11_mm30o9-d1e1566.xml"
+  },
+  "mm30o9-d1e1566": {
+    "summary": "Lychetus expounds Scotus's question whether there is formal succession in the actual existence of an angel. Bonaventure holds that the angel is conserved through a series of indivisible nows of the aevum, Henry of Ghent that a single indivisible now measures its whole existence and necessarily accompanies time. Scotus argues against Henry that the aevum can be without time, shows how Bonaventure's succession can be defended, whether as a quantity made up of nows or as a series of relations to God, and yet argues that no successive measure is necessary, so that the arguments on both sides receive answers. Lychetus judges that Scotus inclines more to Bonaventure, and adds his own digression on the first and last instants of permanent, successive and instantaneous things.",
+    "claims": [
+      "The aevum is not inseparable from time.",
+      "A successive aevum, if posited, consists of indivisible nows, in each of which the same being is posited again by the first cause.",
+      "It is not necessary to posit a successive measure of the angel's existence; one indivisible now suffices.",
+      "Coexistence with infinite time through an extrinsic cause does not make the aevum infinite."
+    ],
+    "concepts": [
+      "aevum",
+      "succession",
+      "conservation",
+      "measure of angelic existence",
+      "now of the aevum",
+      "coexistence with time",
+      "beginning and ceasing"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1566-d1e103",
+        "mm30o9-d1e1566-d1e108",
+        "mm30o9-d1e1566-d1e128",
+        "mm30o9-d1e1566-d1e172",
+        "mm30o9-d1e1566-d1e232",
+        "mm30o9-d1e1566-d1e276",
+        "mm30o9-d1e1566-d1e283",
+        "mm30o9-d1e1566-d1e364",
+        "mm30o9-d1e1566-d1e438",
+        "mm30o9-d1e1566-d1e513",
+        "mm30o9-d1e1566-d1e572",
+        "mm30o9-d1e1566-d1e670",
+        "mm30o9-d1e1566-d1e781",
+        "mm30o9-d1e1566-d1e829",
+        "mm30o9-d1e1566-d1e866",
+        "mm30o9-d1e1566-d1e911",
+        "mm30o9-d1e1566-d1e933",
+        "mm30o9-d1e1566-d1e996",
+        "mm30o9-d1e1566-d1e1009",
+        "mm30o9-d1e1566-d1e1020",
+        "mm30o9-d1e1566-d1e1042",
+        "mm30o9-d1e1566-d1e1069",
+        "mm30o9-d1e1566-d1e1132",
+        "mm30o9-d1e1566-d1e1152",
+        "mm30o9-d1e1566-d1e1165",
+        "mm30o9-d1e1566-d1e1170",
+        "mm30o9-d1e1566-d1e1219",
+        "mm30o9-d1e1566-d1e1254",
+        "mm30o9-d1e1566-d1e1259",
+        "mm30o9-d1e1566-d1e1331",
+        "mm30o9-d1e1566-d1e1375",
+        "mm30o9-d1e1566-d1e1418",
+        "mm30o9-d1e1566-d1e1429",
+        "mm30o9-d1e1566-d1e1481",
+        "mm30o9-d1e1566-d1e1490",
+        "mm30o9-d1e1566-d1e1616",
+        "mm30o9-d1e1566-d1e1656",
+        "mm30o9-d1e1566-d1e1732",
+        "mm30o9-d1e1566-d1e1828",
+        "mm30o9-d1e1566-d1e1961",
+        "mm30o9-d1e1566-d1e2029",
+        "mm30o9-d1e1566-d1e2081",
+        "mm30o9-d1e1566-d1e2163",
+        "mm30o9-d1e1566-d1e2211",
+        "mm30o9-d1e1566-d1e2240",
+        "mm30o9-d1e1566-d1e2314",
+        "mm30o9-d1e1566-d1e2427",
+        "mm30o9-d1e1566-d1e2458",
+        "mm30o9-d1e1566-d1e2520",
+        "mm30o9-d1e1566-d1e2564",
+        "mm30o9-d1e1566-d1e2580",
+        "mm30o9-d1e1566-d1e2641",
+        "mm30o9-d1e1566-d1e2698",
+        "mm30o9-d1e1566-d1e2781",
+        "mm30o9-d1e1566-d1e2860",
+        "mm30o9-d1e1566-d1e2893",
+        "mm30o9-d1e1566-d1e2976",
+        "mm30o9-d1e1566-d1e3015",
+        "mm30o9-d1e1566-d1e3028",
+        "mm30o9-d1e1566-d1e3048",
+        "mm30o9-d1e1566-d1e3112",
+        "mm30o9-d1e1566-d1e3171",
+        "mm30o9-d1e1566-d1e3180",
+        "mm30o9-d1e1566-d1e3226",
+        "mm30o9-d1e1566-d1e3261",
+        "mm30o9-d1e1566-d1e3280",
+        "mm30o9-d1e1566-d1e3285",
+        "mm30o9-d1e1566-d1e3294",
+        "mm30o9-d1e1566-d1e3316",
+        "mm30o9-d1e1566-d1e3325",
+        "mm30o9-d1e1566-d1e3447",
+        "mm30o9-d1e1566-d1e3464",
+        "mm30o9-d1e1566-d1e3516",
+        "mm30o9-d1e1566-d1e3562",
+        "mm30o9-d1e1566-d1e3582",
+        "mm30o9-d1e1566-d1e3593",
+        "mm30o9-d1e1566-d1e3622",
+        "mm30o9-d1e1566-d1e3628",
+        "mm30o9-d1e1566-d1e3648",
+        "mm30o9-d1e1566-d1e3765",
+        "mm30o9-d1e1566-d1e3820",
+        "mm30o9-d1e1566-d1e3855",
+        "mm30o9-d1e1566-d1e3899",
+        "mm30o9-d1e1566-d1e3929",
+        "mm30o9-d1e1566-d1e3945",
+        "mm30o9-d1e1566-d1e3980",
+        "mm30o9-d1e1566-d1e3993",
+        "mm30o9-d1e1566-d1e4015",
+        "mm30o9-d1e1566-d1e4044",
+        "mm30o9-d1e1566-d1e4128",
+        "mm30o9-d1e1566-d1e4135",
+        "mm30o9-d1e1566-d1e4159",
+        "mm30o9-d1e1566-d1e4194",
+        "mm30o9-d1e1566-d1e4262",
+        "mm30o9-d1e1566-d1e4338",
+        "mm30o9-d1e1566-d1e4348"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e103": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the title and the initial arguments of the question whether there is succession in the actual existence of an angel; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e108": {
+    "summary": "Explains the title: the question is whether an angel's actual existence has a measure proper to it, as God's existence is measured by eternity and a temporal thing's motion by time, each measure being intrinsic and proper to what it measures.",
+    "claims": [],
+    "concepts": [
+      "measure of angelic existence",
+      "eternity",
+      "time",
+      "intrinsic measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1566-d1e128": {
+    "summary": "First initial argument that the angel's measure is truly successive. One angel can be created before another and then coexist with it; its existence as prior is measured by one now and as simultaneous by a later now, so its measure is successive.",
+    "claims": [],
+    "concepts": [
+      "succession",
+      "measure of angelic existence",
+      "priority and simultaneity",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e172": {
+    "summary": "Second initial argument for a successive measure. An angel can exist and then be annihilated; unless its being and its not-being fall in different nows of the aevum, contradictories will be true of it in the same now. Neither the nows of time nor the now of eternity can serve to separate them, since neither is the angel's own measure.",
+    "claims": [],
+    "concepts": [
+      "annihilation",
+      "contradiction",
+      "now of the aevum",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e232": {
+    "summary": "Third initial argument for a successive measure, from an angel created, annihilated and then restored. The restored existence cannot have the same now as the first, or interrupted existence would be no different from uninterrupted; it therefore has another now, and an angel that was never interrupted would likewise be measured by one now after another.",
+    "claims": [],
+    "concepts": [
+      "annihilation",
+      "restoration of a being",
+      "interrupted existence",
+      "now of the aevum",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e172"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e276": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the first opinion, that of Bonaventure, and the arguments for it; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e283": {
+    "summary": "Announces three opinions on the angel's measure and expounds the first, Bonaventure's: there is formal succession in the existence of an angel. Each instant of its existence has its own indivisible now of the aevum, one immediately following another, so that an aevum lasting twenty instants consists of twenty successive nows, and an everlasting one of infinitely many.",
+    "claims": [],
+    "concepts": [
+      "aevum",
+      "succession",
+      "now of the aevum",
+      "Bonaventure",
+      "measure of angelic existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e364": {
+    "summary": "Expounds the first argument for Bonaventure's opinion, from conservation. The angel has its whole perfect being in the first instant, but of itself would cease in the next unless the first cause again put it in being, and so for every instant. Its passive creation, whether one continued action or a series of actions, is therefore successive, and so is the aevum that measures it.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "passive creation",
+      "succession",
+      "dependence on the first cause",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e283"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e438": {
+    "summary": "Expounds the confirmation of that argument, which is meant to show that conserving is an action: to conserve an angel in the second instant is to produce it again then, and to be conserved is correspondingly to be acted on. The example is light in a house, which is conserved by the luminous body that keeps multiplying it, not by the person who merely refrains from closing the window.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "divine action",
+      "light",
+      "continuous production"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e364"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e513": {
+    "summary": "Continues the proof on Bonaventure's side that conserving is truly acting, now from opposites. If conserving were no positive action, its opposite, annihilating, would be one, which is false since to annihilate is just not to act. Besides, no creature is independent in its being, so it depends on its cause continually for its permanence and not only because the cause once gave it being.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "annihilation",
+      "dependence of creatures",
+      "essentially ordered causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e438"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e572": {
+    "summary": "Expounds a possible escape from the argument: conserving is a positive action, yet God conserves the angel by the very same indivisible action by which he first produced it. To clarify, Lychetus distinguishes three cases: an action continuous because the form is acquired part by part, like heat; an action called continuous because the same form is produced at one instant after another; and an indivisible action acquiring an indivisible form at the first instant only. The escape denies that conservation is action in either of the first two ways.",
+    "claims": [
+      "An action can be called continuous either because the form it yields is acquired successively or because the same form is continued through different instants."
+    ],
+    "concepts": [
+      "conservation",
+      "continuous action",
+      "indivisible action",
+      "divine action"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e364",
+        "mm30o9-d1e1566-d1e513"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e670": {
+    "summary": "Expounds the argument made for Bonaventure against that escape. What can still fail to be, given a certain causation, is not ultimately held in being by that causation, since a cause fully applied makes the effect's non-being impossible for that instant. Given the causation of the first instant, the angel can still not exist tomorrow; so its later being requires either that causation continued or another one.",
+    "claims": [],
+    "concepts": [
+      "causation",
+      "conservation",
+      "continuous action",
+      "possibility of non-being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e572"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e781": {
+    "summary": "States the reply Henry of Ghent might make: the angel is said to exist tomorrow only because its one indivisible now of the aevum coexists with tomorrow's time. No new action on the angel is needed, only the production of the time with which it coexists, since for Henry the aevum cannot be separated from time.",
+    "claims": [],
+    "concepts": [
+      "Henry of Ghent",
+      "coexistence with time",
+      "indivisible aevum",
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e670"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e829": {
+    "summary": "Objects to Henry's reply that it would erase the difference between aevum and eternity. If the angel's now lacks a tomorrow only because time does not yet coexist with it, the same holds of the now of eternity, which is likewise indivisible and all at once.",
+    "claims": [],
+    "concepts": [
+      "aevum",
+      "eternity",
+      "coexistence with time",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e781"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e866": {
+    "summary": "Adds a second objection on Bonaventure's behalf: tomorrow the angel can lack not just its coexistence with time but its own absolute being, which does not depend essentially on time. Whatever gives it that being tomorrow is either the first action continued or a further action, and each yields succession, so the first argument stands.",
+    "claims": [],
+    "concepts": [
+      "absolute being of the angel",
+      "coexistence with time",
+      "conservation",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e781",
+        "mm30o9-d1e1566-d1e829"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e911": {
+    "summary": "Expounds the second main argument for Bonaventure. If the angel's being were simple and unchangeable, having been and going to be would be the same in it; since God cannot make it not to have been, he could not make it not to be in the future either.",
+    "claims": [],
+    "concepts": [
+      "past and future",
+      "divine power",
+      "indivisible aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e283"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e933": {
+    "summary": "Expounds the confirmation of the second argument. God in eternity wills both to create and to annihilate an angel; to avoid contradiction these must be willed for different instants. An indivisible aevum would provide none, and appealing to time does not help, because God could will this without any relation to time. The angel must therefore have different instants of its own, and so a successive measure.",
+    "claims": [],
+    "concepts": [
+      "divine will",
+      "annihilation",
+      "contradiction",
+      "indivisible aevum",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e911"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e996": {
+    "summary": "Expounds the third main argument for Bonaventure, from infinity: if the angel's now were indivisible it would have infinite duration formally and all at once, and so its aevum would not differ from eternity.",
+    "claims": [],
+    "concepts": [
+      "infinite duration",
+      "aevum",
+      "eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e283"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1009": {
+    "summary": "Confirms the argument from infinity by a comparison with place: something able to coexist with every place would be infinite in respect of place, if places were infinite. By parity, a now able to coexist with all time would be infinite.",
+    "claims": [],
+    "concepts": [
+      "infinity",
+      "place",
+      "immensity",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e996"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1020": {
+    "summary": "Expounds an objection to the comparison with place: an angel present to every place only by divine power, not by its own, would not be infinite in respect of place, since that kind of infinity means being able to be in infinite places at once by one's own power.",
+    "claims": [],
+    "concepts": [
+      "place",
+      "immensity",
+      "angelic presence in place",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1009"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1042": {
+    "summary": "Replies for Bonaventure that the argument still stands. An angel able to be everywhere by participation would be infinite by participation, its immensity equal to God's in extent though not in intensity; likewise an indivisible now of the aevum able to accompany infinite time even by participation would be infinite in extent, which is held to be unacceptable.",
+    "claims": [],
+    "concepts": [
+      "immensity",
+      "participation",
+      "infinite in extent",
+      "now of the aevum",
+      "place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1020"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1069": {
+    "summary": "Expounds a further confirmation from double negation. To deny, for each instant of time to infinity, that the aevum does not coexist with it is to posit infinitely many affirmations, or one that contains them; so an indivisible aevum would actually have infinitely many coexistences with parts of time and would be actually infinite.",
+    "claims": [],
+    "concepts": [
+      "double negation",
+      "infinity",
+      "coexistence with time",
+      "indivisible aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e996"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1132": {
+    "summary": "Expounds the fourth main argument for Bonaventure, from the order of what can occur in the aevum: an angel could be innocent in its first instant and afterwards sin and be bound to eternal punishment. There is therefore before and after in it, and succession, even with all time removed.",
+    "claims": [],
+    "concepts": [
+      "sin of the angels",
+      "innocence",
+      "succession",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e283"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1152": {
+    "summary": "Adds to the fourth argument that one angel could be created before another and so not in the same now with it; hence there is an earlier and a later, and succession.",
+    "claims": [],
+    "concepts": [
+      "order of creation",
+      "succession",
+      "priority and simultaneity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1132"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1165": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the second opinion, that of Henry of Ghent; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1170": {
+    "summary": "Expounds the contrary opinion of Henry of Ghent (Quodlibet 5 q.13 and another Quodlibet), who thinks Bonaventure's view contradictory. A single indivisible now of the aevum intrinsically measures the angel's whole existence, however long. That now necessarily accompanies time and can be called successive only in that it coexists with one now of time after another, not in itself.",
+    "claims": [],
+    "concepts": [
+      "Henry of Ghent",
+      "indivisible aevum",
+      "coexistence with time",
+      "intrinsic measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e283"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1219": {
+    "summary": "Notes how Henry distinguishes the aevum from time and eternity by two theses: there is nothing successive in the aevum, which separates it from time, and yet both the angel and its aevum have a bounded being in every instant, since of themselves they have non-being in each, which separates it from eternity.",
+    "claims": [],
+    "concepts": [
+      "aevum",
+      "time",
+      "eternity",
+      "bounded being",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1170"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1254": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on Scotus's arguments against Henry of Ghent; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1259": {
+    "summary": "Expounds Scotus's first argument against Henry, which aims to show that he contradicts himself. If both the angel and its now are of themselves bounded, or non-existent, at every instant, then neither passes from now A to now B of itself; each must be produced anew or posited again. The now posited in B then succeeds itself as posited in A, and there is succession after all.",
+    "claims": [
+      "If the angel and its aevum of themselves have non-being at every instant, their continued existence requires being posited again and so involves succession."
+    ],
+    "concepts": [
+      "succession",
+      "bounded being",
+      "Henry of Ghent",
+      "conservation",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1219"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1331": {
+    "summary": "Reports how Henry answers the impossibilities that Bonaventure drew from an indivisible aevum: they follow not from its indivisibility but from supposing that it can be separated from time, which is itself impossible, and from one impossibility many may follow. If the aevum necessarily accompanies time, no impossibility results.",
+    "claims": [],
+    "concepts": [
+      "indivisible aevum",
+      "separability of aevum and time",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1170",
+        "mm30o9-d1e1566-d1e933"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1375": {
+    "summary": "Expounds Scotus's reply that it is not contradictory for the aevum to exist without time. Henry himself holds that the aevum is prior in nature to time and that what is prior in nature can be without what is posterior; so in that priority, without time, the impossibilities Bonaventure drew from an indivisible aevum would follow.",
+    "claims": [
+      "It is not repugnant to the aevum to exist without time.",
+      "What is prior in nature to another can exist without it."
+    ],
+    "concepts": [
+      "separability of aevum and time",
+      "priority of nature",
+      "indivisible aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1331"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1418": {
+    "summary": "Reports Henry's proof that time necessarily accompanies the aevum: the less perfect accompanies the more perfect, in which it is necessarily contained.",
+    "claims": [],
+    "concepts": [
+      "containment of the less perfect",
+      "aevum",
+      "time",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1375"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1429": {
+    "summary": "Expounds Scotus's rejection of that proof by asking what 'contains' means. A body contains surface and line because they are prior and intrinsic to it, but Henry makes time posterior to the aevum. If time belonged to the aevum's quiddity, the posterior would belong to the quiddity of the prior; if it were contained only potentially, as man is in animal, the aevum could be without time as animal can be without man.",
+    "claims": [
+      "The containment of the less perfect in the more perfect does not prove that the aevum necessarily has time with it."
+    ],
+    "concepts": [
+      "containment of the less perfect",
+      "quiddity",
+      "potential containment",
+      "separability of aevum and time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1418"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1481": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on how the first opinion can be held; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1490": {
+    "summary": "Expounds how Scotus shows that Bonaventure's opinion can be defended. The aevum is a quantity with its own divisibility, successive and not permanent. It is not successive in the manner of time and motion, whose parts are divisible to infinity, but is made up of indivisibles, each of which passes at once and is followed by another. The angel exists in a now only for that now, and would not exist after it unless the first cause, by the same or another causation, posited the same being again; to conserve is thus to cause not a new being but the same being repeatedly.",
+    "claims": [
+      "Something can be successive either from parts divisible to infinity, like time and motion, or from indivisibles succeeding one another.",
+      "If the aevum is successive, it consists of indivisible nows that pass at once and follow one another.",
+      "Conservation is positing the same being again and again, not causing a new being."
+    ],
+    "concepts": [
+      "successive quantity",
+      "aevum",
+      "now of the aevum",
+      "conservation",
+      "indivisibles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e283",
+        "mm30o9-d1e1566-d1e364"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1616": {
+    "summary": "Lychetus restates the point: the first cause conserves the angel by positing the same angel in the second now, the third, and so on, when of itself it would cease. This happens either by the same causation or by different ones, the first being called creation. The now of the aevum is said to pass swiftly because one now always succeeds another.",
+    "claims": [
+      "The angel of itself would cease after each now and is conserved by being posited in the next."
+    ],
+    "concepts": [
+      "conservation",
+      "creation",
+      "now of the aevum",
+      "causation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1490"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1656": {
+    "summary": "Explains how creation and conservation differ on this view. The causation that puts the angel in being in the first instant, immediately after non-being, is creation. Its causation in any later instant is conservation, where non-being is posterior only in nature: it is not present, but would be if the angel were not posited then. The same being, posited again, is later in duration than itself because it is measured by another now.",
+    "claims": [
+      "Creation is the positing of a thing immediately after its non-being; conservation is the positing of the same thing in later instants."
+    ],
+    "concepts": [
+      "creation",
+      "conservation",
+      "order of nature and duration",
+      "non-being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1616"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1732": {
+    "summary": "Expounds Scotus's example from place. By its virtual quantity, that is, its intrinsic perfection and not any extension of bulk, an angel can be present definitively to a place, so that it is not elsewhere at that instant. It cannot be present to another place unless that quantity becomes greater, is moved, or is put elsewhere by divine power without leaving the first place, which God can do. In the same way the being the angel has by a single causation is limited to one now, and needs to be posited again, by the same or another causation, to be in a second.",
+    "claims": [
+      "To be in a place definitively is to be here in such a way as not to be elsewhere at that instant.",
+      "Virtual quantity is a thing's intrinsic perfection, distinct from the extension of bulk.",
+      "God can put an angel in another place without its leaving the first."
+    ],
+    "concepts": [
+      "definitive place",
+      "virtual quantity",
+      "angelic presence in place",
+      "now of the aevum",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1490"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1828": {
+    "summary": "Turns to Scotus's replies to Henry's arguments against Bonaventure, an opinion to which, Lychetus observes, Scotus seems to incline. He first sets out Henry's argument: succession requires an earlier that passes and a later that is new, so a successive aevum would bring novelty into the angel's existence. Nor can the novelty be confined to the measure, since Aristotle (Physics IV) and Averroes derive before and after in time from before and after in motion, that is, in the thing measured.",
+    "claims": [],
+    "concepts": [
+      "succession",
+      "novelty",
+      "measure and measured",
+      "time and motion",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1490"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e1961": {
+    "summary": "Confirms Henry's argument from Aristotle's Metaphysics X: a measure is of one kind with what it measures, as length is measured by a length and weight by a weight. A divisible and successive measure would therefore require a measured thing that is divisible and successive. The last clause, that the indivisible as such 'can' be measured by the divisible, seems to have lost a negation.",
+    "claims": [],
+    "concepts": [
+      "measure and measured",
+      "homogeneity of measure",
+      "Aristotle's Metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1828"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2029": {
+    "summary": "Expounds Scotus's reply in defence of Bonaventure. Time gets its division from motion, so there can be no novelty in time without novelty in motion; but the aevum does not depend on the angel's existence in that way. A measure can be divided without its measured thing being divided, and it is enough that the undivided thing be posited in one instant after another by the first agent's continued or repeated action.",
+    "claims": [
+      "The division of time is caused by the division of motion.",
+      "A measure can be successive although what it measures is not."
+    ],
+    "concepts": [
+      "measure and measured",
+      "aevum",
+      "time and motion",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1828"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2081": {
+    "summary": "Answers the objection that measure and measured must be of one kind. First, Aristotle knew no successive aevum, since he held the separate substances to be necessary and eternal. Second, the angel's existence, though indivisible in itself, is divisible as posited in different instants. Scotus adds that time is of one kind with motion, whose parts likewise succeed one another, but not with the permanent subject of motion, which it also measures and whose parts exist all at once.",
+    "claims": [
+      "Aristotle held the separate substances to be necessary and eternal and so posited no successive aevum.",
+      "Time is homogeneous with motion but not with the permanent thing that is subject to motion."
+    ],
+    "concepts": [
+      "homogeneity of measure",
+      "permanent and successive things",
+      "separate substances",
+      "time and motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1961",
+        "mm30o9-d1e1566-d1e2029"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2163": {
+    "summary": "Sets out Henry's second main argument against Bonaventure: if the aevum were successive, each now would have to cease when the next arrived. But a now of the aevum has nothing to make it cease, for its subject, the aeviternal thing, remains, and no other cause of corruption can be named. The now of time is different, since it fails when its proximate subject, a change, fails.",
+    "claims": [],
+    "concepts": [
+      "now of the aevum",
+      "ceasing to be",
+      "now of time",
+      "cause of corruption",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1828"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2211": {
+    "summary": "Introduces the reply to Henry's second argument: the now ceases of itself, because its nature is to pass at once. 'To cease' can be analysed either as affirming the present and denying the future, or as affirming the past and denying the present. To make the text intelligible Lychetus begins a digression of his own on permanent, successive and instantaneous things.",
+    "claims": [
+      "The now of the aevum ceases of itself, since it is of its nature transient."
+    ],
+    "concepts": [
+      "ceasing to be",
+      "now of the aevum",
+      "permanent and successive things",
+      "instantaneous things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2163"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2240": {
+    "summary": "First conclusion of Lychetus's digression: a permanent thing has a first instant of its being, as the form of fire does when it is introduced into the wood. 'A begins to be' here means that A exists now and did not exist immediately before, that is, in the time just preceding and not in an immediately preceding instant, since instants are not adjacent according to Aristotle.",
+    "claims": [
+      "A permanent thing has a first instant of its being.",
+      "No two instants are immediate to one another."
+    ],
+    "concepts": [
+      "beginning to be",
+      "first instant of being",
+      "permanent and successive things",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2211"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2314": {
+    "summary": "Second conclusion: a permanent thing has no last instant of its non-being. If it had one, either its being would begin in an adjacent instant, making two instants immediate, or it would be generated in time and not in an instant. The rule holds for permanent things acquired all at once; forms acquired gradually follow, in that respect, the rule for successive things.",
+    "claims": [
+      "A permanent thing has no last instant of its non-being.",
+      "Qualities acquired successively are nonetheless permanent things, since their parts exist together."
+    ],
+    "concepts": [
+      "last instant of non-being",
+      "beginning to be",
+      "permanent and successive things",
+      "instantaneous generation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2240"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2427": {
+    "summary": "Restates the proof of the second conclusion: if something permanent did not exist in an instant and existed immediately after, it would exist either in the time that follows, though permanents are acquired in an instant, or in the next instant, which would make two instants adjacent.",
+    "claims": [
+      "A permanent thing has no last instant of its non-being."
+    ],
+    "concepts": [
+      "last instant of non-being",
+      "permanent and successive things",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2314"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2458": {
+    "summary": "Third conclusion: a permanent thing has a first instant of its non-being, and its ceasing is analysed as 'it does not exist in this instant and did exist in the time just before'. Lychetus contrasts this with a last instant of non-being, which would be analysed through the future and goes with beginning, not ceasing.",
+    "claims": [
+      "A permanent thing has a first instant of its non-being."
+    ],
+    "concepts": [
+      "first instant of non-being",
+      "ceasing to be",
+      "permanent and successive things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2314"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2520": {
+    "summary": "Fourth conclusion: commonly the first instant of the non-being of one permanent form is the first instant of the being of another. In the last instant of the hour the wood's form no longer exists and the form of fire already does.",
+    "claims": [
+      "The first instant of one permanent form's non-being is commonly the first instant of another's being."
+    ],
+    "concepts": [
+      "first instant of being",
+      "first instant of non-being",
+      "substantial change"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2458"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2564": {
+    "summary": "Notes a rule of analysis: where there is a first instant of being, 'begins' is always expounded by affirming the present and denying the past.",
+    "claims": [
+      "Where there is a first instant of being, 'begins' affirms the present and denies the past."
+    ],
+    "concepts": [
+      "beginning to be",
+      "exposition of terms"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2240"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2580": {
+    "summary": "Gives the further rules for expounding 'begins' and 'ceases': with a last instant of non-being, 'begins' denies the present and affirms the future; with a first instant of non-being only 'ceases' applies, denying the present and affirming the past; where a thing has both a first and a last instant of being, as indivisibles do, both words apply. The third rule is garbled in the text, and 'divisibilibus' seems to stand for 'indivisibilibus'.",
+    "claims": [
+      "Where there is a last instant of non-being, 'begins' denies the present and affirms the future.",
+      "Where there is a first instant of non-being, 'ceases' denies the present and affirms the past."
+    ],
+    "concepts": [
+      "beginning to be",
+      "ceasing to be",
+      "exposition of terms"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2564"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2641": {
+    "summary": "Fifth conclusion: a permanent thing has no last instant of its being, since it would then have its non-being in time, whereas a permanent ceases in an instant. By God's power it could have one: God could conserve a stone through the last instant of a day and annihilate it in the time immediately following, as Scotus says in Quodlibet 12 (the reference is partly unclear).",
+    "claims": [
+      "Naturally a permanent thing has no last instant of its being.",
+      "By divine power a permanent thing can have a last instant of its being."
+    ],
+    "concepts": [
+      "last instant of being",
+      "ceasing to be",
+      "divine power",
+      "annihilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2458"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2698": {
+    "summary": "Sixth conclusion, on successive things such as motion and time, whose parts do not exist together. They have a first instant of non-being and a last instant of non-being, but no first or last instant of being, because motion never exists in an instant but only in time.",
+    "claims": [
+      "Successive things have a first and a last instant of non-being but no first or last instant of being.",
+      "Motion exists only in time, never in an instant."
+    ],
+    "concepts": [
+      "permanent and successive things",
+      "motion",
+      "time",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2211"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2781": {
+    "summary": "Seventh conclusion, on instantaneous things that last only for an instant, such as completed changes and the instants of time, not lasting indivisibles like the point in a line. They have a first and a last instant of being, but no first or last instant of non-being, because they never have being in time.",
+    "claims": [
+      "Instantaneous things have a first and a last instant of being but no first or last instant of non-being."
+    ],
+    "concepts": [
+      "instantaneous things",
+      "completed change",
+      "instant",
+      "ceasing to be"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2211"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2860": {
+    "summary": "Sums up the digression. Permanent things have a first instant of being and of non-being, but no last of either; successive things have a first and last instant of non-being, but none of being; instantaneous things have a first and last instant of being, but none of non-being.",
+    "claims": [
+      "Permanents have first instants of being and non-being, successives only first and last instants of non-being, instantaneous things only first and last instants of being."
+    ],
+    "concepts": [
+      "permanent and successive things",
+      "instantaneous things",
+      "beginning to be",
+      "ceasing to be"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2641",
+        "mm30o9-d1e1566-d1e2698",
+        "mm30o9-d1e1566-d1e2781"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2893": {
+    "summary": "Returns to Scotus's reply to Henry's second argument. The now of the aevum ceases in itself although the angel remains and no agent directly destroys it, and the now of time ceases in the same way. That the latter fails when its immediate subject, an instantaneous change, fails is accidental, since it would cease even if the subject lasted. Nothing corrupts it directly; the agent that produces another, incompatible now corrupts it as a consequence.",
+    "claims": [
+      "A now, whether of time or of the aevum, ceases of itself and not because its subject fails.",
+      "A now is corrupted only mediately, by the agent that produces the next, incompatible now."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "now of time",
+      "ceasing to be",
+      "cause of corruption"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2163",
+        "mm30o9-d1e1566-d1e2211"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e2976": {
+    "summary": "Explains when the now ceases, using the digression. For indivisibles, which have a last instant of being, 'ceases' means that they exist in this instant and will not exist immediately after; so they cease while they exist.",
+    "claims": [
+      "Indivisibles cease to be while they exist, since they exist now and will not exist immediately after."
+    ],
+    "concepts": [
+      "ceasing to be",
+      "indivisibles",
+      "last instant of being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2781",
+        "mm30o9-d1e1566-d1e2893"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3015": {
+    "summary": "Adds that there is no first instant of the now's non-being, since ceasing would then have to be analysed by denying the present and affirming the past.",
+    "claims": [
+      "The now has no first instant of non-being."
+    ],
+    "concepts": [
+      "first instant of non-being",
+      "ceasing to be"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e2976"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3028": {
+    "summary": "Explains Scotus's comparison: just as nothing that has a last instant of being has a first instant of non-being, so indivisibles do not have one either.",
+    "claims": [
+      "Whatever has a last instant of being has no first instant of non-being."
+    ],
+    "concepts": [
+      "last instant of being",
+      "first instant of non-being",
+      "indivisibles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3015"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3048": {
+    "summary": "Expounds another way of defending succession, which Lychetus says seems to be the opinion of 'Varro'. The angel's absolute existence does not succeed itself; succession lies only in its changing relations to God, first as creating and then as conserving cause. This is reported as easier than Bonaventure's way, which posits a quantity, though hard to sustain with respect to the relation's foundation, the angel's existence, and its term, God.",
+    "claims": [],
+    "concepts": [
+      "relation to the first cause",
+      "succession",
+      "creation",
+      "conservation",
+      "foundation and term of a relation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1490"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3112": {
+    "summary": "Restates this second way as Scotus's alternative means of defending Bonaventure's successive measure. Taken absolutely, the angel's existence is indivisible, remains whole and has no successive measure; considered under one relation after another to God as creating and as conserving, it succeeds itself and can be measured by a successive measure.",
+    "claims": [
+      "On this way of defending the opinion, there is succession in the angel's relations to its cause but not in its absolute existence."
+    ],
+    "concepts": [
+      "relation to the first cause",
+      "succession",
+      "absolute being of the angel",
+      "successive measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3048"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3171": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on Scotus's objections to both ways of upholding succession; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3180": {
+    "summary": "Expounds Scotus's argument against the first way of defending Bonaventure. It shows only that a successive measure is not necessary and that one indivisible instant of the aevum suffices. If the now is the same as the angel's existence, it stays the same as that existence does; if it is something else absolute, it too can be posited in being repeatedly and conserved, just as the existence can.",
+    "claims": [
+      "It is not necessary that the angel's existence be measured by a successive measure; one indivisible instant of the aevum suffices."
+    ],
+    "concepts": [
+      "indivisible aevum",
+      "successive measure",
+      "conservation",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1490"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3226": {
+    "summary": "Answers the suggestion that the now, if repeatedly posited, is posited in different nows. The now could still be conserved through them, and the same question arises about those further nows. Either there is an infinite regress, or one stops at the first now and grants that whatever is absolute in the angel can be conserved as the same, just as its existence is.",
+    "claims": [
+      "Anything absolute in an angel can be conserved the same, just as its existence can."
+    ],
+    "concepts": [
+      "infinite regress",
+      "now of the aevum",
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3180"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3261": {
+    "summary": "Notes that a further argument is clear in Scotus's text, and gives the ground for rejecting the second way too: when a relation's foundation and term both remain the same, its relations cannot succeed one another.",
+    "claims": [
+      "Relations cannot succeed one another while their foundation and term remain the same."
+    ],
+    "concepts": [
+      "foundation and term of a relation",
+      "succession",
+      "relation to the first cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3112"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3280": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the replies to the arguments for the first opinion; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3285": {
+    "summary": "Introduces the replies to Bonaventure's arguments, which Scotus seems to answer on behalf of Henry's opinion.",
+    "claims": [],
+    "concepts": [
+      "Bonaventure",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e283",
+        "mm30o9-d1e1566-d1e1170"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3294": {
+    "summary": "Reports Henry's reply to the first argument: one and the same non-continuous action by which the angel began to be is called creation in that it accompanies the first instant of time and conservation in that it accompanies the second.",
+    "claims": [],
+    "concepts": [
+      "creation",
+      "conservation",
+      "coexistence with time",
+      "indivisible action"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e364",
+        "mm30o9-d1e1566-d1e781"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3316": {
+    "summary": "Remarks that the reasoning brought for Bonaventure still seems to present a difficulty. The mention of Augustine's intention is puzzling here and may be a misreading.",
+    "claims": [],
+    "concepts": [
+      "conservation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e670"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3325": {
+    "summary": "Expounds the reply attributed to Henry, which distinguishes the principle that nothing is completely held by a causation if its opposite is compatible with that causation. In the composite sense it is true, since while the causation stands the angel cannot fail to be. In the divided sense it is false, since the angel completely has being by causation A and yet can cease, because that causation can cease; so what is now black can be white tomorrow. The end applies this to the angel's creation, though the wording is muddled.",
+    "claims": [
+      "While a causation stands, its effect cannot fail to exist, although both the causation and the effect can cease afterwards."
+    ],
+    "concepts": [
+      "composite and divided sense",
+      "causation",
+      "creation",
+      "possibility of non-being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e670",
+        "mm30o9-d1e1566-d1e3316"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3447": {
+    "summary": "States a similar argument, meant to show that creation is not conservation: an angel can be annihilated while it is being conserved but not while it is being created, so the two differ.",
+    "claims": [],
+    "concepts": [
+      "creation",
+      "conservation",
+      "annihilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3294"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3464": {
+    "summary": "Replies with the same distinction. In the composite sense nothing is conserved and annihilated in the same instant, nor created and conserved in the same instant; in the divided sense what is conserved now can be annihilated at another instant, and what is created now is conserved later. The reason is that creation adds a relation to non-being immediately before, whereas conservation adds a relation to the being already received and to a non-being only mediately before.",
+    "claims": [
+      "Creation signifies a relation to immediately preceding non-being; conservation a relation to being already had and to non-being mediately preceding.",
+      "A thing is not created and conserved in the same instant, though what is created is conserved later."
+    ],
+    "concepts": [
+      "creation",
+      "conservation",
+      "composite and divided sense",
+      "annihilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3447"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3516": {
+    "summary": "Expounds the reply to Bonaventure's second argument. Having been and going to be are properly parts of something truly successive, one part past and another to come; in an indivisible aevum such as Henry's they are not formally present, and are said of it only because it accompanies past or future time. The text has 'mutabile' where the argument requires 'immutabile'.",
+    "claims": [
+      "Past and future are formally parts only of what is truly successive.",
+      "Past and future are said of an indivisible aevum only because it coexists with past or future time."
+    ],
+    "concepts": [
+      "past and future",
+      "indivisible aevum",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e911"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3562": {
+    "summary": "Explains Scotus's qualification: 'having been' is truly past if taken formally, but not if taken for the thing of which it is said, since the angel now has the same being as it had before.",
+    "claims": [
+      "The angel of which 'was' is said still has the same being that it had."
+    ],
+    "concepts": [
+      "past and future",
+      "formal and denominative predication"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3516"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3582": {
+    "summary": "States an objection: the past cannot not have been, and the angel is past, so the angel cannot not have been.",
+    "claims": [],
+    "concepts": [
+      "past and future",
+      "necessity of the past"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3562"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3593": {
+    "summary": "Replies by denying that the angel is past. 'Past' can be taken formally, or for the thing of which it is said by extrinsic denomination; it is said of the angel only because its aevum accompanied past time, while the angel in itself and in its intrinsic measure is always the same and unchangeable.",
+    "claims": [
+      "An angel is called past only by extrinsic denomination, because its aevum coexisted with past time.",
+      "In itself and in its intrinsic measure the angel is always the same."
+    ],
+    "concepts": [
+      "extrinsic denomination",
+      "past and future",
+      "coexistence with time",
+      "intrinsic measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3582"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3622": {
+    "summary": "Quotes the opening words of a further form of the objection, about the past; its answer follows in the next paragraph.",
+    "claims": [],
+    "concepts": [
+      "necessity of the past"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3582"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3628": {
+    "summary": "Replies that the argument commits the fallacy of figure of speech (the text prints 'distinctionis' for 'dictionis'). From 'the past cannot not have coexisted with this angel' it does not follow that the angel cannot not have been, since 'past' signifies when and 'angel' signifies what, and the inference exchanges one category for the other.",
+    "claims": [
+      "The inference from the necessity of the past to the necessity of the angel commits the fallacy of figure of speech."
+    ],
+    "concepts": [
+      "fallacy of figure of speech",
+      "categories",
+      "necessity of the past"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3622"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3648": {
+    "summary": "Expounds the reply to the confirmation of the second argument. God's willing an angel to be created and annihilated is prior to the nows of time, so Henry cannot remove the contradiction by appealing to time, from which the aevum has been shown to be separable. Scotus's first solution is that, within its own instantaneous now, God wills the angel to be positively and not to be negatively, that is, he wills it to fail together with that now. There would be a contradiction only if both were willed positively in the now.",
+    "claims": [
+      "God can without contradiction will an angel to be in its proper now positively and not to be in it negatively, by failing together with it.",
+      "The compatibility of willing creation and annihilation cannot be explained by different instants of time, since these objects are prior to time."
+    ],
+    "concepts": [
+      "divine will",
+      "annihilation",
+      "contradiction",
+      "now of the aevum",
+      "positive and negative non-being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e933",
+        "mm30o9-d1e1566-d1e1375"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3765": {
+    "summary": "Explains the added case of another angel's aevum. If angel A lasts for ever and angel B only for a time, B's being and non-being both fall positively in A's one now. This is no contradiction, because that now is for B only an extrinsic measure, as eternity is; there would be one if both fell positively in B's own now. The text calls eternity an intrinsic measure of B where the argument requires an extrinsic one.",
+    "claims": [
+      "The being and non-being of a thing can fall without contradiction in one now that is only its extrinsic measure."
+    ],
+    "concepts": [
+      "extrinsic measure",
+      "intrinsic measure",
+      "contradiction",
+      "eternity",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3648"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3820": {
+    "summary": "Expounds a further way of saving God's willing both to create and to annihilate: he wills the angel in eternity not with respect to its whole presence but with respect to one presence, and wills it annihilated with respect to another. A contradiction would arise only if both were willed for strictly the same presence.",
+    "claims": [
+      "God can will an angel's creation and annihilation in eternity without contradiction, for different presences of eternity."
+    ],
+    "concepts": [
+      "eternity",
+      "divine will",
+      "presence of eternity",
+      "annihilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3765"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3855": {
+    "summary": "Expounds the reply to the third argument, from infinity. To coexist with infinite time by necessity of nature and by one's own character, as eternity does, makes a thing actually infinite; to coexist with it because an extrinsic cause brings this about does not. The aevum coexists in the second way, since the aeviternal thing exists contingently and could at any instant not exist.",
+    "claims": [
+      "Only what coexists with infinite time of its own nature is actually infinite.",
+      "The aevum coexists with infinite time only through an extrinsic cause and so is not infinite."
+    ],
+    "concepts": [
+      "infinite duration",
+      "coexistence with time",
+      "eternity",
+      "contingent being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e996"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3899": {
+    "summary": "Explains why the parallel with immensity fails. If an angel were formally in every place, what made it so would exist in it wholly and at once, and it would be immense. The aevum does not have in itself, formally and all at once, its coexistence with infinite time, but coexists with one part after another only through the action of an extrinsic cause.",
+    "claims": [
+      "An angel formally present in every place would be immense.",
+      "The aevum does not have its coexistence with infinite time formally and all at once in itself."
+    ],
+    "concepts": [
+      "immensity",
+      "place",
+      "angelic presence in place",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1009",
+        "mm30o9-d1e1566-d1e3855"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3929": {
+    "summary": "States an objection to Henry's claim that the aevum can coexist with infinite parts of time: the aevum is finite, and the finite cannot coexist with the infinite.",
+    "claims": [],
+    "concepts": [
+      "finite and infinite",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3855"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3945": {
+    "summary": "Replies that something finite can coexist with a successive infinite when it does so by another's action. If God by one action gives Francis being and coexistence with endless time, it does not follow that Francis is actually infinite, and the same holds of the angel's aevum. It would be actually infinite only if it had this by its own action.",
+    "claims": [
+      "What coexists with infinite time by divine action is not thereby actually infinite."
+    ],
+    "concepts": [
+      "finite and infinite",
+      "divine action",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3929"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3980": {
+    "summary": "Answers the argument from double negation in the same way: there is nothing unacceptable in something finite having infinitely many coexistences by divine action, provided they are not all at once.",
+    "claims": [
+      "Something finite can have infinitely many coexistences by divine action, though not at once."
+    ],
+    "concepts": [
+      "double negation",
+      "finite and infinite",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1069",
+        "mm30o9-d1e1566-d1e3945"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e3993": {
+    "summary": "Expounds the reply to the fourth argument: one aevum may succeed another, and the existence of an aeviternal thing may succeed its opposite, but this does not show any succession within the single existence of an aeviternal thing.",
+    "claims": [
+      "Succession between different aevums, or between being and its opposite, does not entail succession within one angel's existence."
+    ],
+    "concepts": [
+      "succession",
+      "aevum",
+      "aeviternal being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1132",
+        "mm30o9-d1e1566-d1e1152"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4015": {
+    "summary": "Extends the reply to the remaining arguments. One angel may exist earlier and another later by coexisting with earlier or later time, and a third that coexists with both has before and after only by comparison with time, not in its own existence.",
+    "claims": [
+      "Before and after belong to an angel only by comparison with time, not in its own existence."
+    ],
+    "concepts": [
+      "priority and simultaneity",
+      "coexistence with time",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e3993"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4044": {
+    "summary": "Explains the concession that in an angel one act can succeed another, as sin succeeds innocence, without any succession in the angel's own existence. Lychetus then unpacks the difficult wording: the angel exists first under innocence, along with the non-being of sin; the later state, sin, succeeds both its own non-being and innocence.",
+    "claims": [
+      "Successive acts in an angel do not make its existence successive."
+    ],
+    "concepts": [
+      "acts of the angel",
+      "sin of the angels",
+      "innocence",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1132"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4128": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the replies to the initial arguments of the question; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4135": {
+    "summary": "Introduces the replies to the initial arguments for a truly successive measure. Lychetus judges that Scotus inclines more to Bonaventure's opinion, that the angel's measure is a successive quantity in the sense explained, but gives those who prefer the opposite a way of holding it.",
+    "claims": [
+      "Scotus inclines more to the view that the angel's measure is a successive quantity, though he shows how the opposite can be held (Lychetus's judgement)."
+    ],
+    "concepts": [
+      "successive quantity",
+      "measure of angelic existence",
+      "Bonaventure",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e1490"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4159": {
+    "summary": "Expounds the reply to the first initial argument. One angel can exist before another and later together with it, but this does not posit a successive measure of its existence. It posits only the existence itself, called prior and posterior in its own being and not by some measure added to it.",
+    "claims": [
+      "That one angel precedes and then coexists with another does not entail a successive measure added to its existence."
+    ],
+    "concepts": [
+      "priority and simultaneity",
+      "measure of angelic existence",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e128"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4194": {
+    "summary": "Gives two replies to the second initial argument. If the angel has one indivisible now distinct from its existence, it is annihilated in that now only negatively, by failing together with it, and not positively, as if another now measured the annihilation. If the now does not differ from its existence, the angel exists with eternity and is annihilated with eternity, though not with respect to eternity's whole presence.",
+    "claims": [
+      "An angel is annihilated in its own now negatively, by ceasing together with that now.",
+      "An angel can exist and be annihilated together with eternity, but not with respect to eternity's whole presence."
+    ],
+    "concepts": [
+      "annihilation",
+      "now of the aevum",
+      "eternity",
+      "presence of eternity",
+      "positive and negative non-being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e172",
+        "mm30o9-d1e1566-d1e3648"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4262": {
+    "summary": "Expounds the reply to the third initial argument, listing four stages: the angel's non-being, its created being, its annihilation, and its restoration as the same being. The before and after found there come from opposites that cannot exist together and so succeed one another; in an angel that lasted unbroken through the whole interval there would be no such opposites and so no succession.",
+    "claims": [
+      "Succession between an angel's creation, annihilation and restoration comes from the succession of opposites.",
+      "In an angel's uninterrupted existence there are no opposites and so no succession."
+    ],
+    "concepts": [
+      "restoration of a being",
+      "annihilation",
+      "succession of opposites",
+      "interrupted existence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e232"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4338": {
+    "summary": "Quotes the opening of an objection to this reply, about whether the existence would then be equally simultaneous whether or not it was interrupted; the answer comes in the next paragraph.",
+    "claims": [],
+    "concepts": [
+      "interrupted existence",
+      "simultaneity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e4262"
+      ]
+    }
+  },
+  "mm30o9-d1e1566-d1e4348": {
+    "summary": "Replies by conceding that an angel created and then restored would have as much simultaneity in its being as one never interrupted. If there is any difference, it is only because an opposite, its annihilation, comes between.",
+    "claims": [
+      "The created and the restored being of an angel would be fully simultaneous but for the opposite that intervenes."
+    ],
+    "concepts": [
+      "interrupted existence",
+      "simultaneity",
+      "succession of opposites",
+      "restoration of a being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1566-d1e4338"
+      ]
+    }
+  }
+}

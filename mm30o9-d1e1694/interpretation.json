@@ -1,0 +1,337 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:22:25Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78x11_mm30o9-d1e1694.xml"
+  },
+  "mm30o9-d1e1694": {
+    "summary": "Lychetus expounds Scotus's question whether an angel can pass from one extreme to another without passing through the middle, and sets out five conclusions. In continuous motion it cannot, whatever the middle is. By an indivisible change it can go at once from one end of a continuous space to the other, having the intermediate places, if at all, only in an order of nature; to a distant place separated by other bodies it seems unable to go at once, because of the order that God has laid down among the parts of the universe. Lychetus suggests that even this may not be impossible.",
+    "claims": [
+      "In continuous motion an angel cannot pass between extremes without the middle.",
+      "By an indivisible change an angel can go at once from one end of a continuous space to the other.",
+      "An angel apparently cannot in an instant reach a discontinuous place, because of the order of the universe.",
+      "An order of nature, though not of duration, is compatible with a single instant."
+    ],
+    "concepts": [
+      "passage through the middle",
+      "instantaneous motion",
+      "continuous motion",
+      "discontinuous places",
+      "order of nature",
+      "order of the universe",
+      "angelic power"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1694-d1e103",
+        "mm30o9-d1e1694-d1e108",
+        "mm30o9-d1e1694-d1e305",
+        "mm30o9-d1e1694-d1e336",
+        "mm30o9-d1e1694-d1e389",
+        "mm30o9-d1e1694-d1e457",
+        "mm30o9-d1e1694-d1e507",
+        "mm30o9-d1e1694-d1e653",
+        "mm30o9-d1e1694-d1e658",
+        "mm30o9-d1e1694-d1e691",
+        "mm30o9-d1e1694-d1e790",
+        "mm30o9-d1e1694-d1e840",
+        "mm30o9-d1e1694-d1e873",
+        "mm30o9-d1e1694-d1e891",
+        "mm30o9-d1e1694-d1e933"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e103": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the question whether an angel can pass from one extreme to another without passing through the middle; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e108": {
+    "summary": "Reports the distinction of Aquinas and William of Ware between discontinuous extremes, whose middle is nothing of either, and immediate ones, whose middle is something of both, and states Scotus's first conclusion: by continuous motion an angel cannot pass between extremes of the second kind without the middle, since the space between is the reason for the continuity of the motion, as Aristotle's definition of the middle shows. Printed lines are displaced: this argument is finished at the end of -d1e336, and the closing lines here, on the angel that would pass continuously and not instantaneously, belong to -d1e457.",
+    "claims": [
+      "By continuous motion an angel cannot pass from extreme to extreme without passing through the middle.",
+      "The space between two extremes is the reason for the continuity of local motion."
+    ],
+    "concepts": [
+      "passage through the middle",
+      "continuous motion",
+      "discontinuous places",
+      "local motion of angels",
+      "Thomas Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e305": {
+    "summary": "States the fourth conclusion. Between distant and discontinuous extremes, taking in the whole reality of the motion with a middle that is nothing of either, an angel cannot by its natural power pass in an instant.",
+    "claims": [
+      "By its natural power an angel cannot in an instant pass between discontinuous extremes through the whole middle."
+    ],
+    "concepts": [
+      "passage through the middle",
+      "instantaneous motion",
+      "discontinuous places",
+      "angelic power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e336": {
+    "summary": "States the fifth conclusion: it seems that an angel cannot in an instant make itself present at a distant discontinuous extreme, even leaving out the motion through the middle. The reason is that an order laid down by a higher agent is necessary for a lower one, and God has laid down the order of the principal parts of the universe. Printed lines are displaced: the end of the reason stands at the close of -d1e457, and the last words here ('continuo, si debeat pervenire ad illud extremum') belong to -d1e108.",
+    "claims": [
+      "An angel apparently cannot in an instant make itself present at a discontinuous distant place.",
+      "The order of the parts of the universe laid down by God is necessary for every created agent."
+    ],
+    "concepts": [
+      "order of the universe",
+      "instantaneous motion",
+      "discontinuous places",
+      "angelic power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e305"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e389": {
+    "summary": "States the second conclusion: by continuous motion an angel cannot pass between extremes whose middle is nothing of either without passing through it. What moves is partly in the term it leaves and partly in that to which it goes, or in between; if it were in the two extremes and not in the middle it would be in two discontinuous places at once, which seems beyond an angel's natural power.",
+    "claims": [
+      "In continuous motion an angel cannot pass between discontinuous extremes without passing through the middle.",
+      "It seems beyond an angel's natural power to be at once in two discontinuous places."
+    ],
+    "concepts": [
+      "passage through the middle",
+      "continuous motion",
+      "discontinuous places",
+      "presence in several places"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e457": {
+    "summary": "States the third conclusion: by indivisible motion, or change, an angel can by natural power go from one extreme to another without passing through a middle that is something of both; at one end of a mile, it can in an instant make itself present at the other. It must do so, for otherwise it would pass continuously. Printed lines are displaced: the sentence breaks off at 'per tale me-' and is continued at the end of -d1e108, while the words from 'esse necessarius' on, that distance would not otherwise hinder an angel's action, conclude -d1e336.",
+    "claims": [
+      "By an indivisible change an angel can go from one end of a continuous space to the other without passing through the middle.",
+      "If distance were no hindrance, an angel could place itself in any where without order."
+    ],
+    "concepts": [
+      "instantaneous motion",
+      "passage through the middle",
+      "angelic power",
+      "order of the universe"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e108",
+        "mm30o9-d1e1694-d1e336"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e507": {
+    "summary": "Expounds an objection and its answer: why can the angel pass in an instant between extremes of a continuous space and not between discontinuous ones? In the first case it has all the intermediate wheres in an order of nature, not of duration, so that it does pass through the middle by order of nature; this removes the apparent contradiction with the third conclusion. Lychetus asks whether the same could hold of discontinuous extremes, and thinks that perhaps nothing prevents it, unless created power cannot acquire the parts of that middle without order of time.",
+    "claims": [
+      "In an instantaneous passage over a continuous space an angel has the intermediate wheres in an order of nature and not of duration.",
+      "An order of nature is compatible with a single instant, but an order of duration is not.",
+      "It is perhaps not absurd that an angel should pass in an instant between discontinuous extremes in an order of nature."
+    ],
+    "concepts": [
+      "order of nature",
+      "order of duration",
+      "instantaneous motion",
+      "passage through the middle",
+      "discontinuous places"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e457",
+        "mm30o9-d1e1694-d1e336"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e653": {
+    "summary": "Heading that introduces the replies to the initial arguments.",
+    "claims": [],
+    "concepts": [
+      "passage through the middle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e658": {
+    "summary": "Expounds the reply to the first argument. A bad angel can will inordinately, but it does not follow that it can do what it so wills. A good angel wills in due order to be at once in some place, not by its own power, if that is beyond it, but by God's; and it is likely that God grants its will. By its own power it can never be anywhere except in the way that suits that power.",
+    "claims": [
+      "That a bad angel wills something inordinately does not entail that it can do it.",
+      "A good angel wills to be at once in a place by God's power where its own does not suffice."
+    ],
+    "concepts": [
+      "angelic will",
+      "angelic power",
+      "divine power",
+      "good and bad angels"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e653"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e691": {
+    "summary": "Expounds the solution of a text of Aristotle's On Sense, left unsolved in an earlier question, that a whole can be altered at once, as water freezes. When an agent is so strong and the subject so well disposed that it regards the whole subject and the whole form as one indivisible, it can bring in the whole form, say heat of eight degrees in a foot of wood, by one instantaneous change.",
+    "claims": [
+      "An agent of sufficient power can alter a whole disposed subject to a complete degree of a quality in one instant."
+    ],
+    "concepts": [
+      "alteration",
+      "instantaneous change",
+      "disposition",
+      "On Sense and the Sensed"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e653"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e790": {
+    "summary": "Expounds the alternative, in which several adjoining parts are altered one by another. If each heated part has as much power as the first agent, all are heated in the same instant, though in an order of nature; if it has less, it heats the next part in time.",
+    "claims": [
+      "Several parts can be altered in one instant in an order of nature, if each has as much power as the first agent."
+    ],
+    "concepts": [
+      "alteration",
+      "order of nature",
+      "part and whole",
+      "instantaneous change"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e691"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e840": {
+    "summary": "Expounds Aristotle's contrast of sound and light. Sound spreads by the local motion of the air that carries it, and so necessarily in time; light can fill the whole hemisphere in an instant, since nothing in the air is contrary to it, though the part nearer the sun is lit first by nature.",
+    "claims": [
+      "Sound spreads in time, since it requires local motion.",
+      "Light can fill the whole air in an instant, with an order of nature between the parts."
+    ],
+    "concepts": [
+      "sound",
+      "light",
+      "illumination",
+      "order of nature",
+      "local motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e790"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e873": {
+    "summary": "Expounds the remark that where a thing is altered successively, in time, there is no first change, since before every completed change there is a motion (Physics VI).",
+    "claims": [
+      "In successive alteration there is no first completed change."
+    ],
+    "concepts": [
+      "completed change",
+      "alteration",
+      "first instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e691"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e891": {
+    "summary": "Expounds the same for change of place: in local motion over a space there is no first change. An instantaneous change is of two kinds, one that begins no motion and by which a whole form is acquired at once, and one that occurs within a successive motion as the end of one part and the beginning of another, before which there is always an earlier part of the motion.",
+    "claims": [
+      "In local motion there is no first completed change.",
+      "An instantaneous change is either complete in itself or a division within a successive motion."
+    ],
+    "concepts": [
+      "completed change",
+      "local motion",
+      "instantaneous change"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e873"
+      ]
+    }
+  },
+  "mm30o9-d1e1694-d1e933": {
+    "summary": "Expounds the final remark. Even where motion follows a last instant of rest, there is no first change of that motion, as when something that has rested under a heat for an hour begins to lose it in the time immediately after. But where an agent changes a thing in an instant after rest, as from hot to cold, there is no last instant of the rest.",
+    "claims": [
+      "A motion that follows a last instant of rest has no first change.",
+      "Where a thing is changed in an instant after rest, there is no last instant of that rest."
+    ],
+    "concepts": [
+      "last instant",
+      "rest",
+      "completed change",
+      "instantaneous change"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1694-d1e891"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2304 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:14:49Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78x11_mm30o9-d1e1599.xml"
+  },
+  "mm30o9-d1e1599": {
+    "summary": "Lychetus expounds Scotus's question whether an angel's understanding and willing are measured by the aevum. Against Henry of Ghent's discrete time, Scotus argues that these acts are as indivisible and permanent as the angel's existence and so have the same kind of measure; only what is acquired part by part is measured by time. Lychetus then quotes at length and answers the criticisms of a 'new expositor' of Aquinas (Cajetan), who defends discrete time for angelic acts and participated eternity for the blessed vision, and insists that Scotus speaks conditionally and denies any necessary intrinsic aevum to all angels. He closes with his own doubts on the beatific act, the intensity of angelic acts, forms measured by time, and the conservation of generated substances.",
+    "claims": [
+      "If angels' intrinsic operations are measured, they are measured by the aevum and not by continuous or discrete time.",
+      "Only motion, and what is acquired by motion, is properly measured by time.",
+      "The beatific act has the same measure as the angel's existence, not a participated eternity.",
+      "Every creature is of its own nature defectible and would cease unless God conserved it.",
+      "A generated substance depends on its generator only for the first instant and then on God."
+    ],
+    "concepts": [
+      "angelic operation",
+      "aevum",
+      "discrete time",
+      "beatific act",
+      "participated eternity",
+      "conservation",
+      "measures of duration",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1599-d1e103",
+        "mm30o9-d1e1599-d1e108",
+        "mm30o9-d1e1599-d1e130",
+        "mm30o9-d1e1599-d1e136",
+        "mm30o9-d1e1599-d1e262",
+        "mm30o9-d1e1599-d1e267",
+        "mm30o9-d1e1599-d1e350",
+        "mm30o9-d1e1599-d1e366",
+        "mm30o9-d1e1599-d1e419",
+        "mm30o9-d1e1599-d1e458",
+        "mm30o9-d1e1599-d1e536",
+        "mm30o9-d1e1599-d1e565",
+        "mm30o9-d1e1599-d1e624",
+        "mm30o9-d1e1599-d1e696",
+        "mm30o9-d1e1599-d1e788",
+        "mm30o9-d1e1599-d1e879",
+        "mm30o9-d1e1599-d1e910",
+        "mm30o9-d1e1599-d1e915",
+        "mm30o9-d1e1599-d1e954",
+        "mm30o9-d1e1599-d1e1001",
+        "mm30o9-d1e1599-d1e1082",
+        "mm30o9-d1e1599-d1e1160",
+        "mm30o9-d1e1599-d1e1189",
+        "mm30o9-d1e1599-d1e1274",
+        "mm30o9-d1e1599-d1e1391",
+        "mm30o9-d1e1599-d1e1442",
+        "mm30o9-d1e1599-d1e1475",
+        "mm30o9-d1e1599-d1e1584",
+        "mm30o9-d1e1599-d1e1619",
+        "mm30o9-d1e1599-d1e1641",
+        "mm30o9-d1e1599-d1e1687",
+        "mm30o9-d1e1599-d1e1784",
+        "mm30o9-d1e1599-d1e1869",
+        "mm30o9-d1e1599-d1e2010",
+        "mm30o9-d1e1599-d1e2125",
+        "mm30o9-d1e1599-d1e2138",
+        "mm30o9-d1e1599-d1e2149",
+        "mm30o9-d1e1599-d1e2209",
+        "mm30o9-d1e1599-d1e2344",
+        "mm30o9-d1e1599-d1e2396",
+        "mm30o9-d1e1599-d1e2453",
+        "mm30o9-d1e1599-d1e2471",
+        "mm30o9-d1e1599-d1e2515",
+        "mm30o9-d1e1599-d1e2551",
+        "mm30o9-d1e1599-d1e2614",
+        "mm30o9-d1e1599-d1e2666",
+        "mm30o9-d1e1599-d1e2757",
+        "mm30o9-d1e1599-d1e2801",
+        "mm30o9-d1e1599-d1e2871",
+        "mm30o9-d1e1599-d1e2953",
+        "mm30o9-d1e1599-d1e3027",
+        "mm30o9-d1e1599-d1e3095",
+        "mm30o9-d1e1599-d1e3206",
+        "mm30o9-d1e1599-d1e3380",
+        "mm30o9-d1e1599-d1e3528",
+        "mm30o9-d1e1599-d1e3568",
+        "mm30o9-d1e1599-d1e3653",
+        "mm30o9-d1e1599-d1e3794",
+        "mm30o9-d1e1599-d1e3894",
+        "mm30o9-d1e1599-d1e3988",
+        "mm30o9-d1e1599-d1e4064",
+        "mm30o9-d1e1599-d1e4167",
+        "mm30o9-d1e1599-d1e4248",
+        "mm30o9-d1e1599-d1e4320",
+        "mm30o9-d1e1599-d1e4349",
+        "mm30o9-d1e1599-d1e4460",
+        "mm30o9-d1e1599-d1e4677",
+        "mm30o9-d1e1599-d1e4763",
+        "mm30o9-d1e1599-d1e4822",
+        "mm30o9-d1e1599-d1e4868",
+        "mm30o9-d1e1599-d1e4897",
+        "mm30o9-d1e1599-d1e4936",
+        "mm30o9-d1e1599-d1e4999",
+        "mm30o9-d1e1599-d1e5033",
+        "mm30o9-d1e1599-d1e5064",
+        "mm30o9-d1e1599-d1e5084",
+        "mm30o9-d1e1599-d1e5113",
+        "mm30o9-d1e1599-d1e5137",
+        "mm30o9-d1e1599-d1e5159",
+        "mm30o9-d1e1599-d1e5180",
+        "mm30o9-d1e1599-d1e5206",
+        "mm30o9-d1e1599-d1e5215",
+        "mm30o9-d1e1599-d1e5228",
+        "mm30o9-d1e1599-d1e5239",
+        "mm30o9-d1e1599-d1e5263",
+        "mm30o9-d1e1599-d1e5273",
+        "mm30o9-d1e1599-d1e5286",
+        "mm30o9-d1e1599-d1e5297",
+        "mm30o9-d1e1599-d1e5306",
+        "mm30o9-d1e1599-d1e5319",
+        "mm30o9-d1e1599-d1e5356",
+        "mm30o9-d1e1599-d1e5373",
+        "mm30o9-d1e1599-d1e5412",
+        "mm30o9-d1e1599-d1e5430",
+        "mm30o9-d1e1599-d1e5448",
+        "mm30o9-d1e1599-d1e5520",
+        "mm30o9-d1e1599-d1e5616",
+        "mm30o9-d1e1599-d1e5711",
+        "mm30o9-d1e1599-d1e5824",
+        "mm30o9-d1e1599-d1e5883",
+        "mm30o9-d1e1599-d1e5901",
+        "mm30o9-d1e1599-d1e5992",
+        "mm30o9-d1e1599-d1e6094",
+        "mm30o9-d1e1599-d1e6150",
+        "mm30o9-d1e1599-d1e6205",
+        "mm30o9-d1e1599-d1e6221",
+        "mm30o9-d1e1599-d1e6247",
+        "mm30o9-d1e1599-d1e6271",
+        "mm30o9-d1e1599-d1e6315",
+        "mm30o9-d1e1599-d1e6360",
+        "mm30o9-d1e1599-d1e6376",
+        "mm30o9-d1e1599-d1e6413",
+        "mm30o9-d1e1599-d1e6450",
+        "mm30o9-d1e1599-d1e6461",
+        "mm30o9-d1e1599-d1e6511",
+        "mm30o9-d1e1599-d1e6560",
+        "mm30o9-d1e1599-d1e6612"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e103": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the title of the question whether an angel's operation is measured by the aevum; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e108": {
+    "summary": "Explains the title: the question is whether an angel's intrinsic operation, its understanding and willing, is measured by the aevum. It concerns acts naturally caused by the angel's intellect and will, wholly or in part, and not purely supernatural ones.",
+    "claims": [],
+    "concepts": [
+      "angelic operation",
+      "aevum",
+      "intellection and volition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1599-d1e130": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on the opinion of Henry of Ghent; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e136": {
+    "summary": "Expounds Henry of Ghent's opinion (Quodlibet 12 q.8). Each act of understanding in an angel is indivisible and is measured by one now, which can accompany a day or a year of our time. The next act has another now, and the series makes up a discrete time, whose nows, unlike instants of continuous time, do not join what precedes to what follows. The principle is that each thing has a measure that corresponds to it: eternity for God, an indivisible aevum for the angel, divisible time for temporal things.",
+    "claims": [],
+    "concepts": [
+      "discrete time",
+      "angelic operation",
+      "now of discrete time",
+      "Henry of Ghent",
+      "measures of duration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e262": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on Scotus's arguments against Henry's opinion; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e267": {
+    "summary": "Expounds Scotus's first argument against Henry's conclusion. An angel's act of understanding, on Henry's own terms, is as indivisible as its existence and remains in the same way while it remains, so it should have the same kind of measure, the aevum. That the existence lasts longer is irrelevant, since even an angel about to be annihilated would be measured by the aevum. To the objection that for Scotus intellection is in continual becoming, Lychetus answers that Scotus here argues ad hominem.",
+    "claims": [
+      "What remains in the same way while it remains has the same kind of measure.",
+      "An angel's intellection, being as indivisible as its existence, is measured by the aevum if that existence is."
+    ],
+    "concepts": [
+      "angelic operation",
+      "aevum",
+      "manner of remaining",
+      "indivisibility",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e136"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e350": {
+    "summary": "Adds a second answer to the objection: for Scotus too, intellection has permanent being, since it belongs to the genus of quality, as he proves in Quodlibet 13.",
+    "claims": [
+      "Intellection is a quality and has permanent being."
+    ],
+    "concepts": [
+      "intellection and volition",
+      "quality",
+      "permanent and successive things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e267"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e366": {
+    "summary": "Expounds Scotus's second argument, from the beatific act, which all grant is measured by the aevum. This one act is called natural insofar as the angel partly produces it and supernatural insofar as God principally does. As these are only different relations of the same act, they do not give it different measures; so it is measured by the aevum also as naturally produced.",
+    "claims": [
+      "The beatific act is one act, partly produced by the angel and principally by a supernatural agent.",
+      "Different relations to its causes do not give an act different measures."
+    ],
+    "concepts": [
+      "beatific act",
+      "aevum",
+      "natural and supernatural",
+      "angelic operation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e267"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e419": {
+    "summary": "Expounds the added proof: what is aeviternal cannot include or presuppose something with a later measure, since the aevum is prior to time, as Henry himself holds. The beatific act, though partly produced naturally by the angel, is therefore measured by the aevum alone and not by time, whether continuous or discrete.",
+    "claims": [
+      "What is aeviternal cannot necessarily include or presuppose something measured by a posterior measure."
+    ],
+    "concepts": [
+      "beatific act",
+      "aevum",
+      "discrete time",
+      "priority of nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e366"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e458": {
+    "summary": "Expounds Scotus's attack on Henry's way of positing discrete time: it multiplies times without necessity. If one angel thinks of a stone all day while another changes its thought every hour, the first will have one instant of discrete time in that day and the other many, even a thousand; and one angel may have several discrete times in one day. Lychetus finds this absurd.",
+    "claims": [
+      "Henry's discrete time multiplies times without necessity."
+    ],
+    "concepts": [
+      "discrete time",
+      "angelic operation",
+      "multiplication of times",
+      "Henry of Ghent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e136"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e536": {
+    "summary": "Adds a further illustration: an angel that changes its thought every half-hour would have several discrete times in one day, while another that keeps one thought all day would have only one, or even just one now.",
+    "claims": [],
+    "concepts": [
+      "discrete time",
+      "multiplication of times"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e458"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e565": {
+    "summary": "Expounds the argument that Henry's discrete time would be made up of nows of different species. Henry distinguishes nows as the things measured are distinguished; intellections of a stone, wood and a man differ in species by their objects, and so would their nows. But a measure is not composed of parts that differ in species: a line is composed only of lines.",
+    "claims": [
+      "A single measure cannot be composed of parts that differ in species.",
+      "Intellections are specified by their objects."
+    ],
+    "concepts": [
+      "discrete time",
+      "specific distinction",
+      "intellection and volition",
+      "composition of a measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e136"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e624": {
+    "summary": "Expounds the argument against Henry's claim that each now of an angel's thought must accompany some stretch of our time and not a single instant. He said so to avoid making our time discrete. But if I can know a stone in one instant and a man in the time that follows, an angel, being more perfect, can do so all the more; so its now can coexist with a single instant of our time, and it need not stay in the thought for a time.",
+    "claims": [
+      "An angel's act of understanding can coexist with a single instant of our time."
+    ],
+    "concepts": [
+      "discrete time",
+      "coexistence with time",
+      "angelic operation",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e136"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e696": {
+    "summary": "Expounds the reply that Henry might make about my own acts. An act in the time immediately after an instant has no first instant of its being, because nothing lies between an instant and the time following it. The first act would then be measured by an instant and the second by time, and our time would not become discrete, since no instant is next to another.",
+    "claims": [],
+    "concepts": [
+      "first instant of being",
+      "instant",
+      "intellection and volition",
+      "discrete time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e624"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e788": {
+    "summary": "Expounds Scotus's rejection of that reply: it is unacceptable that acts of the same kind should have different kinds of measure. If one is measured by an instant of the aevum, so is the other, which has the first moment of its being in an instant of the aevum that may correspond to a whole stretch of our time and not to a first instant of it. So an angel that thinks of something with an instant of ours need not remain in the thought afterwards.",
+    "claims": [
+      "Intellections of the same kind have the same kind of measure.",
+      "An act can begin in an instant of the aevum to which no first instant of our time corresponds."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "coexistence with time",
+      "first instant of being",
+      "intellection and volition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e696"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e879": {
+    "summary": "Expounds Scotus's denial that discursive thought makes our acts continuous. Succession of parts is found in alteration and growth, but an act of understanding has no such parts, and knowledge of a conclusion is as simple when it follows knowledge of the principle as when it does not.",
+    "claims": [
+      "Our intellections, even discursive ones, have no succession of parts.",
+      "Knowledge of a conclusion is as simple as if it did not follow knowledge of the principle."
+    ],
+    "concepts": [
+      "discursive knowledge",
+      "intellection and volition",
+      "succession",
+      "indivisibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e788"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e910": {
+    "summary": "Printed rubric ('Commentarius') introducing the commentary on objections about the measure of permanent things, and Scotus's replies; it has no argument of its own.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e915": {
+    "summary": "Expounds an objection to Scotus's view: if whatever is permanent is measured by the aevum while it remains, then qualities and quantities at rest will be as well. But Aristotle says that rest is measured by time; and the generation of corruptible things is measured by an instant, so their continued being should be measured by time.",
+    "claims": [],
+    "concepts": [
+      "permanent and successive things",
+      "aevum",
+      "rest",
+      "generation and corruption"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e267"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e954": {
+    "summary": "Begins the reply with distinctions concerning form and flux. The flux by which a form such as heat is acquired is succession, that is, motion formally, and is measured by time. The form by which there is actual flux is called motion in act; the form by which there can be flux, when it remains, is called rest in act, since it is apt to be acquired by motion.",
+    "claims": [
+      "The flux of a form is formally motion and is necessarily measured by time."
+    ],
+    "concepts": [
+      "flux of a form",
+      "motion",
+      "rest",
+      "time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e915"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1001": {
+    "summary": "Explains the first three members of Scotus's division: the flux itself, which is motion formally; the form by which there is actual flux; and the form by which there can be flux, such as quantity and bodily quality, which can be acquired by parts even if it is now permanent. The second and third are the same form in different states, and Lychetus suggests that the form is motion only materially, not formally.",
+    "claims": [
+      "The form according to which there is flux is motion only materially, while the succession is motion formally."
+    ],
+    "concepts": [
+      "flux of a form",
+      "motion",
+      "permanent and successive things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e954"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1082": {
+    "summary": "Completes the division. The third is rest only in a quasi-material sense. The fourth is what has no flux of parts itself but necessarily has a form that does, such as the substantial form of a body; it rests, and is measured by time, only accidentally. The fifth has no flux in itself or in what naturally follows from it, such as the separate substances. It is entirely invariable while it remains and is measured by the aevum, along with its acts of understanding and willing.",
+    "claims": [
+      "Bodily substantial form is not measured by time of itself but only through its accidents.",
+      "Separate substances and the acts in them are invariable while they remain and are measured by the aevum."
+    ],
+    "concepts": [
+      "substantial form",
+      "separate substances",
+      "aevum",
+      "invariability",
+      "rest"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1001"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1160": {
+    "summary": "Expounds Scotus's application to forms that are, or can be, in flux: these are measured by time. Even when such a form does not actually vary it is variable, and the aevum requires invariable being in what it measures.",
+    "claims": [
+      "A form that can be acquired by flux is measured by time, because its being is variable.",
+      "The aevum measures only what has invariable being."
+    ],
+    "concepts": [
+      "flux of a form",
+      "time",
+      "aevum",
+      "invariability"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1001"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1189": {
+    "summary": "Expounds an alternative: one could hold that the rest of heat is measured by time but its existence by the aevum. Rest is the privation of motion and is measured by the time in which the opposite motion could have occurred. Lychetus reports that Scotus grants that a privation can in this way be measured of itself, and that generable and corruptible substances are of themselves measured by the aevum, though accidentally by time through the quantity that follows on them.",
+    "claims": [
+      "Rest is the privation of motion and is measured by as much time as the opposite motion would take.",
+      "Generable and corruptible substances can be said to be measured of themselves by the aevum and accidentally by time."
+    ],
+    "concepts": [
+      "rest",
+      "privation",
+      "aevum",
+      "corruptible substances",
+      "accidental measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1160"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1274": {
+    "summary": "Expounds the reply to the second objection, on generation. When fire acts on wood, heat is acquired by motion up to an indivisible last degree, and the form of fire accompanies that degree in an instant. To change properly is to be otherwise now, indivisibly, than before, when the subject was in flux; so it is the last degree of the accidental form, which ends the flux, that is properly a change and is measured by an instant.",
+    "claims": [
+      "To change properly is to be otherwise now, indivisibly, than one was before, divisibly.",
+      "The first being of a form that of itself ends a flux is measured by an instant."
+    ],
+    "concepts": [
+      "change",
+      "generation and corruption",
+      "substantial form",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e915"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1391": {
+    "summary": "Continues the exposition: the substantial form does not itself end a flux and is acquired at once, so with respect to it the subject does not properly change. It is called a change only secondarily, because it accompanies the last degree of the accidental form that prepares for it.",
+    "claims": [
+      "Substantial form is a change only secondarily, as accompanying the end of an accidental alteration."
+    ],
+    "concepts": [
+      "substantial form",
+      "change",
+      "alteration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1274"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1442": {
+    "summary": "Concludes that the first being of a substantial form is not measured by an instant of time in itself, but only by a kind of extrinsic denomination, since the last being of the accident that it accompanies is so measured.",
+    "claims": [
+      "The first being of a substantial form is measured by an instant of time only by extrinsic denomination."
+    ],
+    "concepts": [
+      "substantial form",
+      "instant",
+      "extrinsic denomination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1391"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1475": {
+    "summary": "Expounds Scotus's answer to a possible argument for succession in the aevum. Not every form in which there is change is measured by time or an instant: the intellect passes from lacking an act to having it, but the act comes all at once. Only a form acquired part by part is measured by time, and its last being by an instant, for only then does the end, had indivisibly, presuppose a starting point that was divisible. The example is heat up to its eighth degree.",
+    "claims": [
+      "Only what is acquired part by part is measured by time, and its last being by an instant.",
+      "The passage from lacking an intellection to having it is not measured by an instant of time."
+    ],
+    "concepts": [
+      "change",
+      "intellection and volition",
+      "instant",
+      "time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1274",
+        "mm30o9-d1e1599-d1e788"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1584": {
+    "summary": "Expounds the reply to the first initial argument, which cites authority to the effect that what has its substance measured by eternity or the aevum has its operation measured by time. Avicenna, and Aristotle as he is read, identified an Intelligence's intrinsic operation with its substance, so the saying does not hold of that. It can be granted of extrinsic operation, the moving of the heavens, but the question concerns only the intrinsic.",
+    "claims": [
+      "Only the extrinsic operation of an Intelligence, moving the heavens, is measured by time."
+    ],
+    "concepts": [
+      "angelic operation",
+      "intrinsic and extrinsic operation",
+      "motion of the heavens",
+      "Avicenna"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1619": {
+    "summary": "Expounds the reply to the second initial argument: an angel's act can last and still be measured by an aevum that corresponds to our time. One act may correspond to a single instant of our time and the next to the time immediately following.",
+    "claims": [
+      "An angel's enduring act can be measured by the aevum while corresponding to our time."
+    ],
+    "concepts": [
+      "angelic operation",
+      "aevum",
+      "coexistence with time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e788"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1641": {
+    "summary": "Introduces the criticisms of a 'new expositor' of Aquinas's Summa I q.10 a.5 (that is, Cajetan). He holds that Scotus's solutions, which allow succession in a measure without novelty in what it measures, do not dispose of Aquinas's arguments, and he attacks Scotus's example of flesh that would have no parts though its quantity did.",
+    "claims": [],
+    "concepts": [
+      "succession",
+      "measure and measured",
+      "Cajetan",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1619"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1687": {
+    "summary": "Reports Cajetan's two arguments against Scotus. Ad hominem: if succession in the measure is compatible with an unchanged measured thing, one cannot argue from the one to the other; yet Scotus grants the inference as one from effect to cause, and Aristotle uses it. Absolutely: a measure makes the measured known, but the indivisible cannot be made known by the divisible, as Christ's body in the Eucharist is not measured by the quantity of the species.",
+    "claims": [],
+    "concepts": [
+      "measure and measured",
+      "succession",
+      "indivisibility",
+      "Eucharist",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1641"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1784": {
+    "summary": "Reports Cajetan's list of four theses of Aquinas that Scotus attacks: angels' operations are measured by time; they are not measured by the aevum; the blessed vision is measured by participated eternity; the being of generable things is measured by time. He then sets out Scotus's three arguments against the second: angelic being and operation remain in the same uniform way; the beatific act is measured by the aevum; and an angel's operation is measured by neither eternity nor time.",
+    "claims": [],
+    "concepts": [
+      "angelic operation",
+      "participated eternity",
+      "aevum",
+      "measures of duration",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e267",
+        "mm30o9-d1e1599-d1e366"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e1869": {
+    "summary": "Reports Cajetan's diagnosis. Scotus distinguishes measures by successive, permanent but defectible, and indefectible being, whereas Aquinas does so by changeability and unchangeability, since the measure of duration must show a thing's natural duration. Whether a thing can fail by its own nature does then matter to its measure, against Scotus. The angel is unchangeable in substance and is measured by the aevum; its natural operations are changeable and cannot be.",
+    "claims": [],
+    "concepts": [
+      "measures of duration",
+      "mutability",
+      "natural duration",
+      "aevum",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1784"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2010": {
+    "summary": "Reports Cajetan's distinction of Scotus's maxim that things with a uniform manner of remaining, while they remain, have the same kind of measure. In the composite sense it is plainly false, since everything is necessarily while it is. In the divided sense it fails too, whether 'manner' is taken by necessity and possibility, by permanence and succession or by defectibility. Only an intrinsic manner of remaining that of itself concerns duration grounds the same measure.",
+    "claims": [],
+    "concepts": [
+      "manner of remaining",
+      "composite and divided sense",
+      "measures of duration",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1869"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2125": {
+    "summary": "Reports Cajetan's reply to Scotus's second argument: he denies that the beatific act is measured by the aevum, and says that Augustine does not assert this unless 'aevum' is taken for participated eternity.",
+    "claims": [],
+    "concepts": [
+      "beatific act",
+      "participated eternity",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1784"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2138": {
+    "summary": "Reports Cajetan's reply to Scotus's third argument: an angel's operation is measured by a now of time, discrete and not continuous.",
+    "claims": [],
+    "concepts": [
+      "discrete time",
+      "angelic operation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1784"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2149": {
+    "summary": "Reports how Cajetan sets out Scotus's case against the thesis that angelic operations are measured by time. He says that the arguments strike those who make discrete time a species of quantity; for Thomists it is just the number of before and after in a succession of spiritual acts, a transcendental number. The one argument he thinks worth answering is that times are multiplied without necessity.",
+    "claims": [],
+    "concepts": [
+      "discrete time",
+      "transcendental number",
+      "quantity",
+      "multiplication of times",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e458"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2209": {
+    "summary": "Reports Cajetan's answer that discrete time is needed, since spiritual acts, each complete at once and naturally perishable, rise above continuous time but do not attain the aevum. Its multiplication in many angels is only material. Formally there is one discrete time, the succession of acts in the highest angel's intellect, which measures extrinsically all other spiritual acts, including acts of will.",
+    "claims": [],
+    "concepts": [
+      "discrete time",
+      "angelic operation",
+      "angelic hierarchy",
+      "extrinsic measure",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2149"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2344": {
+    "summary": "Reports, in Cajetan's presentation, Scotus's arguments from Book IV against measuring the blessed act by participated eternity. That act is not more unchangeable than the angel, being an accident and less noble than substance; and the eternal lacks all potency to non-being, as nothing created does.",
+    "claims": [],
+    "concepts": [
+      "beatific act",
+      "participated eternity",
+      "aevum",
+      "substance and accident"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1784"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2396": {
+    "summary": "Reports Cajetan's account of participated eternity. It differs from the aevum not as more and less perfect within one species but as belonging to a different order: it measures being of the divine order, which cannot be natural to any creature, whereas the aevum measures unchangeable being of the natural order. The blessed act is of the divine order.",
+    "claims": [],
+    "concepts": [
+      "participated eternity",
+      "divine order",
+      "aevum",
+      "beatific act",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2344"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2453": {
+    "summary": "Reports Cajetan's derivation of the conclusion that Scotus attacks: since a created intellect cannot produce the blessed act of itself, that act is of the divine order and so is measured by eternity.",
+    "claims": [],
+    "concepts": [
+      "beatific act",
+      "divine order",
+      "participated eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2396"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2471": {
+    "summary": "Reports Cajetan's reply to Scotus's first argument: even if the blessed act were not in itself more unchangeable than an angel, it belongs to a more unchangeable order. It is also more unchangeable in that a single vision contains without change the vision of many things, which nothing aeviternal attains.",
+    "claims": [],
+    "concepts": [
+      "beatific act",
+      "mutability",
+      "divine order"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2344",
+        "mm30o9-d1e1599-d1e2396"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2515": {
+    "summary": "Reports Cajetan's answer to the proof from nobility: the angel's substance is nobler in natural being and the blessed act nobler by divine excellence, so each comparison is true in its own order, and strictly the two are compared equivocally.",
+    "claims": [],
+    "concepts": [
+      "substance and accident",
+      "degrees of perfection",
+      "divine order",
+      "beatific act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2471"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2551": {
+    "summary": "Reports Cajetan's answer to the second proof: the substance of the blessed act and its perfection are one thing and have one measure, participated eternity. The perfection comes to the act not like an accident but like a specific difference to a genus; without it the act would be measured by an instant of discrete time.",
+    "claims": [],
+    "concepts": [
+      "beatific act",
+      "genus and difference",
+      "participated eternity",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2471"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2614": {
+    "summary": "Reports Cajetan's reply to Scotus's second main objection: the blessed, as such, lack a potency not to be blessed, as the heaven lacks a potency not to be round, because the act contains all goods in an eminent way. The eternal by participation need not lack every logical possibility of non-being; it is enough that it differ in order from the aeviternal.",
+    "claims": [],
+    "concepts": [
+      "beatitude",
+      "potency to non-being",
+      "participated eternity",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2344"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2666": {
+    "summary": "Reports Cajetan's reply on the fourth thesis, that the substantial being of generable things is measured by time. Measures differ by changeability, not by succession or permanence. Scotus's distinction, on which an ox's substance is measured by the aevum but its rest by time, is not enough, since time measures what rests as well as rest, and we are changeable in substance.",
+    "claims": [],
+    "concepts": [
+      "corruptible substances",
+      "rest",
+      "mutability",
+      "time",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1189",
+        "mm30o9-d1e1599-d1e1784"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2757": {
+    "summary": "Lychetus begins his own reply to the new expositor. A correct reading would have made his labour unnecessary: Scotus does not expressly hold that the angel's measure is successive, but shows how each opinion, Bonaventure's and Henry's, can be defended. It is in defending Bonaventure's that he says that a successive aevum measures an existence that is indivisible.",
+    "claims": [
+      "Scotus does not expressly assert a successive measure but defends each of the two opinions."
+    ],
+    "concepts": [
+      "successive measure",
+      "aevum",
+      "Cajetan",
+      "Bonaventure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1641"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2801": {
+    "summary": "Lychetus distinguishes three kinds of measure: permanent and intrinsic, like quantity; successive with divisible parts, like time; and successive made up solely of indivisible instants of the aevum, one after another. The third measures how long something exists, and so can measure an indivisible existence as posited in one instant after another.",
+    "claims": [
+      "A measure made up of successive indivisible instants can measure the duration of something indivisible."
+    ],
+    "concepts": [
+      "measure of duration",
+      "successive measure",
+      "now of the aevum",
+      "indivisibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2757"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2871": {
+    "summary": "Explains in what sense the aevum is both indivisible and divisible: at any moment what actually measures is a single instant, but the whole made up of successive instants is divisible. It would be unacceptable only for a successive measure with divisible parts, like time, to measure an indivisible thing.",
+    "claims": [
+      "The aevum measures indivisibly by each of its instants and is divisible as the whole made up of them.",
+      "A measure with divisible parts, such as time, cannot intrinsically measure what is indivisible."
+    ],
+    "concepts": [
+      "aevum",
+      "indivisibility",
+      "successive measure",
+      "time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2801"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e2953": {
+    "summary": "Replies to the appeal to Aristotle on before and after in time. This holds of time and motion, where the measured thing causes the measure and divisible parts correspond on each side. Even there, Lychetus adds, there need not be as much succession in the measure as in the measured, since a short time or a small part of motion can measure a longer motion by being repeated.",
+    "claims": [
+      "Before and after in motion cause before and after in time.",
+      "A measure need not have as much succession as what it measures."
+    ],
+    "concepts": [
+      "before and after",
+      "time and motion",
+      "succession",
+      "measure and measured"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1687",
+        "mm30o9-d1e1599-d1e2871"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3027": {
+    "summary": "Replies to the ad hominem argument. Lychetus grants that to argue from a successive measure to a successive measured thing is the fallacy of the consequent; the valid inference goes the other way. Scotus allowed the argument from effect to cause for time and motion only, as his words show. He passes over the expositor's discourteous language.",
+    "claims": [
+      "If the measured is successive so is its measure, but not conversely.",
+      "Scotus granted the inference from measure to measured only for time and motion."
+    ],
+    "concepts": [
+      "fallacy of the consequent",
+      "measure and measured",
+      "succession",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1687",
+        "mm30o9-d1e1599-d1e2953"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3095": {
+    "summary": "Replies to the argument that the divisible cannot make the indivisible known. It cannot do so as regards the thing's being in itself, but can as regards its duration, by showing through how many instants it lasts; the aevum measures the duration of the angel's existence, as eternity measures the endless duration of God's. The example of flesh without parts was not meant to say that the quantity would measure the flesh.",
+    "claims": [
+      "The aevum measures the duration of an angel's existence, not what is intrinsic to it.",
+      "What is indivisible in being can be measured in duration by a divisible measure."
+    ],
+    "concepts": [
+      "measure of duration",
+      "aevum",
+      "indivisibility",
+      "eternity",
+      "Eucharist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1687",
+        "mm30o9-d1e1599-d1e2801"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3206": {
+    "summary": "Turns to the expositor's solutions and charges him with misattribution. The threefold scheme of measures was brought up against Henry, and Scotus does not say absolutely that substances and angelic operations are measured by the aevum, but only that they are if the angel's existence is; he may even hold that they have no measure. Lychetus then begins to defend Scotus's claim that sometimes not existing does not vary the measure, by arguing that intrinsic degrees and modes are posterior to a thing and do not vary its formal character.",
+    "claims": [
+      "Scotus asserts only conditionally that angelic operations are measured by the aevum.",
+      "The modes and intrinsic degrees of a thing are posterior to it and do not vary its formal character."
+    ],
+    "concepts": [
+      "intrinsic mode",
+      "formal character",
+      "aevum",
+      "angelic operation",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1869"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3380": {
+    "summary": "Continues the defence. Modes such as finitude, necessity or corruptibility follow on a thing's being what it is; they accompany entities without constituting them. The corruptible and incorruptible differ in physical genus because the entities they accompany differ, not because these properties formally distinguish them, and through such properties we know the difference only a posteriori. The case of an incorruptible stone is impossible.",
+    "claims": [
+      "Modes such as necessity, contingency and corruptibility accompany an entity and do not constitute its formal character.",
+      "Corruptibility and incorruptibility are signs, not the formal ground, of a difference in genus."
+    ],
+    "concepts": [
+      "intrinsic mode",
+      "formal character",
+      "corruptible and incorruptible",
+      "a posteriori knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e3206"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3528": {
+    "summary": "Considers the reply that the impossible case may be supposed. From one impossibility several follow: a God capable of laughter would both be God and not be, and an incorruptible stone would be a stone and, by consequence, not be one.",
+    "claims": [
+      "From one impossibility many impossibilities can follow."
+    ],
+    "concepts": [
+      "reasoning from the impossible",
+      "proper attribute",
+      "formal character"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e3380"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3568": {
+    "summary": "Concludes that Scotus's saying stands: lasting for a time only, or being unable not to be, does not vary the angel's existence, which these modes presuppose. An angel's existence would be measured by the aevum if it lasted an hour just as if it lasted for ever. A measure measures existence itself and not existence under some mode; so eternity measures God's existence, and not under the formal aspect of indefectibility.",
+    "claims": [
+      "An angel's existence would be measured by the aevum whether it lasted an hour or for ever.",
+      "Eternity measures God's existence absolutely, not under the aspect of its indefectibility."
+    ],
+    "concepts": [
+      "aevum",
+      "measure of duration",
+      "intrinsic mode",
+      "eternity",
+      "indefectibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e3206",
+        "mm30o9-d1e1599-d1e3380"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3653": {
+    "summary": "Rejects the expositor's explanation that an angel is measured by the aevum because annihilation is not natural to it. The premise is false: by its own nature an angel is defectible and would at once be annihilated if God did not conserve it. Nor can natural perpetuity be the formal reason for its having that measure, since it is posterior to the angel's existence; and by the true faith nothing but God is perpetual by nature, since everything else is contingent.",
+    "claims": [
+      "An angel is by its own nature defectible and would cease if God did not conserve it.",
+      "Nothing other than God is of its own nature perpetual or necessary.",
+      "The formal reason for an angel's measure is its existence, not its perpetuity."
+    ],
+    "concepts": [
+      "contingency of creatures",
+      "conservation",
+      "natural perpetuity",
+      "annihilation",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1869",
+        "mm30o9-d1e1599-d1e3568"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3794": {
+    "summary": "Defends Scotus's maxim that things with a uniform manner of remaining, while they remain, have the same kind of measure. It concerns a general manner of existing, successive or permanent. Successive things are all measured by time; of permanents, only God's existence is accompanied by indefectibility and measured by eternity, while the rest, at least those not acquired by motion, are permanent but defectible and share one kind of measure. The maxim is thus true even in the composite sense.",
+    "claims": [
+      "Things that have the same manner of existing are measured by the same kind of measure.",
+      "Substances are all permanent and defectible in existence and so have the same kind of measure."
+    ],
+    "concepts": [
+      "manner of remaining",
+      "measures of duration",
+      "defectibility",
+      "permanent and successive things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2010",
+        "mm30o9-d1e1599-d1e267"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3894": {
+    "summary": "Replies to the appeal to the Peri hermeneias. Whatever is, while it is, is necessarily, but only with a qualified necessity. The maxim holds in that way because things have, while they exist, the formal ground of having such a measure. The measure belongs to a thing by reason of its existing entity, not because it is necessary, possible, defectible or indefectible, which are not formal grounds; so the expositor's reply misses Scotus.",
+    "claims": [
+      "Whatever is, while it is, is necessary only in a qualified sense.",
+      "A thing's measure belongs to it by reason of its existing entity and not of its necessity or defectibility."
+    ],
+    "concepts": [
+      "composite and divided sense",
+      "qualified necessity",
+      "measures of duration",
+      "formal character"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2010",
+        "mm30o9-d1e1599-d1e3794"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e3988": {
+    "summary": "Attacks the expositor's transcendental discrete time. The acts measured are in the category of quality and are not transcendental, so neither is their measure, as measure and measured are of one kind. If the 'discrete motion' to be measured is the mere succession of one act after another, it is nothing, or a being of reason, since nothing real joins the acts; but the measure is supposed to be real.",
+    "claims": [
+      "The measure of angelic acts cannot be transcendental, since the acts are in the category of quality.",
+      "The mere succession of one spiritual act after another is not a real thing."
+    ],
+    "concepts": [
+      "discrete time",
+      "transcendental number",
+      "homogeneity of measure",
+      "being of reason",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2149"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4064": {
+    "summary": "Presses the attack. The succession is not a real relation, since that requires both terms to exist at once, whereas the earlier act has passed when the later arrives. If it were measured by discrete time, the acts themselves would need the aevum or a second discrete time. If instead the acts are what is measured, then our own visions, which are equally indivisible and successive, would be measured by discrete time as well.",
+    "claims": [
+      "A real relation requires that both its terms actually exist together.",
+      "If successive indivisible acts were measured by discrete time, so would our own visions be."
+    ],
+    "concepts": [
+      "discrete time",
+      "real relation",
+      "succession",
+      "sensory vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e3988"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4167": {
+    "summary": "Rejects the reply that angelic acts are of a different kind. Acts with different objects already differ in species, and our acts of sight are as indivisible and as directly successive as theirs. Substantial forms too are indivisible and succeed one another immediately in the same matter, yet the expositor denies that they are measured by discrete time; so another reason must be given for assigning it to angelic acts.",
+    "claims": [
+      "Immediate succession and indivisibility do not suffice to show that angelic acts are measured by discrete time."
+    ],
+    "concepts": [
+      "discrete time",
+      "substantial form",
+      "angelic operation",
+      "specific distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4064"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4248": {
+    "summary": "Argues that our own intellections are also instantaneous and follow one another immediately, so that they would have the same measure as an angel's. It does not help to appeal to their dependence on phantasms: the act can come from the intelligible species in the possible intellect without a phantasm concurring, and in any case a relation to something else does not alter a thing's nature.",
+    "claims": [
+      "Our intellections are indivisible and all at once, like those of angels.",
+      "An intellection can be caused through the intelligible species without a concurring phantasm."
+    ],
+    "concepts": [
+      "intellection and volition",
+      "phantasm",
+      "intelligible species",
+      "discrete time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2209",
+        "mm30o9-d1e1599-d1e4167"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4320": {
+    "summary": "Answers the claim that such acts are by nature instantaneous: the same is true of every permanent thing, which would at once cease unless God's hand conserved it at each instant.",
+    "claims": [
+      "Every permanent creature is by nature instantaneous and would cease at once if God did not conserve it."
+    ],
+    "concepts": [
+      "conservation",
+      "permanent and successive things",
+      "contingency of creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2209",
+        "mm30o9-d1e1599-d1e3653"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4349": {
+    "summary": "Attacks the claim that the discrete time of the highest angel's intellect measures all other spiritual acts extrinsically. It is not in Aquinas, Lychetus says. Acts of will are as simple as those of intellect and need an intrinsic measure of their own, as particular motions have. If the more perfect measures the less perfect, the acts of the will would be the measure, since the will is nobler than the intellect.",
+    "claims": [
+      "Acts of the angelic will are as indivisible as acts of its intellect.",
+      "The will is nobler than the intellect, and its acts are more perfect."
+    ],
+    "concepts": [
+      "intellect and will",
+      "discrete time",
+      "extrinsic measure",
+      "angelic operation",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2209"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4460": {
+    "summary": "Attacks participated eternity as the measure of the blessed act. The angels' knowledge of God before beatitude, or revealed knowledge of future contingents, is also beyond nature, so of the 'divine order', yet is not measured by it. The blessed act ceases only by annihilation, just as the angel does. If it owes its unchangeableness to God, an angel could equally be made so by God, and its relation to a beatific object does not alter its existence.",
+    "claims": [
+      "Knowledge can be above nature without being measured by participated eternity.",
+      "The relation of the blessed act to its object does not alter the act's existence."
+    ],
+    "concepts": [
+      "participated eternity",
+      "beatific act",
+      "divine order",
+      "revealed knowledge",
+      "future contingents"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2396",
+        "mm30o9-d1e1599-d1e2471"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4677": {
+    "summary": "Rejects the expositor's comparison of nobility in different orders. Act is not simply nobler than its subjective potency, or whiteness would be nobler than its subject. Substance is absolutely nobler than any accident, and an accident such as the blessed vision is more perfect only in a respect, as uniting to the most perfect object. Scotus's argument therefore stands: if the blessed act is measured by eternity, so all the more is the angel's being.",
+    "claims": [
+      "Substance is absolutely nobler than any accident.",
+      "The blessed vision is more perfect than a substance only in a certain respect."
+    ],
+    "concepts": [
+      "substance and accident",
+      "act and potency",
+      "beatific act",
+      "degrees of perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2515"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4763": {
+    "summary": "Attacks the claim that the substance of the blessed act and its perfection are one thing. If the act is taken with the relation by which it is called blessed, it is an accidental unity with no measure of its own. The perfection is a relation to the beatific object and lies outside the essence of the act, which is an absolute quality; so Scotus's argument stands.",
+    "claims": [
+      "An act is called blessed because it terminates in the beatific object.",
+      "The relation to its object is not of the essence of the blessed act, which is an absolute quality."
+    ],
+    "concepts": [
+      "beatific act",
+      "relation",
+      "quality",
+      "accidental unity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2551"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4822": {
+    "summary": "Denies that the perfection of blessedness comes to the act as a difference to a genus. It would then constitute a species of its own, and a relation cannot serve as the difference that contracts a genus of absolute things. The rest of the expositor's replies, including those on the fourth thesis, are answered by what has been said.",
+    "claims": [
+      "A relation cannot be the specific difference of an absolute genus."
+    ],
+    "concepts": [
+      "genus and difference",
+      "relation",
+      "beatific act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e2551",
+        "mm30o9-d1e1599-d1e4763"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4868": {
+    "summary": "Reports another criticism by the new expositor, on Summa I q.10 a.6, directed at Scotus's claim that the first aeviternal thing is not measured by the aevum. He lays down that the aeviternal is measured by the aevum not in the manner of continuous, successive or discrete quantity but as a unity, since the aevum is indivisible and all at once.",
+    "claims": [],
+    "concepts": [
+      "aevum",
+      "unity of the aevum",
+      "highest angel",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1599-d1e4897": {
+    "summary": "Reports the expositor's argument that the highest aeviternal thing is the most unchangeable, simple and unified. The lower ones involve more plurality, in having less universal species and narrower operations over places and bodies, and are measured extrinsically by their nearness to it or distance from it.",
+    "claims": [],
+    "concepts": [
+      "highest angel",
+      "angelic hierarchy",
+      "unity",
+      "extrinsic measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4868"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4936": {
+    "summary": "Reports the expositor's denial of Scotus's premise that nothing is better known than the first aeviternal thing. The aevum in it, formally a unity, is better known in the character of a measure than the substance, which is only denominatively one; in the same way quantity is better known as a measure than bodily substance, though substance is better known absolutely.",
+    "claims": [],
+    "concepts": [
+      "aevum",
+      "unity",
+      "measure and measured",
+      "highest angel",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4897"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e4999": {
+    "summary": "Lychetus replies that the expositor has not read Scotus carefully. Scotus says that there is no need to posit an intrinsic measure really other than the angel's existence. Such a measure would be posterior: if the angel could not be without it, it would be really the same as the angel; if it could, the measure is not necessary.",
+    "claims": [
+      "There is no need to posit an intrinsic measure really other than the angel's existence."
+    ],
+    "concepts": [
+      "measure of angelic existence",
+      "intrinsic measure",
+      "real distinction",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4868"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5033": {
+    "summary": "Excludes the answer that the measure is really the same as the existence, since a measure is really other than, and more certain than, what it measures. The aevum as an intrinsic measure is thus denied not only of the first angel but of every angel.",
+    "claims": [
+      "A measure is really other than what it measures.",
+      "The aevum as intrinsic measure is denied of every angel."
+    ],
+    "concepts": [
+      "intrinsic measure",
+      "aevum",
+      "measure and measured"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4999"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5064": {
+    "summary": "Concludes that the expositor understands neither the words nor the mind of Scotus if he takes him to deny an intrinsic aevum of the first angel only.",
+    "claims": [
+      "Scotus denies an intrinsic measure to all angels and not only to the first."
+    ],
+    "concepts": [
+      "aevum",
+      "intrinsic measure",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5033"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5084": {
+    "summary": "Challenges the expositor, if he wants an intrinsic aevum for angels, to answer Scotus's dilemma: it is either really the same as the angel's existence, though every measure is really distinct from what it measures, or it is distinct and posterior, and then the existence could be without it and it would not be necessary.",
+    "claims": [
+      "An intrinsic aevum would be either no measure or not necessary."
+    ],
+    "concepts": [
+      "aevum",
+      "intrinsic measure",
+      "real distinction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4999"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5113": {
+    "summary": "Turns to the other senses of 'aevum' in Scotus's third question. In the second way, each higher and simpler existence is an extrinsic measure of the lower. The sentence then introduces the third way and runs on into the next paragraph.",
+    "claims": [
+      "A higher and simpler angelic existence can be the extrinsic measure of a lower one."
+    ],
+    "concepts": [
+      "extrinsic measure",
+      "aevum",
+      "angelic hierarchy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4868"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5137": {
+    "summary": "Completes the sentence of the preceding paragraph: in the third way the aevum is the simplest existence, that of the highest angel, which is most certain in itself and can make the others known. In both ways Scotus uses 'aevum' for a simpler angelic existence.",
+    "claims": [
+      "In the extrinsic sense, 'aevum' names the simpler existence of a higher angel."
+    ],
+    "concepts": [
+      "aevum",
+      "highest angel",
+      "extrinsic measure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5113"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5159": {
+    "summary": "Concludes that in these senses the highest angel has no aevum, since no other angel's existence is higher and simpler; otherwise it would not be the highest.",
+    "claims": [
+      "The highest angel has no aevum measuring it."
+    ],
+    "concepts": [
+      "highest angel",
+      "aevum",
+      "angelic hierarchy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5137"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5180": {
+    "summary": "Says that the expositor's answer to Scotus misfires, because he does not know what the argument is for. It comes from the second question and shows that there is no need of the aevum as an intrinsic measure for any angel, not just for the highest.",
+    "claims": [
+      "Scotus's argument against an intrinsic aevum applies to every angel."
+    ],
+    "concepts": [
+      "aevum",
+      "intrinsic measure",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5064"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5206": {
+    "summary": "Introduces some points in which Lychetus thinks the expositor says things that are false in themselves.",
+    "claims": [],
+    "concepts": [
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4868"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5215": {
+    "summary": "First criticism: the claim that the aevum is an indivisible unity needs proof and an answer to the arguments brought for Bonaventure's opinion in the first question, which the expositor does not even mention.",
+    "claims": [],
+    "concepts": [
+      "aevum",
+      "indivisibility",
+      "Bonaventure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4868",
+        "mm30o9-d1e1599-d1e5206"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5228": {
+    "summary": "Second criticism: he must also prove that the aevum is nothing but an indivisible unity, and not some being of which that unity is said.",
+    "claims": [],
+    "concepts": [
+      "aevum",
+      "unity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4868",
+        "mm30o9-d1e1599-d1e5206"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5239": {
+    "summary": "Third criticism: Aristotle's Metaphysics X does not say that a measure is merely a unity, but that it is something to which unity belongs. Lychetus refers to his exposition of this in the first book.",
+    "claims": [
+      "For Aristotle a measure is not unity alone but something to which unity belongs."
+    ],
+    "concepts": [
+      "measure and measured",
+      "unity",
+      "Aristotle's Metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e4936",
+        "mm30o9-d1e1599-d1e5206"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5263": {
+    "summary": "Opens Lychetus's own doubts on the fourth question, concerning four conclusions.",
+    "claims": [],
+    "concepts": [
+      "angelic operation",
+      "measures of duration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1599-d1e5273": {
+    "summary": "States the first conclusion: one and the same beatific act must have the same measure both as it has supernatural being from the first agent and as it has natural being from the second cause.",
+    "claims": [
+      "The beatific act has one measure, both as from God and as from the created cause."
+    ],
+    "concepts": [
+      "beatific act",
+      "natural and supernatural",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e366"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5286": {
+    "summary": "States the second conclusion: the intrinsic operations of angels are not measured by time but by the aevum, supposing that they are measured at all.",
+    "claims": [
+      "If the intrinsic operations of angels are measured, they are measured by the aevum and not by time."
+    ],
+    "concepts": [
+      "angelic operation",
+      "aevum",
+      "time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e267"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5297": {
+    "summary": "States the third conclusion: only a form in which there can properly be succession is said to be measured by time.",
+    "claims": [
+      "Only a form in which there can properly be succession is measured by time."
+    ],
+    "concepts": [
+      "time",
+      "succession",
+      "flux of a form"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1160"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5306": {
+    "summary": "States the fourth conclusion: a generable and corruptible substance depends essentially on what generates it only for the first instant of its being, and thereafter on God as conserving it.",
+    "claims": [
+      "A generable substance depends on its generator only in the first instant of its being and afterwards on God who conserves it."
+    ],
+    "concepts": [
+      "conservation",
+      "generation and corruption",
+      "particular cause",
+      "corruptible substances"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e1442"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5319": {
+    "summary": "First objection to the first conclusion. If the aevum measures the beatific act taken absolutely, it does not measure it as supernatural, which is said by relation to its agent. If it measures the act under its relations to its agents, that is an accidental unity with no measure of its own, and the relation would be what is primarily measured.",
+    "claims": [],
+    "concepts": [
+      "beatific act",
+      "natural and supernatural",
+      "accidental unity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5273"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5356": {
+    "summary": "Second objection to the first conclusion: the beatific act is called supernatural because it is principally from a supernatural agent, so it is measured by the aevum principally as such, and not as from a natural agent.",
+    "claims": [],
+    "concepts": [
+      "beatific act",
+      "natural and supernatural",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5273"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5373": {
+    "summary": "Lychetus replies that the act is beatific because it terminates in the beatific object, not because it comes from a supernatural agent. The aevum measures it as just this act, to which it is accidental to be produced one way or another; and since it comes from both agents in the same instant, it is measured by the aevum equally as from each.",
+    "claims": [
+      "An act is beatific by its object and not by its supernatural cause.",
+      "It is accidental to the measure of an act how the act is produced."
+    ],
+    "concepts": [
+      "beatific act",
+      "natural and supernatural",
+      "aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5319",
+        "mm30o9-d1e1599-d1e5356"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5412": {
+    "summary": "First objection to the second conclusion: an angel's act can grow and diminish in intensity, so it can be acquired continuously by degrees, and that acquisition would be measured by time.",
+    "claims": [],
+    "concepts": [
+      "intensity of acts",
+      "angelic operation",
+      "time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5286"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5430": {
+    "summary": "Second objection to the second conclusion: any form acquired continuously and successively is measured by continuous time, and an angel's act, once produced in an instant, can be intensified successively in the time that follows.",
+    "claims": [],
+    "concepts": [
+      "intensity of acts",
+      "angelic operation",
+      "time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5286"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5448": {
+    "summary": "Third objection: if an angel thinks of a stone in an instant that corresponds to one of ours and then of wood, the second act can only correspond to the time that immediately follows, and so seems to be acquired in time. The reply to the first objection begins in the same paragraph: if degrees of intensity were divisible without end, the act could be acquired by motion and that motion measured by time, while the act once acquired would still be measured by the aevum.",
+    "claims": [
+      "Even if an act's intensification were successive and measured by time, the acquired act would be measured by the aevum."
+    ],
+    "concepts": [
+      "intensity of acts",
+      "coexistence with time",
+      "now of the aevum",
+      "angelic operation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5412",
+        "mm30o9-d1e1599-d1e5286"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5520": {
+    "summary": "Continues Lychetus's reply. Motion proper arises from the divisibility of the mobile subject or of a space, whose parts are joined by indivisibles. Degrees of intensity are not parts so joined, so gaining them in an indivisible subject is not properly motion. If the degrees are indivisible, each is acquired in an instant of the aevum that corresponds to an instant or to a stretch of our time, and he works out examples.",
+    "claims": [
+      "Motion properly arises from the divisibility of the mobile subject or of the space.",
+      "Degrees of intensity are not joined to one another by any indivisible."
+    ],
+    "concepts": [
+      "motion",
+      "intensity of acts",
+      "continuity",
+      "now of the aevum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5448"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5616": {
+    "summary": "Asks whether an act could be intensified to eight degrees without any pause. It can, if the successive instants of the aevum correspond alternately to an instant of our time and to the stretch immediately after it. They cannot all correspond to instants of time, since these are never adjacent and there would be rest in between.",
+    "claims": [
+      "Successive instants of the aevum correspond by turns to instants and to stretches of our time.",
+      "Degrees of an act can succeed one another without a pause although they are not acquired by motion."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "intensity of acts",
+      "coexistence with time",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5520"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5711": {
+    "summary": "Answers the objection that each degree can be acquired in an instant and so not in time. As Scotus says of the Virgin's soul, which could have been in sin for just an instant and in grace in the time that follows, what is indivisible may first exist in the time following an instant, because no instant is next to another. The succession of degrees is without a pause but is not motion, since nothing is acquired by parts on the side of subject or form. The same applies to our own acts of understanding.",
+    "claims": [
+      "An indivisible form can first exist in the time immediately following an instant.",
+      "Acquisition of indivisible degrees, even without a pause, is not motion."
+    ],
+    "concepts": [
+      "instant",
+      "intensity of acts",
+      "grace",
+      "motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5616"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5824": {
+    "summary": "Explains how such a continued acquisition is related to time if it is not motion: it happens in universal time and corresponds to our time, but is not properly measured by it, just as the annihilation of a soul immediately after its creation would occur in time without being measured by it. For the same reason the first degree is not of itself measured by an instant, which measures only a completed change in a motion.",
+    "claims": [
+      "Many things happen in time that are not measured by time.",
+      "Only motion is properly measured by time."
+    ],
+    "concepts": [
+      "being in time",
+      "motion",
+      "time",
+      "annihilation",
+      "universal and particular time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5711"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5883": {
+    "summary": "Replies to the second and third objections from what has been said: the second instant of the aevum corresponds to the time that immediately follows, or to a later instant if the angel rests in the meantime.",
+    "claims": [
+      "The second instant of the aevum corresponds to the time immediately after the first, or to a later instant if there is rest between."
+    ],
+    "concepts": [
+      "now of the aevum",
+      "coexistence with time",
+      "rest"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5430",
+        "mm30o9-d1e1599-d1e5448",
+        "mm30o9-d1e1599-d1e5616"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5901": {
+    "summary": "First objection to the third conclusion: heat admits alteration in time, and yet heat acquired in a point would not be measured by time. The point has no parts that could be altered in turn, and heat in a point has none either, so the only succession is by degrees of intensity. These cannot be divisible without end, or each would include infinitely many perfections and be infinite in intensity. The paragraph begins to meet the counterexample of a continuous quantity.",
+    "claims": [],
+    "concepts": [
+      "alteration",
+      "point",
+      "intensity of forms",
+      "infinite divisibility",
+      "time"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5297"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e5992": {
+    "summary": "Continues the objection. A quantity extended to infinity in parts has the same intensity in each, but endlessly divisible degrees of intensity would differ in perfection. The degrees must therefore be indivisible, with nothing to join them, so heat in a point is not acquired by continuous motion though heat is a form that admits succession. Nor is a point like an angel, which cannot be heated because it is a spirit to which every bodily form is repugnant.",
+    "claims": [
+      "An angel cannot be heated, because bodily forms are repugnant to a spirit.",
+      "Degrees of intensity are not divisible to infinity as extended quantity is."
+    ],
+    "concepts": [
+      "intensity of forms",
+      "point",
+      "continuity",
+      "alteration",
+      "angelic nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5901"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6094": {
+    "summary": "Second objection to the third conclusion: quantity admits successive acquisition, yet a perfect agent can introduce it in an instant. Then it is not measured by time; nor by an instant, since only what ends a succession or lies within it is measured of itself by an instant.",
+    "claims": [],
+    "concepts": [
+      "quantity",
+      "instant",
+      "time",
+      "succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5297"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6150": {
+    "summary": "Lychetus replies to the first objection that alteration in a point by indivisible degrees is not properly measured by time, and neither is the quality acquired. The conclusion is to be understood of a form acquired by motion, as when a natural agent alters an extended subject part by part; the quality is said to be measured by time because that motion is.",
+    "claims": [
+      "A quality is said to be measured by time because the motion by which it is acquired is so measured."
+    ],
+    "concepts": [
+      "alteration",
+      "point",
+      "time",
+      "quality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5901",
+        "mm30o9-d1e1599-d1e5992"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6205": {
+    "summary": "Adds a second reply: any form that is by nature apt to be acquired by motion, even if it is not actually so acquired, is measured at least by potential time, by the motion in which it could be acquired in something extended.",
+    "claims": [
+      "A form apt to be acquired by motion is measured at least by potential time."
+    ],
+    "concepts": [
+      "potential time",
+      "motion",
+      "flux of a form"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e6150"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6221": {
+    "summary": "Offers a third reply, that every form apt to be acquired by motion, even if acquired in an instant, is measured at least extrinsically by actual time, since no other measure seems assignable. This is said to answer the second objection also.",
+    "claims": [
+      "Every form apt to be acquired by motion can be said to be measured at least extrinsically by time."
+    ],
+    "concepts": [
+      "extrinsic measure",
+      "time",
+      "flux of a form"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e6094",
+        "mm30o9-d1e1599-d1e6205"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6247": {
+    "summary": "First objection to the fourth conclusion: fire can generate fire, so it can conserve it, since conserving takes no more power than generating; to conserve is just to go on producing.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "generation and corruption",
+      "particular cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5306"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6271": {
+    "summary": "Second objection to the fourth conclusion: generation needs more power than conservation, since it passes from actual non-being to being, while conservation passes only from a non-being that would be present if the cause did not prevent it.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "generation and corruption",
+      "positive and negative non-being",
+      "power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5306"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6315": {
+    "summary": "Third objection, from a supposed case: God creates a fire in a stretch of time and conserves it in the instant that ends it. Another fire close by could generate that fire in that instant if it did not exist, and so it could conserve it.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "creation",
+      "particular cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5306"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6360": {
+    "summary": "Fourth objection: a created agent that can destroy an effect in a given instant or time can also conserve it then.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "corruption",
+      "particular cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5306"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6376": {
+    "summary": "Fifth objection: to conserve is to keep a thing in being after its first instant, and many created agents do this. The intellect continues its act for an hour, the will its volition, and the sun its light; so these effects do not depend on their agent only for the first instant.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "intellection and volition",
+      "light",
+      "particular cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5306"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6413": {
+    "summary": "Sixth objection, against immediate conservation by God after the first instant: a natural agent can destroy the thing in the very time in which God is said to conserve it, as water can destroy a fire just generated. The inference as printed ends by saying that the fire is conserved by God, where the argument requires a negation.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "corruption",
+      "divine action"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5306"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6450": {
+    "summary": "Seventh objection, from Scotus himself (Book IV, distinction 12): fire not only causes some degrees of heat in itself but also conserves them.",
+    "claims": [],
+    "concepts": [
+      "conservation",
+      "substance and accident"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5306"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6461": {
+    "summary": "Prefaces Lychetus's reply with a distinction. A generated substance that exists by itself depends on its particular cause only for the instant in which it receives being, as Francis does on John who begets him. Some accidents, such as illumination, intellection and volition, exist only as long as their particular cause continues them, at least by the common law, since God could conserve them without it.",
+    "claims": [
+      "A substance depends on its generator only for the instant of generation.",
+      "Illumination, intellection and volition last by the common law only as long as their particular cause acts.",
+      "God could conserve an intellection without its created cause."
+    ],
+    "concepts": [
+      "conservation",
+      "particular cause",
+      "substance and accident",
+      "intellection and volition",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e5306",
+        "mm30o9-d1e1599-d1e6376"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6511": {
+    "summary": "Adds that Scotus's conclusion is meant only of complete, self-subsistent substance, and quotes him: the first being of such a substance is measured by an instant as accompanying a change, but its later being, which depends only on the first conserving cause, is related to it as uniformly as the being of an angel is.",
+    "claims": [
+      "After its generation a substance depends only on the first conserving cause, in the same uniform way as an angel does."
+    ],
+    "concepts": [
+      "conservation",
+      "corruptible substances",
+      "dependence on the first cause",
+      "instant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e6461",
+        "mm30o9-d1e1599-d1e1442"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6560": {
+    "summary": "Replies to the first four objections and the sixth. To conserve a substance takes more power than to generate it, since the dependence of what is conserved is greater. A particular cause could generate the substance in any instant if it did not already exist, but once it is generated has no further influence on its being; and being able to destroy it does not entail being able to conserve it.",
+    "claims": [
+      "Conserving a substance requires greater power than generating it.",
+      "A particular cause has no influence on the being of a substance once it is generated.",
+      "The power to destroy a thing does not entail the power to conserve it."
+    ],
+    "concepts": [
+      "conservation",
+      "particular cause",
+      "generation and corruption",
+      "power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e6247",
+        "mm30o9-d1e1599-d1e6271",
+        "mm30o9-d1e1599-d1e6315",
+        "mm30o9-d1e1599-d1e6360",
+        "mm30o9-d1e1599-d1e6413"
+      ]
+    }
+  },
+  "mm30o9-d1e1599-d1e6612": {
+    "summary": "Replies to the objections about intellection, volition, light and the heat of fire by granting that they are conserved by their particular cause, in the way a second cause can conserve its effect, namely by continually causing it.",
+    "claims": [
+      "Some accidents are conserved by their particular cause, which continually causes them."
+    ],
+    "concepts": [
+      "conservation",
+      "particular cause",
+      "intellection and volition",
+      "light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1599-d1e6376",
+        "mm30o9-d1e1599-d1e6450"
+      ]
+    }
+  }
+}
