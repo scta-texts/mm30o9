@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for the Prologue of Book I, Book I, Book III dd.23 and 24, Book III and the whole work. No other distinction has interpreted items; Book II has none.",
+    "scope": "Ancestor entries for the Prologue of Book I, Book I d.37, Book I, Book III dd.23 and 24, Book III and the whole work. No other distinction has interpreted items; Book II has none.",
     "source_structure": "/scta-projectfiles/mm30o9.xml",
     "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
   },
@@ -64,7 +64,7 @@
     }
   },
   "mm30o9": {
-    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on the Prologue of Book I and Book III dd. 23 and 24. The other distinctions, and Book II altogether, are not covered. Lychetus expounds Scotus phrase by phrase, raises difficulties of his own, and defends him against Thomists, Henry of Ghent, Gregory of Rimini and Ockham. These parts together give a Scotist account of theology and faith: man needs revelation to know his end; theology has God as deity for its subject, is practical, and is not subordinate to the knowledge of the blessed; faith is held on authority, and infused faith is the firmer because it rests immediately on God. The section of the Prologue on Scripture is a later supplement by another author.",
+    "summary": "Partial summary of Franciscus Lychetus's commentary on Scotus's commentary on the Sentences, resting on the Prologue and d. 37 of Book I and on Book III dd. 23 and 24. The other distinctions, and Book II altogether, are not covered. Lychetus expounds Scotus phrase by phrase, raises difficulties of his own, and defends him against Thomists, Henry of Ghent, Gregory of Rimini and Ockham. Most of what is covered gives a Scotist account of theology and faith: man needs revelation to know his end; theology has God as deity for its subject, is practical, and is not subordinate to the knowledge of the blessed; faith is held on authority, and infused faith is the firmer because it rests immediately on God. In Book I d. 37 he grants action at a distance and rests God's being everywhere on his immensity. The section of the Prologue on Scripture is a later supplement by another author.",
     "claims": [
       "Man needs supernatural knowledge in this life in order to act for his last end (Book 1 Prologue).",
       "Theology is not a science subordinate to that of God and the blessed (Book 1 Prologue).",
@@ -72,7 +72,9 @@
       "Theology is simply a practical science, because it directs love of God (Book 1 Prologue).",
       "Infused faith is held on authority and cannot be demonstrated, and acquired faith suffices for firm assent (Book 3 d. 23).",
       "Infused faith gives a firmer and infallible assent because it rests immediately on God (Book 3 d. 23).",
-      "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24)."
+      "A subalternated science is science only for one who also possesses the subalternating science (Book 3 d. 24).",
+      "A created agent can act where it is not present, so that God's acting everywhere does not prove his presence everywhere (Book 1 d. 37).",
+      "God is everywhere by reason of his immensity (Book 1 d. 37)."
     ],
     "concepts": [
       "necessity of revelation",
@@ -83,7 +85,9 @@
       "theology as practical science",
       "infused and acquired faith",
       "certitude of faith",
-      "faith and science"
+      "faith and science",
+      "divine immensity",
+      "action at a distance"
     ],
     "_metadata": {
       "level": "work",
@@ -95,7 +99,7 @@
       "partial": true,
       "coverage": "2 of 3 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T18:35:00Z",
+      "generated_at": "2026-12-23T04:23:06Z",
       "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
     }
   },
@@ -285,12 +289,14 @@
     }
   },
   "mm30o9-d1e61": {
-    "summary": "Partial summary of Book I, resting on the Prologue alone; it says nothing of the distinctions. In the Prologue Lychetus defends Scotus's account of theology: it is necessary because man cannot by nature know his last end; its subject is God as deity; it is neither a strict science in us nor subordinate to that of the blessed; and it is practical, because it directs love of God. The part on Scripture is by a later author.",
+    "summary": "Partial summary of Book I, resting on the Prologue and distinction 37 alone; it says nothing of the other distinctions. In the Prologue Lychetus defends Scotus's account of theology: it is necessary because man cannot by nature know his last end; its subject is God as deity; it is neither a strict science in us nor subordinate to that of the blessed; and it is practical, because it directs love of God. The part on Scripture is by a later author. In d. 37 he defends Scotus's claim that God's presence everywhere follows from his immensity and not from his acting everywhere.",
     "claims": [
       "Man needs supernatural knowledge in this life in order to act for his last end (Book 1 Prologue).",
       "Theology is not a science subordinate to that of God and the blessed (Book 1 Prologue).",
       "God as deity is the subject of theology in itself, and infinite being the first object of ours (Book 1 Prologue).",
-      "Theology is simply a practical science, because it directs love of God (Book 1 Prologue)."
+      "Theology is simply a practical science, because it directs love of God (Book 1 Prologue).",
+      "A created agent can act where it is not present, so that God's acting everywhere does not prove his presence everywhere (Book 1 d. 37).",
+      "God is everywhere by reason of his immensity (Book 1 d. 37)."
     ],
     "concepts": [
       "necessity of revelation",
@@ -298,18 +304,45 @@
       "subject of theology",
       "virtual containment",
       "subordinate science",
-      "theology as practical science"
+      "theology as practical science",
+      "divine immensity",
+      "action at a distance"
     ],
     "_metadata": {
       "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
-        "mm30o9-d1e66"
+        "mm30o9-d1e66",
+        "mm30o9-d1e1288"
       ],
       "partial": true,
-      "coverage": "1 of 46 direct children have interpretations",
+      "coverage": "2 of 46 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T18:35:00Z",
+      "generated_at": "2026-12-23T04:23:06Z",
+      "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
+    }
+  },
+  "mm30o9-d1e1288": {
+    "summary": "Distinction 37 is a single question, on whether God's omnipotence proves his immensity. Lychetus defends Scotus's denial: even created agents can act where they are not, as the sun does in producing minerals within the earth by its substantial form. He answers a recent expositor of Aquinas, evidently Cajetan. God is everywhere rather because he is immense.",
+    "claims": [
+      "A created agent can act where it is not present.",
+      "No accident can produce a substance.",
+      "God is everywhere by reason of his immensity."
+    ],
+    "concepts": [
+      "omnipresence of God",
+      "divine immensity",
+      "action at a distance",
+      "substantial generation"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1293"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:23:06Z",
       "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5"
     }
   }

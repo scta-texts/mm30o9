@@ -1,0 +1,133 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:17:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "2f9d96dae929956c714160185b8b53123f15c9d5",
+    "generation_method": "hierarchical",
+    "source_file": "cod-u78x10_mm30o9-d1e1293.xml"
+  },
+  "mm30o9-d1e1293": {
+    "summary": "Lychetus defends Scotus's claim that acting everywhere does not prove that God is present everywhere by his essence, since even created agents can act where they are not: the sun produces minerals deep in the earth. Against a recent expositor of Aquinas, evidently Cajetan, he holds that only substance, and no accident, produces substance, so that the sun's own form acts at a distance. God is everywhere rather by his immensity.",
+    "claims": [
+      "A created agent can act where it is not present.",
+      "No accident can produce a substance.",
+      "God is everywhere by reason of his immensity."
+    ],
+    "concepts": [
+      "omnipresence of God",
+      "divine immensity",
+      "action at a distance",
+      "substantial generation"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "mm30o9-d1e1293-d1e103",
+        "mm30o9-d1e1293-d1e108",
+        "mm30o9-d1e1293-d1e128",
+        "mm30o9-d1e1293-d1e134",
+        "mm30o9-d1e1293-d1e202",
+        "mm30o9-d1e1293-d1e302"
+      ]
+    }
+  },
+  "mm30o9-d1e1293-d1e103": {
+    "summary": "Printed rubric marking the start of the commentary.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1293-d1e108": {
+    "summary": "Explains the title: the question is whether the inference is good that, because God acts or can act everywhere, he is everywhere by his essence, by its own real presence.",
+    "claims": [],
+    "concepts": [
+      "omnipresence of God",
+      "divine immensity",
+      "divine omnipotence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1293-d1e128": {
+    "summary": "Printed rubric, repeated before the comment on Scotus's response.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "mm30o9-d1e1293-d1e134": {
+    "summary": "Expounds Scotus's answer that even a created agent can act where it is not. The sun produces metals within the earth, heats its surface and lights the heaven next to it, acting on near and remote things by different powers: by its substantial form on the remote, since only substance can generate substance, and by light on the near. That one power takes the near and another the remote is accidental. So God's being everywhere rests on his immensity.",
+    "claims": [
+      "A created agent can act where it is not present.",
+      "The sun generates minerals within the earth by its substantial form and heats what is near by its light.",
+      "God is everywhere by reason of his immensity."
+    ],
+    "concepts": [
+      "action at a distance",
+      "substantial generation",
+      "light",
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1293-d1e108"
+      ]
+    }
+  },
+  "mm30o9-d1e1293-d1e202": {
+    "summary": "Reports the reply of a recent expositor of Aquinas on Summa I q. 8, evidently Cajetan. The sun does not act immediately on what is distant, no substance is the proximate principle that elicits an operation, and an accident can be an instrumental principle of generating substance. That natural agents cannot act at a distance comes from their limited power, and to do so belongs to God alone. This is learned from the senses, as Aristotle shows by induction, and Scotus invented his reasons. Where the presence of substance and of power differ, operation shows the presence of power, from the agent's limitation; where they are the same, the inference holds by their identity.",
+    "claims": [],
+    "concepts": [
+      "action at a distance",
+      "agent and patient",
+      "instrumental cause",
+      "presence of substance and of power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1293-d1e134"
+      ]
+    }
+  },
+  "mm30o9-d1e1293-d1e302": {
+    "summary": "Rejects these replies, with some scorn for the expositor, without arguing the matter fully. The sun can act immediately at a distance, as minerals show: they are not generated by an accident, since an equivocal cause is nobler than its effect and every substance is prior in perfection to every accident. Nor can accidents generate in virtue of substance. So the sun gives the substantial form to a remote patient, and light or heat at most dispose the matter; Scotus invented nothing.",
+    "claims": [
+      "The sun can act immediately on what is remote.",
+      "No accident can produce a substance, by its own power or by another's.",
+      "Light and heat only dispose matter to receive a substantial form."
+    ],
+    "concepts": [
+      "action at a distance",
+      "substance and accident",
+      "equivocal cause",
+      "substantial generation",
+      "disposition of matter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "mm30o9-d1e1293-d1e202",
+        "mm30o9-d1e1293-d1e134"
+      ]
+    }
+  }
+}
